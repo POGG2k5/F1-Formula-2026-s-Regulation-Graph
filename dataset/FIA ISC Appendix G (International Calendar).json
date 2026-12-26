@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_G",
+      "loai": "PhuLuc",
+      "ma": "ISC App.G",
+      "cap": 1,
+      "tieu_de": "International Calendar",
+      "text": "APPENDIX G TO THE INTERNATIONAL SPORTING CODE"
+    },
+    {
+      "id": "muc_phuluc_ISC_G_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-G 1",
+      "cap": 2,
+      "text": "Provided an International Competition complies in all respects with the provisions of the Code and Appendices, the FIA will enter it on the International Calendar on application of the relevant ASN."
+    },
+    {
+      "id": "muc_phuluc_ISC_G_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-G 2",
+      "cap": 2,
+      "text": "The International Calendar will be submitted annually to the World Motor Sport Council for approval."
+    },
+    {
+      "id": "muc_phuluc_ISC_G_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-G 3",
+      "cap": 2,
+      "text": "The decisions of the World Motor Sport Council relating to the International Calendar are subject to the rights of appeal set out in the FIA Statutes and Code."
+    },
+    {
+      "id": "muc_phuluc_ISC_G_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-G 4",
+      "cap": 2,
+      "text": "Where two applications are received for the same date in the calendar and the World Motor Sport Council determines that it would be contrary to the interests of the sport to grant both and where no negotiated solution is possible, the Competition which has a longer history of holding its event on the day in question shall take prece dence."
+    }
+  ]
+}

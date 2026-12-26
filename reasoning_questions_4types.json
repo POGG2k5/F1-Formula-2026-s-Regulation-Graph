@@ -1,0 +1,130 @@
+[
+  {
+    "id": "R0001",
+    "category": "multi_step_reasoning",
+    "question": "If a Power Unit Manufacturer fails to submit the Power Unit Used Inventory Incremental List correctly and later enters an Accepted Breach Agreement, under what condition does the Cost Cap Administration still refer the manufacturer to the Cost Cap Adjudication Panel?",
+    "expected_nodes": [
+      "dieunho_E8_1_2_i",
+      "dieunho_E7_1_2_c"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận đa bước: nối từ hành vi Procedural Breach (E8.1.2.i) sang quy trình xử lý và điều kiện chuyển lên Cost Cap Adjudication Panel sau Accepted Breach Agreement (E7.1.2.c)."
+  },
+  {
+    "id": "R0002",
+    "category": "multi_step_reasoning",
+    "question": "When a team wants to replace an unused tyre with another identical unused tyre during an event, what sequential procedural steps and approvals must be satisfied before the replacement is valid?",
+    "expected_nodes": [
+      "khoan_B6_2_7"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận đa bước về quy trình thay thế lốp chưa sử dụng (B6.2.7) và các điều kiện ràng buộc đi kèm."
+  },
+  {
+    "id": "R0003",
+    "category": "multi_step_reasoning",
+    "question": "How does the definition of ADUO Period affect a Power Unit Manufacturer's reporting obligations and potential Procedural Breach assessment under the Financial Regulations?",
+    "expected_nodes": [
+      "dinhnghia_AppE1_ADUOPeriod",
+      "dieunho_E8_1_2_i"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận đa bước từ định nghĩa ADUO Period (AppE1.ADUOPeriod) đến nghĩa vụ báo cáo và đánh giá vi phạm thủ tục (E8.1.2.i)."
+  },
+  {
+    "id": "R0004",
+    "category": "exception_override",
+    "question": "In restricted CFD simulations, teams are generally prohibited from changing mesh resolution or switching between wind tunnel and track environments—are there any permitted exceptions or specific conditions where adjustments are allowed?",
+    "expected_nodes": [
+      "dieunho_E8_1_2_i"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận ngoại lệ: kiểm tra quy tắc cấm trong restricted CFD simulations và các điều khoản ngoại lệ/loại trừ đi kèm."
+  },
+  {
+    "id": "R0005",
+    "category": "exception_override",
+    "question": "Under what exceptional circumstances is a Power Unit Manufacturer excused from a Procedural Breach referral to the Cost Cap Adjudication Panel despite an Accepted Breach Agreement?",
+    "expected_nodes": [
+      "dieunho_E7_1_2_c"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận ngoại lệ: xác định các trường hợp ngoại lệ trong quy trình chuyển hồ sơ lên Cost Cap Adjudication Panel (E7.1.2.c)."
+  },
+  {
+    "id": "R0006",
+    "category": "exception_override",
+    "question": "Are there any exceptions to the rule prohibiting teams from replacing an unused tyre with another identical unused tyre outside the standard allocation?",
+    "expected_nodes": [
+      "khoan_B6_2_7"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận ngoại lệ: đối chiếu quy định thay thế lốp chưa sử dụng (B6.2.7) với các trường hợp ngoại lệ."
+  },
+  {
+    "id": "R0007",
+    "category": "cross_regulation_synthesis",
+    "question": "Compare how Procedural Breaches in Power Unit Financial Regulations (E8.1.2.i) and referral rules (E7.1.2.c) interact with the ADUO Period definition (AppE1.ADUOPeriod).",
+    "expected_nodes": [
+      "dieunho_E8_1_2_i",
+      "dieunho_E7_1_2_c",
+      "dinhnghia_AppE1_ADUOPeriod"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận tổng hợp liên quy định: kết nối phần định nghĩa (Appendix E1) với các điều khoản vi phạm và xử lý (E7, E8)."
+  },
+  {
+    "id": "R0008",
+    "category": "cross_regulation_synthesis",
+    "question": "If a team's tyre replacement under Sporting Regulations (B6.2.7) incurs additional logistics or hardware costs, how do those costs interact with Financial Regulations reporting?",
+    "expected_nodes": [
+      "khoan_B6_2_7",
+      "dieunho_E8_1_2_i"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận tổng hợp liên quy định giữa Sporting Regulations (B6.2.7) và Financial Regulations."
+  },
+  {
+    "id": "R0009",
+    "category": "cross_regulation_synthesis",
+    "question": "How do technical/operational restrictions on tyre usage and CFD simulations relate to financial compliance and breach referral mechanisms?",
+    "expected_nodes": [
+      "khoan_B6_2_7",
+      "dieunho_E7_1_2_c"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận tổng hợp liên quy định: liên kết quy định vận hành/kỹ thuật với cơ chế tuân thủ tài chính."
+  },
+  {
+    "id": "R0010",
+    "category": "scenario_compliance",
+    "question": "Scenario: A Power Unit Manufacturer discovers an error in its Power Unit Used Inventory Incremental List after the ADUO Period closes. What breach classification applies and what is the next procedural step?",
+    "expected_nodes": [
+      "dieunho_E8_1_2_i",
+      "dinhnghia_AppE1_ADUOPeriod",
+      "dieunho_E7_1_2_c"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận tình huống thực tế: áp dụng đồng thời định nghĩa ADUO Period, quy định Procedural Breach và quy trình chuyển xử lý."
+  },
+  {
+    "id": "R0011",
+    "category": "scenario_compliance",
+    "question": "Scenario: Before qualifying, a team notices one of its unused tyres has a manufacturing defect and wants to swap it for an identical unused tyre. Is this compliant and what rule governs it?",
+    "expected_nodes": [
+      "khoan_B6_2_7"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận tình huống thực tế: áp dụng khoản B6.2.7 vào tình huống thay lốp trước vòng phân hạng."
+  },
+  {
+    "id": "R0012",
+    "category": "scenario_compliance",
+    "question": "Scenario: A Power Unit Manufacturer signs an Accepted Breach Agreement with the Cost Cap Administration but fails to meet the agreed terms. What happens next?",
+    "expected_nodes": [
+      "dieunho_E7_1_2_c"
+    ],
+    "expected_exceptions": [],
+    "description": "Suy luận tình huống thực tế: áp dụng điều khoản E7.1.2.c khi vi phạm thỏa thuận Accepted Breach Agreement."
+  }
+]

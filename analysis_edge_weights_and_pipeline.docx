@@ -1,0 +1,337 @@
+# Phân Tích EDGE_WEIGHTS, Benchmark & Pipeline
+
+---
+
+## 1. EDGE_WEIGHTS đóng vai trò gì cho công thức tính MRR?
+
+### 1.1. EDGE_WEIGHTS là gì?
+
+`EDGE_WEIGHTS` được định nghĩa trong [config.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/config.py#L62-L83) — là một dictionary ánh xạ **loại cạnh (relationship type)** sang **trọng số quan trọng** (0.0 → 1.0):
+
+```python
+EDGE_WEIGHTS = {
+    "NGOAI_LE":       0.9,   # Ngoại lệ — rất quan trọng
+    "BAT_CHAP":       0.9,   # Bất chấp — rất quan trọng
+    "PHU_THUOC":      0.8,   # Phụ thuộc
+    "TUAN_THU":       0.8,   # Tuân thủ
+    ...
+    "NHAC_TOI":       0.2,   # Nhắc tới — ít quan trọng
+    "AP_DUNG":        0.2,   # Áp dụng — ít quan trọng
+}
+```
+
+### 1.2. EDGE_WEIGHTS tác động vào MRR như thế nào?
+
+`EDGE_WEIGHTS` **KHÔNG trực tiếp nằm trong công thức MRR**, mà tác động **gián tiếp** thông qua việc quyết định **thứ tự xếp hạng (ranking)** các node trong kết quả Hybrid Graph Search. Chuỗi tác động như sau:
+
+```mermaid
+flowchart LR
+    A["EDGE_WEIGHTS"] --> B["Graph Path Score"]
+    B --> C["Combined Score"]
+    C --> D["Thứ tự ranking<br/>các node trả về"]
+    D --> E["Vị trí rank của<br/>node đúng (ground truth)"]
+    E --> F["MRR = 1/rank"]
+```
+
+#### Bước chi tiết trong code [graph_retriever.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/graph_retriever.py#L328-L342):
+
+**Bước 1 — Tính Graph Path Score cho mỗi node:**
+```python
+# Dòng 335: Lấy trọng số w từ EDGE_WEIGHTS theo loại cạnh
+w = config.EDGE_WEIGHTS.get(e["type"], 0.4)
+
+# Dòng 336: Nhân với hệ số giảm theo hop (HOP_DECAY = 0.7)
+decay = config.HOP_DECAY ** (e.get("hop", 1) - 1)
+edge_scores.append(w * decay)
+
+# Dòng 339: Graph score = max của tất cả edge scores liên quan
+graph_score = max(edge_scores) if edge_scores else 0.0
+```
+
+**Bước 2 — Tính Combined Score (Hybrid Score):**
+```python
+# Dòng 342: Công thức kết hợp với alpha = 0.8
+combined_score = (alpha * vec_sim) + ((1.0 - alpha) * graph_score)
+#                 80% Vector Sim   +   20% Graph Path Score
+```
+
+**Bước 3 — Bonus cho Exception nodes:**
+```python
+# Dòng 346: Node ngoại lệ được cộng thêm 0.25 điểm
+if is_exception:
+    combined_score += 0.25
+```
+
+**Bước 4 — Sắp xếp & Chọn nodes → Ảnh hưởng ranking → Ảnh hưởng MRR:**
+
+Trong [benchmark_500.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/benchmark_500.py#L424-L429), MRR được tính:
+```python
+hyb_rank = 0
+for r, nid in enumerate(hyb_top10_ids, 1):
+    if nid in expected_nodes:
+        hyb_rank = r
+        break
+hyb_mrr = (1.0 / hyb_rank) if hyb_rank > 0 else 0.0
+```
+
+### 1.3. Ví dụ cụ thể về tác động của EDGE_WEIGHTS
+
+| Tình huống | EDGE_WEIGHT | Graph Score | Combined Score | Rank | MRR |
+|---|---|---|---|---|---|
+| Node A kết nối qua `NGOAI_LE` (hop 1) | 0.9 | 0.9 × 1.0 = **0.90** | 0.8×0.7 + 0.2×0.9 = **0.74** | 1 | **1.000** |
+| Node B kết nối qua `THAM_CHIEU` (hop 1) | 0.85 | 0.85 × 1.0 = **0.85** | 0.8×0.6 + 0.2×0.85 = **0.65** | 2 | **0.500** |
+| Node C kết nối qua `NHAC_TOI` (hop 2) | 0.2 | 0.2 × 0.7 = **0.14** | 0.8×0.5 + 0.2×0.14 = **0.43** | 5 | **0.200** |
+
+> [!IMPORTANT]
+> **Tóm lại**: EDGE_WEIGHTS quyết định mức độ ưu tiên của các loại quan hệ pháp lý khác nhau. Trọng số cao (0.9) cho `NGOAI_LE`, `BAT_CHAP` giúp các điều khoản ngoại lệ luôn được xếp hạng cao → cải thiện ranking → cải thiện MRR. Trọng số thấp (0.2) cho `NHAC_TOI`, `AP_DUNG` khiến các liên kết ít quan trọng bị xếp hạng thấp hơn.
+
+---
+
+### 1.4. Benchmark là gì và đóng vai trò gì?
+
+#### Benchmark là gì?
+
+**Benchmark** (bộ kiểm thử chuẩn) là một **tập câu hỏi có đáp án sẵn (ground truth)** dùng để đánh giá định lượng hiệu năng của hệ thống truy xuất. Trong project này, benchmark được lưu tại [benchmark_questions_500.json](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/benchmark_questions_500.json).
+
+Mỗi câu hỏi benchmark có cấu trúc:
+```json
+{
+    "id": "Q001",
+    "category": "exception",           // Nhóm: single_hop, exception, cross_regulation, hierarchy
+    "question": "What specific exception applies under Article B1.1?",
+    "expected_nodes": ["khoan_B1_1_1", "khoan_B1_1_2"],  // ← Ground truth
+    "expected_exceptions": ["khoan_B1_1_1"],               // ← Ngoại lệ kỳ vọng
+    "description": "Dieu khoan ngoai le tai B1.1"
+}
+```
+
+#### Benchmark đóng vai trò gì?
+
+```mermaid
+flowchart TD
+    A["550 câu hỏi Benchmark<br/>(Ground Truth)"] --> B["Chạy hệ thống<br/>trên từng câu hỏi"]
+    B --> C["So sánh kết quả trả về<br/>với expected_nodes"]
+    C --> D["Tính Metrics"]
+    D --> E["Recall@5, Recall@10"]
+    D --> F["MRR (Mean Reciprocal Rank)"]
+    D --> G["Exception Coverage"]
+    D --> H["Graph Gain<br/>(Hybrid vs Vector)"]
+```
+
+Benchmark phục vụ **3 mục đích chính**:
+
+| Mục đích | Chi tiết |
+|---|---|
+| **1. Đánh giá Vector Search (Baseline)** | Chạy 550 câu hỏi chỉ bằng cosine similarity → tính Recall@10, MRR |
+| **2. Đánh giá Hybrid Graph (Proposed)** | Chạy 550 câu hỏi bằng Vector + Graph Traversal → tính cùng metrics |
+| **3. So sánh Graph Gain** | `Graph Gain = Hybrid_R@10 - Vector_R@10` → chứng minh Graph Reasoning cải thiện bao nhiêu % |
+
+#### 4 nhóm câu hỏi trong Benchmark:
+
+| Nhóm | Số câu | Mục đích kiểm thử |
+|---|---|---|
+| `single_hop` | ~194 | Tra cứu trực tiếp — Vector Search đủ tốt |
+| `exception` | ~46 | Ngoại lệ `NGOAI_LE`/`BAT_CHAP` — Vector thường bỏ sót |
+| `cross_regulation` | ~160 | Tham chiếu chéo liên Section — cần Graph Traversal |
+| `hierarchy` | ~150 | Phân cấp Section → Điều → Mục → Khoản — cần cây phân cấp |
+
+> [!TIP]
+> Benchmark chính là "bài thi" để chứng minh rằng Hybrid Graph Reasoning vượt trội hơn Vector Search thuần túy, đặc biệt ở nhóm Exception và Cross-Regulation — nơi mà chỉ tìm kiếm theo cosine similarity sẽ bỏ sót các liên kết logic trên đồ thị.
+
+---
+
+## 2. Pipeline: Từ dataset đến benchmark_500.py
+
+Dưới đây là thứ tự **6 bước** từ lúc xử lý dataset đến khi chạy được benchmark:
+
+```mermaid
+flowchart TD
+    subgraph "BƯỚC 0: Dữ liệu thô"
+        DS["📁 dataset/<br/>23 file JSON + relationships_full.json<br/>(11.054 nodes, 27.838 relationships)"]
+    end
+
+    subgraph "BƯỚC 1: Chuẩn bị & Làm giàu dữ liệu"
+        S1["📄 prepare_embeddings_data.py"]
+    end
+
+    subgraph "BƯỚC 2: Tạo Vector Embeddings"
+        S2["📄 embed_dataset_bgem3.py"]
+    end
+
+    subgraph "BƯỚC 3: Upload đồ thị lên Neo4j"
+        S3["📄 upload_to_neo4j.py"]
+    end
+
+    subgraph "BƯỚC 4: Cấu hình hệ thống"
+        S4["📄 config.py"]
+    end
+
+    subgraph "BƯỚC 5: Bộ truy xuất đồ thị"
+        S5["📄 graph_retriever.py"]
+    end
+
+    subgraph "BƯỚC 6: Chạy Benchmark"
+        S6["📄 benchmark_500.py"]
+    end
+
+    DS --> S1 --> S2 --> S3 --> S4 --> S5 --> S6
+```
+
+---
+
+### Bước 0 — Dữ liệu thô: `dataset/`
+
+📁 **Thư mục**: [dataset/](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/dataset)
+
+| Thành phần | Mô tả |
+|---|---|
+| 23 file JSON | Quy chuẩn FIA F1 (Regulations A–F, ISC, Appendices) chứa **11.054 nodes** |
+| `relationships_full.json` | **27.838 relationships** (phân cấp + logic) giữa các nodes |
+
+---
+
+### Bước 1 — Chuẩn bị dữ liệu: [prepare_embeddings_data.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/prepare_embeddings_data.py)
+
+```bash
+python prepare_embeddings_data.py
+```
+
+**Chức năng**: Đọc 23 file JSON + relationships → **làm giàu ngữ cảnh (Semantic Context Enrichment)** cho mỗi node
+
+**Các bước xử lý bên trong:**
+1. Hợp nhất 11.054 nodes từ 23 files
+2. Phân tích 27.838 relationships → xây dựng cây phân cấp (child→parent)
+3. Tạo breadcrumb path cho mỗi node (vd: `Section B > Điều B1 > Mục B1.1`)
+4. Kế thừa câu dẫn từ node cha (Ancestor Lead-in)
+5. Gộp thông tin ngoại lệ, tham chiếu chéo, thông số kỹ thuật
+6. Tạo trường `full_content_to_embed` — chuỗi văn bản hoàn chỉnh
+
+**Đầu ra:**
+- `enriched_chunks_for_embedding.json` (~24.6 MB)
+- `enriched_chunks_for_embedding.jsonl`
+
+---
+
+### Bước 2 — Tạo Embeddings: [embed_dataset_bgem3.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/embed_dataset_bgem3.py)
+
+```bash
+python embed_dataset_bgem3.py
+```
+
+**Chức năng**: Mã hóa 11.054 chunks bằng mô hình **BAAI/bge-m3** (1024-dim)
+
+**Các bước xử lý bên trong:**
+1. Đọc `enriched_chunks_for_embedding.json`
+2. Khởi tạo model `BAAI/bge-m3` (GPU nếu có, fallback CPU)
+3. Encode tất cả `full_content_to_embed` → vector 1024 chiều (L2-normalized)
+4. Lưu kết quả
+
+**Đầu ra:**
+- `embeddings_bgem3.npy` — ma trận (11054, 1024) ~43 MB
+- `metadata_bgem3.json` — metadata đồng bộ 1-1 với embeddings
+
+---
+
+### Bước 3 — Upload đồ thị: [upload_to_neo4j.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/upload_to_neo4j.py)
+
+```bash
+python upload_to_neo4j.py
+```
+
+**Chức năng**: Nạp toàn bộ 11.054 nodes + 27.838 relationships lên **Neo4j Graph Database**
+
+**Các bước xử lý bên trong:**
+1. Đọc nodes từ 23 file JSON
+2. Đọc relationships từ `relationships_full.json`
+3. Kết nối Neo4j (Aura Cloud)
+4. Xóa database cũ → tạo constraints & indexes
+5. Upload nodes theo batch (label `:Regulation` + label cụ thể theo `loai`)
+6. Upload relationships theo batch (giữ đầy đủ thuộc tính: `mo_ta`, `trich`, `cum_phap_ly`...)
+7. Xác minh kết quả upload
+
+**Đầu ra:** Neo4j database chứa đồ thị tri thức hoàn chỉnh
+
+---
+
+### Bước 4 — Cấu hình: [config.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/config.py)
+
+**Không cần chạy** — đây là file cấu hình được import bởi tất cả các script khác.
+
+Chứa:
+- Đường dẫn file dữ liệu
+- Thông tin kết nối Neo4j
+- Tham số embedding model (`BAAI/bge-m3`, dim=1024)
+- **Siêu tham số** Graph Search: `TOP_K_SEED=10`, `MAX_HOPS=2`, `HOP_DECAY=0.7`, `CONTEXT_BUDGET=20`
+- **`EDGE_WEIGHTS`** — trọng số cho từng loại cạnh
+- `HIERARCHY_TYPES` và `LOGIC_EDGE_TYPES`
+
+---
+
+### Bước 5 — Bộ truy xuất: [graph_retriever.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/graph_retriever.py)
+
+**Không cần chạy riêng** — được import như module bởi `benchmark_500.py`.
+
+Class `GraphRetriever` thực hiện pipeline 5 bước:
+1. **Vector Search** → tìm seed nodes (cosine similarity)
+2. **Ancestor Context** → truy vết cây phân cấp trên Neo4j
+3. **Multi-hop Expansion** → mở rộng qua cạnh logic (1-2 hops)
+4. **Exception Detection** → phát hiện `NGOAI_LE`/`BAT_CHAP`
+5. **Hybrid Reranking** → chấm điểm kết hợp Vector + Graph (**dùng EDGE_WEIGHTS ở đây**)
+
+---
+
+### Bước 6 — Chạy Benchmark: [benchmark_500.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/benchmark_500.py)
+
+```bash
+python benchmark_500.py                      # Chạy toàn bộ 550 câu
+python benchmark_500.py --limit 30           # Chạy nhanh 30 câu
+python benchmark_500.py --mode vector        # Chỉ chạy Vector Search (không cần Neo4j)
+python benchmark_500.py --category exception # Chỉ kiểm thử nhóm ngoại lệ
+```
+
+**Chức năng**: Đánh giá so sánh Vector Search vs Hybrid Graph trên 550 câu hỏi
+
+**Các bước xử lý bên trong:**
+1. Sinh 550 câu hỏi benchmark (nếu chưa có file `benchmark_questions_500.json`)
+2. Nạp embeddings + metadata + model
+3. Kết nối Neo4j (nếu mode hybrid/compare)
+4. Với mỗi câu hỏi:
+   - Chạy **Vector Search** → top 10 node IDs
+   - Chạy **Hybrid Graph** → top 10 node IDs (qua `GraphRetriever`)
+   - So sánh với `expected_nodes` → tính Recall@5, Recall@10, MRR, Exception Coverage
+5. Xuất bảng kết quả tổng hợp + lưu JSON
+
+**Đầu ra:**
+- Bảng so sánh trên console
+- `benchmark_results_500.json`
+
+---
+
+## Tổng kết Flow hoàn chỉnh
+
+```
+dataset/ (23 JSON + relationships_full.json)
+    │
+    ▼
+[1] prepare_embeddings_data.py
+    │  → enriched_chunks_for_embedding.json
+    ▼
+[2] embed_dataset_bgem3.py
+    │  → embeddings_bgem3.npy + metadata_bgem3.json
+    ▼
+[3] upload_to_neo4j.py
+    │  → Neo4j Graph Database (11.054 nodes, 27.838 rels)
+    ▼
+[4] config.py (cấu hình EDGE_WEIGHTS, siêu tham số)
+    │
+    ▼
+[5] graph_retriever.py (module: Vector + Graph + Reranking)
+    │
+    ▼
+[6] benchmark_500.py
+    │  → Bảng so sánh Vector vs Hybrid
+    │  → benchmark_results_500.json
+```
+
+> [!NOTE]
+> Ngoài ra còn có [evaluate_reasoning.py](file:///c:/Users/Admin/Downloads/ML_Nhom%2010/evaluate_reasoning.py) — bản đánh giá nhỏ hơn (20 câu hỏi) dùng cho testing nhanh, cùng logic tương tự benchmark_500.py.

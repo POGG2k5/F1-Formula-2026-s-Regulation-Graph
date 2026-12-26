@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_B",
+      "loai": "PhuLuc",
+      "ma": "ISC App.B",
+      "cap": 1,
+      "tieu_de": "Stewards Penalty Guidelines",
+      "text": "APPENDIX B: STEWARDS PENALTY GUIDELINES IMPORTANT NOTES"
+    },
+    {
+      "id": "muc_phuluc_ISC_B_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 1",
+      "cap": 2,
+      "text": "This document serves as a GUIDELINE ONLY."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 2",
+      "cap": 2,
+      "text": "Penalties are imposed not only to punish but also to deter future violations."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 3",
+      "cap": 2,
+      "text": "Stewards have the authority to decide what penalty to enforce in the event of a breach of the FIA International Sporting Code (ISC) and/or the applicable FIA regulations. Stewards retain the discretion to consider any mitigating and/or aggravating or extenuating circumstances as well as the nature and location of the Event, to tailor the penalty to the specific situation. The table below serves as a guideline to assist stewards in determining fines for violations of certain articles of the ISC."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 4",
+      "cap": 2,
+      "text": "Mitigating circumstances can include, but are not limited to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_4_a",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B 4.a",
+      "cap": 3,
+      "text": "Mitigating circumstances can include, but are not limited to: The status of the driver (e.g., unpaid amateur, rookie professional, or high-profile, longstanding professional driver);",
+      "cau_dan": "Mitigating circumstances can include, but are not limited to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_4_b",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B 4.b",
+      "cap": 3,
+      "text": "Mitigating circumstances can include, but are not limited to: The status or profile of the championship in which the offence occurred;",
+      "cau_dan": "Mitigating circumstances can include, but are not limited to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_4_c",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B 4.c",
+      "cap": 3,
+      "text": "Mitigating circumstances can include, but are not limited to: Personal circumstances relating to the alleged offender such as:",
+      "cau_dan": "Mitigating circumstances can include, but are not limited to:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_B_4_c_i",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-B 4.c.i",
+      "cap": 4,
+      "text": "Mitigating circumstances can include, but are not limited to: Personal circumstances relating to the alleged offender such as: reaction to offensive, aggressive or abusive behaviour by another,",
+      "cau_dan": "Mitigating circumstances can include, but are not limited to: Personal circumstances relating to the alleged offender such as:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_B_4_c_ii",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-B 4.c.ii",
+      "cap": 4,
+      "text": "Mitigating circumstances can include, but are not limited to: Personal circumstances relating to the alleged offender such as: in the case of ISC Art 12.2.1.p, a pre-advised medical condition verified by medical practitioner.",
+      "cau_dan": "Mitigating circumstances can include, but are not limited to: Personal circumstances relating to the alleged offender such as:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_4_d",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B 4.d",
+      "cap": 3,
+      "text": "Mitigating circumstances can include, but are not limited to: The alleged offender’s previous record of good behaviour.",
+      "cau_dan": "Mitigating circumstances can include, but are not limited to:"
+    },
+    {
+      "id": "muc_phuluc_ISC_B_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 5",
+      "cap": 2,
+      "text": "Aggravating circumstance can include, but are not limited to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_5_a",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B 5.a",
+      "cap": 3,
+      "text": "Aggravating circumstance can include, but are not limited to: Premeditated actions as determined by the Stewards",
+      "cau_dan": "Aggravating circumstance can include, but are not limited to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_5_b",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B 5.b",
+      "cap": 3,
+      "text": "Aggravating circumstance can include, but are not limited to: Multiple offenses, especially if occurring within a short period of time",
+      "cau_dan": "Aggravating circumstance can include, but are not limited to:"
+    },
+    {
+      "id": "muc_phuluc_ISC_B_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 6",
+      "cap": 2,
+      "text": "Abuse of officials will be considered misconduct under ISC Article 12.2.1.l and will result in the imposition of a sporting penalty (see table below)."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 7",
+      "cap": 2,
+      "text": "Penalties for a first offence in a two-year period, except in cases of abuse of officials or breach of ISC Article 12.2.1.n, may be reduced as a mitigating measure, which may include imposing a fully suspended penalty or, in exceptional circumstances, issuing a formal warning."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B 8",
+      "cap": 2,
+      "text": "Alleged offences of ISC Articles 12.2.1.f or 12.2.1.l that occur in “non-controlled” environments (#examples below) may be treated as private conversations, except where multiple breaches occur within a short period of time, involve racial or discriminatory language, or include abuse of officials."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_T1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B T1",
+      "cap": 2,
+      "tieu_de": "Penalty Guidelines Table",
+      "text": "[Table: Offences | ISC Article | Penalty Guideline Range] *The fine of €5,000 may be increased or reduced based on the mitigating or aggravating circumstances referred to in Notes 4 and 5 above. FIA Championships, cups, trophies, challenges or series are encouraged to specify such an amount in their relevant penalty guidelines, if any. For FIA World Championships, multiples of 2 or 3 may be considered when the seriousness of the offence warrants a higher penalty."
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_T1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B T1.1",
+      "cap": 3,
+      "text": "Any words, deeds or writings that have caused moral injury or loss to the FIA, its bodies, its members or its executive officers, and more generally on the interest of motor sport and on the values defended by the FIA. — ISC Article: ISC 12.2.1.f; Penalty Guideline Range: If the offence occurs in a controlled environment, a fine of up to €5,000* may be imposed, depending on mitigating or aggravating circumstances. For very serious offences, more severe penalties under the ISC may be imposed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_T1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B T1.2",
+      "cap": 3,
+      "text": "Any Misconduct. To be understood in particular, but not limited to: - the general use of language (written or verbal), gesture and/or sign that is offensive, insulting, coarse, rude or abusive and might reasonably be expected or be perceived to be coarse or rude or to cause offense, humiliation or to be inappropriate, - assaulting (elbowing, kicking, punching, hitting, etc.), - incitement to do any of the above. — ISC Article: ISC 12.2.1.l; Penalty Guideline Range: If the offence occurs in a controlled environment, a fine of up to €5,000* may be imposed, depending on mitigating or aggravating circumstances. For very serious offences, more severe penalties under the ISC may be imposed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_T1_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B T1.3",
+      "cap": 3,
+      "text": "Any Misconduct involving the abuse of officials. — ISC Article: ISC 12.2.1.l; Penalty Guideline Range: Sporting Penalty (**examples below)"
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_T1_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B T1.4",
+      "cap": 3,
+      "text": "Any public incitement to violence or hatred. — ISC Article: ISC 12.2.1.n; Penalty Guideline Range: A fine of up to €20,000. For very serious offenses, more severe penalties under the ISC may be imposed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_T1_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B T1.5",
+      "cap": 3,
+      "text": "The general making and display of political, religious and personal statements or comments notably in violation of the general principle of neutrality promoted by the FIA under its Statutes, unless previously approved in writing by the FIA for International Competitions, or by the relevant ASN for National Competitions within their jurisdiction — ISC Article: ISC 12.2.1.o; Penalty Guideline Range: A fine of up to €20,000. For very serious offenses, more severe penalties under the ISC may be imposed. A public apology and repudiation of comments may be also required."
+    },
+    {
+      "id": "khoan_phuluc_ISC_B_T1_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-B T1.6",
+      "cap": 3,
+      "text": "Failure to comply with the instructions of the FIA regarding the appointment and participation of persons during official ceremonies at any Competition counting towards a FIA Championship, Series or Cup. — ISC Article: ISC 12.2.2.p; Penalty Guideline Range: A fine of up to €5,000* depending on mitigating or aggravating circumstances and may be suspended in whole or part for the first offence within a two-year period. If permitted the championship, series or cup regulations, alternative penalties may also apply***"
+    },
+    {
+      "id": "muc_phuluc_ISC_B_T2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B T2",
+      "cap": 2,
+      "tieu_de": "Examples of Sporting Penalties for abuse of officials",
+      "text": "Formula 1/2/3, Formula E: - if committed by a driver during competition (except in Sprint Session or Race): minimum 3 grid place penalty at the next race, - if committed by a team member during competition (except in Sprint session or Race): minimum 3 grid place penalty for both cars at the next race, - if committed during Sprint Session or Race by a driver or team member: minimum 5-second time penalty for the driver (subject to escalation if needed). Rallies: 2-minute time penalty"
+    },
+    {
+      "id": "muc_phuluc_ISC_B_T3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B T3",
+      "cap": 2,
+      "tieu_de": "Alternate penalties",
+      "text": "If permitted by the regulations of the Championships, cups, trophies, challenges or series regulations, alternative penalties (instead of fines) may also be apply, such as loss of practice time, or requiring the driver to dedicate an hour to FIA promotional activities at an event."
+    },
+    {
+      "id": "muc_phuluc_ISC_B_T4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-B T4",
+      "cap": 2,
+      "tieu_de": "Controlled and Non-Controlled Environments",
+      "text": "Controlled Environment: includes media conferences, interviews and podiums, and in rallies, the ceremonial start and service park. Non-Controlled Environments: includes radio transmissions between car and team, recordings made while on circuit, on a rally stage, or on a rally road section, as well as at the end of a rally stage. It may also cover recordings made outside of controlled environments, particularly where the person recorded may not be aware they are being recorded."
+    }
+  ]
+}

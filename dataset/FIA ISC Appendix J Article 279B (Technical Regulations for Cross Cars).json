@@ -1,0 +1,1896 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_J279B",
+      "loai": "PhuLuc",
+      "ma": "ISC App.J279B",
+      "cap": 1,
+      "tieu_de": "Appendix J Article 279B - Technical Regulations for Cross Cars",
+      "text": "ANNEXE J / APPENDIX J – ARTICLE 279B Technical Regulations for Cross Cars [Table: Date d'application-Date of application | Date de publication-Date of publication] Art. 2.2 | Immediate | 11.12.2025 Art. 4.14.2 | Immediate | 11.12.2025 Art. 5.1 | Immediate | 11.12.2025 Art. 5.2 | Immediate | 11.12.2025 Art. 6.4 | Immediate | 11.12.2025 Art. 11.1 | Immediate | 11.12.2025 Appendix 1 | Immediate | 20.01.2026 Appendix 1 | Immediate | 20.04.2026 Art. 2.7 | Immediate | 29.06.2026 Appendix 1 | Immediate | 29.06.2026 Art. 12.5.8 | 2027 | 29.06.2026 Art. 14.2 | 2027 | 29.06.2026 Appendix 1 | Immediate | 07.10.2026"
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 1",
+      "cap": 2,
+      "tieu_de": "DEFINITION"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 1.1",
+      "cap": 3,
+      "text": "Cross Car (XC) and Cross Car Junior (XC Jr.) : Rear engine 4-wheeled single-seater land vehicles, solely designed for races on off-road circuits, with a multitubular space frame chassis which must have a safety cage as an integral part of the chassis, as defined in Article 12. The propelling device and steering are controlled by a driver on board the vehicle. The vehicles must be 2-wheel rear drive. Unless expressly stated in these regulations, all articles apply to the Cross Car (XC) and Cross Car Junior (XC Jr.) categories."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_1_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 1.1.1",
+      "cap": 4,
+      "tieu_de": "Dangerous construction",
+      "text": "A car, the construction of which is deemed dangerous, may be disqualified by the Stewards of the competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 1.2",
+      "cap": 3,
+      "tieu_de": "Technical passport",
+      "text": "For FIA championships, the FIA technical passport must be presented at scrutineering for the competition. In addition, the markings linked to the technical passport must not be removed under any circumstances."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 2",
+      "cap": 2
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.1",
+      "cap": 3,
+      "text": "All modifications which are not explicitly allowed by the present regulations are forbidden. An authorised modification may not entail a non-authorised modification."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.1.1",
+      "cap": 4,
+      "tieu_de": "Optional devices",
+      "text": "If a device is optional, it must be fitted in a way that complies with regulations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.2",
+      "cap": 3,
+      "tieu_de": "Material",
+      "text": "Unless explicitly authorised by the present regulations, the use of the following material is prohibited unless they correspond exactly to the material of the original part or of a powertrain homologated part: • Titanium alloy • Magnesium alloy (< 3 mm thick) • Ceramics • Composite or fibre-reinforced material Titanium alloy is permitted for quick release connectors of the braking circuit. The use of composite material (cf. Article 251-2.1.11.c) is authorised for the following elements: • Homologated parts of the powertrain • External air filter mounting parts (Art. 4.12) • Air ducts for cooling (cockpit and boot / radiators / intercooler / engine ancillaries / brakes) • Seats • Supports and fixings fitted inside the cockpit (except seat brackets) • Driver footrest • Console / support for switches • Bodywork protections (side, floor, wheel arch) • Bodywork • Underbody protections • Supports and fixings fitted inside the engine compartment (except engine supports / transmission supports) • Fuel tank internals • Electric connecting box • Brake pads • Rear aerodynamic devices"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.3",
+      "cap": 3,
+      "text": "Screws, nuts and bolts. Unless explicitly authorised by the present regulations or unless it corresponds exactly to the material of the original part, all threaded fasteners must be manufactured from iron-based alloy. Powertrain homologated parts are exempted from this requirement."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.3.1",
+      "cap": 4,
+      "tieu_de": "Damaged threads",
+      "text": "Damaged threads can be repaired by screwing on a new thread with the same interior diameter (\"helicoil\" type)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.4",
+      "cap": 3,
+      "tieu_de": "Fuel – combustive",
+      "text": "The cars must use fuels - combustives complying with Article 252- 9.1. of Appendix J."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.4.1",
+      "cap": 4,
+      "tieu_de": "Oxidant"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.5",
+      "cap": 3,
+      "tieu_de": "Driving aids",
+      "text": "Unless explicitly authorised by the present regulations, any driving aid system is prohibited (ABS / ASR / Traction Control / ESP…). Any such system must be rendered inoperative."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.5.1",
+      "cap": 4,
+      "text": "Chassis"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.5.2",
+      "cap": 4,
+      "text": "Bodywork"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_5_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.5.3",
+      "cap": 4,
+      "text": "Seat"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_2_5_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 2.5.5",
+      "cap": 4,
+      "text": "Cockpit 2.7 Fuel tank ARTICLE 253 (Safety equipment) 3. Lines and pumps 14. FIA approved safety fuel tanks"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.6",
+      "cap": 3,
+      "tieu_de": "Energy recovery",
+      "text": "Any energy- recovery system other than that provided by the engine is prohibited. Any exhaust energy recovery system is prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.7",
+      "cap": 3,
+      "tieu_de": "Telemetry / Voice communications",
+      "text": "Any form of wireless data transmission between the vehicle and any person and/or equipment is prohibited while the car is on the track. This definition does not include: • Voice radio communications between the driver and his/her team • Transponder from the official timekeeping, and • Automatic timing recording. None of the previously mentioned transmission data may in any way be connected with any other system of the car (except for an independent cable to the battery only). On-board data recorders are permitted. These systems, with or without a memory, may permit only the reading of : • An X/Y/Z accelerometer according to the following coordinates: • GPS data • Lap times • CAN data transmitted by the homologated ECU and software. The transmission of data by radio and/or telemetry is prohibited. On-board TV cameras are not included in the above definitions. However, the equipment and supports must first be approved at scrutineering."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.8",
+      "cap": 3,
+      "tieu_de": "GPS Units",
+      "text": "GPS Units are allowed as long as : • there is no wire or wireless connection with any of the electronic systems of the car. This definition includes in particular the dashboard, meters, the engine management unit, etc."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_2_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 2.9",
+      "cap": 3,
+      "tieu_de": "On-Board competitors’ camera",
+      "text": "The fixing device must withstand a deceleration of 25g without detaching, must be inside the cockpit and must be approved by the scrutineers. The camera must not hinder the driver’s visibility, exit or extrication in case of emergency."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 3",
+      "cap": 2,
+      "tieu_de": "PRESCRIPTIONS FOR CROSS CARS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 3.1",
+      "cap": 3,
+      "text": "These cars must comply with the following Articles of Appendix J : ARTICLE 251 (Classification and definitions) 2.1.9 Mechanical components 2.2 Dimensions 2.3.1 Cylinder capacity 2.3.8 Engine compartment"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_3_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 3.2",
+      "cap": 3,
+      "tieu_de": "Dimensions"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_3_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 3.2.1",
+      "cap": 4,
+      "tieu_de": "Maximum car dimensions",
+      "text": "Overall length = 2600 mm Overall width = 1600 mm (excluding mudguards) Height = 1480 mm (excluding engine water radiator air intake and roof competition number)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_3_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 3.2.2",
+      "cap": 4,
+      "tieu_de": "Air intake",
+      "text": "For cars with liquid cooling, an air intake of maximum 150 mm above the roof over its entire width is allowed, and on either side of the main rollbar in the form of scoops. Its width may not exceed 150 mm beyond the main rollbar."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_3_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 3.2.3",
+      "cap": 4,
+      "tieu_de": "Wheelbase",
+      "text": "The wheelbase and tracks are free, within the limit of the above."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_3_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 3.2.4",
+      "cap": 4,
+      "tieu_de": "Ground clearance",
+      "text": "No part of the car must touch the ground when all the tyres on one side are deflated. This test must be carried out on a flat surface under race conditions (driver on board)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_3_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 3.3",
+      "cap": 3,
+      "tieu_de": "Weight",
+      "text": "Minimum weight of the vehicle, with the driver wearing his full racing apparel on board, and with the fluids remaining at the moment at which the measurement is taken XC - Cross Car : 425 kg minimum XC Jr - Cross Car Junior : 410 kg minimum Minimum weight of the vehicle with neither the driver nor his full racing apparel and with the fluids remaining at the moment at which the measurement is taken. Minimum weight: 345 kg At no time during the competition may a vehicle weigh less than this minimum weight."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_3_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 3.3.1",
+      "cap": 4,
+      "tieu_de": "Ballast",
+      "text": "It is permitted to complete the weight of the car by one or several ballasts, provided that they are strong and unitary blocks, fixed to the chassis by means of tools with the possibility to fix seals and placed outside the cockpit at the floor level. The securing system must be able to withstand a deceleration of 25 g."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_3_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 3.3.2",
+      "cap": 4,
+      "tieu_de": "Measurements",
+      "text": "All measurements must be made while the car is stationary on a flat horizontal surface."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 4",
+      "cap": 2,
+      "tieu_de": "ENGINE"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.1",
+      "cap": 3,
+      "tieu_de": "General",
+      "text": "The engine must not undergo any modifications compared to the homologated engine unless such modifications are explicitly allowed by the present regulations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.2",
+      "cap": 3,
+      "tieu_de": "Positions and inclination of the engine",
+      "text": "Free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.3",
+      "cap": 3,
+      "tieu_de": "Engine supports",
+      "text": "Free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.4",
+      "cap": 3,
+      "tieu_de": "Gaskets",
+      "text": "Free with the exception of the cylinder head gasket."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.5",
+      "cap": 3,
+      "tieu_de": "Injection",
+      "text": "Homologated. Only one ECU may be present in the vehicle; its location is free. It is forbidden to install any electronic units other than a dashboard and/or a logger in the vehicle. All other devices must be only passive sensors. The wiring schematic must strictly respect the one provided by the ECU supplier. An ECU interface connector, standard 9-PIN D-SUB female, must be located inside the cockpit, accessible at any time without the need to dismount parts. D-SUB pin description see Drawing 279B-15. Dessin / Drawing 279B-15"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.5.1",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Injection",
+      "text": "Homologated. Only the engine mapping may be modified. Only one ECU may be present in the vehicle; its location is free. It is forbidden to install any electronic units other than a dashboard in the vehicle. All other devices must only be passive sensors."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.5.2",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Dashboard",
+      "text": "Coming from a series model of motorbike fitted with the engine eligible in the XC Jr. category. No modifications allowed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.6",
+      "cap": 3,
+      "tieu_de": "Ignition",
+      "text": "Homologated. The make and type of the spark plugs and leads are free. The use of ceramics for spark plugs is authorised."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.7",
+      "cap": 3,
+      "tieu_de": "Dynamos, alternators, batteries",
+      "text": "Dynamos and alternators may be removed, but each car must have an on-board battery. The use of any outside source of energy to start the engine of the car on the grid or during a race is forbidden."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_7_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.7.1",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Dynamos, alternateurs",
+      "text": "Homologated. The use of any outside source of energy to start the engine of the car on the grid or during a race is forbidden."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.8",
+      "cap": 3,
+      "tieu_de": "Starting on board the car",
+      "text": "A starter with an electric or other source of energy on board, operable by the driver when seated in the seat, is mandatory. The use of any outside source of energy to start the engine of the car on the grid or during a race is forbidden."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.9",
+      "cap": 3,
+      "tieu_de": "Exhaust system",
+      "text": "The exhaust must conform to the homologated dimensions. The dimension of the average length of the exhaust pipe tubes must be within the tolerances indicated in the Cross Car engine homologation forms. It must include the homologated silencer and one of the catalytic converters listed in FIA Technical List n°8. The exit of the exhaust pipe must be situated at the rear of the car, behind the wheel axis, at least 200 mm from the ground and within the perimeter of the car. Exhaust pipe outlets which point downwards are prohibited."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_9_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.9.1",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Exhaust System",
+      "text": "The exhaust system must conform with the following criteria: • Material restricted to Steel and Inox 304 or 316. • Minimal material thickness of 1.2 mm, measured at the uncurved parts. • Maximum external diameter of the primary pipes of 38.1 mm. • It must include the homologated silencer and one of the catalytic converters listed in FIA Technical List n°8. The exit of the exhaust pipe must be situated at the rear of the car, behind the wheel axis, at least 200 mm from the ground, and within the perimeter of the car. Exhaust pipe outlets which point downwards are prohibited."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_9_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.9.2",
+      "cap": 4,
+      "tieu_de": "Catalytic Converters",
+      "text": "Inlet and outlet cones and fixing brackets of a homologated catalytic converter may be added and/or modified."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.10",
+      "cap": 3,
+      "tieu_de": "Heat shielding of the exhaust system",
+      "text": "Authorised: • Directly on the exhaust system • On components in close proximity to the exhaust system, and it must be removable only with the use of tools. Adequate protection must be provided in order to prevent heated pipes from causing burns."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_11",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.11",
+      "cap": 3,
+      "tieu_de": "Sound level",
+      "text": "A limit of 100 dB/A is imposed for all cars. The noise must be measured in accordance with the FIA noise measuring procedure using a sonometer regulated at \"A\" and \"SLOW\", placed at an angle of 45° to, a distance of 500 mm from and at the same height as the exhaust outlet, with the car’s engine running at 4500 rpm."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_12",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.12",
+      "cap": 3,
+      "tieu_de": "Air box",
+      "text": "Homologated No modifications are allowed. Upstream of the air box, it is allowed to add one or more pipes (bonded and/or fixed with bolts to the air box) for the sole purpose of connecting external air filters without modifying the inlet section of the air box. Original air filter may be removed."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_12_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.12.1",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Air box",
+      "text": "Free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_13",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.13",
+      "cap": 3,
+      "tieu_de": "Intake manifold",
+      "text": "Homologated."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_14",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.14",
+      "cap": 3,
+      "tieu_de": "Throttle body",
+      "text": "Homologated. Should a second throttle body assembly not be controlled by the existing homologated ECU, it may be blocked in position."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_14_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.14.1",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Throttle body",
+      "text": "Homologated."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_4_14_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 4.14.2",
+      "cap": 4,
+      "tieu_de": "Cross Car Junior (XC Jr.) – Restrictor",
+      "text": "All engines must be fitted with two restrictors fixed to the throttle unit entrance. All the air necessary for feeding the engine must pass through these restrictors, which must respect Drawing 279B-16. • The maximum internal diameter of the restrictors must be 26.2 mm. • This diameter must be maintained for a minimum length of 6 mm. • This diameter must be complied with, regardless of temperature conditions. • The maximum length between the inlet of the restrictor and the throttle body is as defined in Drawing 279B-17. • Each restrictor must be connected to the relevant throttle body by means a single independent pipe. No connections between the pipes are allowed. • The external diameter of the restrictors is free. The mounting of the restrictors onto the throttle unit must only be carried out with superclamps. The heads of the screws of the superclamps must be pierced so that they may be sealed. Checking of the maximum internal diameter of the restrictor must be possible anytime without removing seals from the superclamps. All restrictors must be made from a single material. Dessin / Drawing 279B-16 Dessin / Drawing 279B-17"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_15",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.15",
+      "cap": 3,
+      "tieu_de": "Throttle",
+      "text": "There must be a proven means of closing the throttle in the event of failure of the throttle linkage, by means of an external spring operating on each throttle spindle or slide."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_16",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.16",
+      "cap": 3,
+      "tieu_de": "Air filter",
+      "text": "Free as well as its position and numbers. Combustion air must not be taken from inside the cockpit."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_17",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.17",
+      "cap": 3,
+      "tieu_de": "Water radiator",
+      "text": "The water radiator and its capacity are free. Position of the coolant radiator: Free but forbidden and not visible in the cockpit. It must be located inside the bodywork. The air cooling lines upstream of the water radiator as well as the water pipes are free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_18",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.18",
+      "cap": 3,
+      "tieu_de": "Cooling system",
+      "text": "Water pump as homologated. The thermostat is free, as is the control system and the temperature at which the fan cuts in. The radiator cap and its locking system are free. The expansion chamber is free, provided that the capacity of the new chambers does not exceed 2.5 litres. The liquid cooling lines external to the engine block and their accessories are free. Lines of a different material and/or diameter may be used. No part of the cooling system may be inside the cockpit. The fans and their position are free, as are their electric looms. At any time, the maximum distance between the rear face of the radiator core and the rearmost part of the cooling fan blades is 150 mm. A duct may be fitted between the radiator core and the cooling fan. Any system for spraying water onto the engine water radiator is prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_19",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.19",
+      "cap": 3,
+      "tieu_de": "Engine oil cooling",
+      "text": "Oil pump as homologated. The oil radiators and their connections are free, provided that they are situated within the perimeter of the bodywork. No part of the cooling system may be inside the cockpit."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_20",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.20",
+      "cap": 3,
+      "tieu_de": "Oil tanks, engine water expansion chambers, oil and water radiators",
+      "text": "They must be isolated from the cockpit by means of bulkheads so that in the case of leakage or failure of a tank / radiator, no liquid may enter into the cockpit. Any tank containing oil must be situated in the main structure of the vehicle. If the lubrication system includes an open type sump breather, it must be equipped in such a way that the oil flows into a catch tank (minimum capacity : 1 litre)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_21",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.21",
+      "cap": 3,
+      "tieu_de": "Repairs",
+      "text": "It is possible to repair the following parts by welding: • Cylinder head cover • Cylinder head • Engine block • Oil pan • Intake and exhaust manifolds • Gearbox casing The weld must be strictly limited to the repair area, must respect the shape and must not change the function or performance of the part. A damaged dowel bore can be repaired using a bush with a maximum wall thickness of 4 mm, the length of which is no more than 2 mm greater than the original bore depth. Damaged threads can be repaired by screwing on a new thread with the same interior diameter (\"helicoil\" type)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_22",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.22",
+      "cap": 3,
+      "tieu_de": "Breathers",
+      "text": "Breathers may be removed and blanked."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_4_23",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 4.23",
+      "cap": 3,
+      "tieu_de": "Chain Guard",
+      "text": "One (1) unused fastening protrusion of the chain guard on the engine block can be removed."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 5",
+      "cap": 2,
+      "tieu_de": "FUEL CIRCUIT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 5.1",
+      "cap": 3,
+      "tieu_de": "Fuel pumps (except high pressure pumps)",
+      "text": "Fuel pumps (including their number) are free provided that they are installed : • either inside the fuel tank, • or outside the fuel tank, protected by a leak-proof and flameproof cover and must be outside the cockpit. The fuel pressure cannot be higher than the fuel pressure homologated with the engine. One petrol filter with a maximum unit capacity of 0.5 l may be added to the fuel feed circuit."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 5.2",
+      "cap": 3,
+      "tieu_de": "Petrol lines",
+      "text": "Flexibles lines must be of aviation quality. The installation is free, provided that the prescriptions of Article 253- 3 of Appendix J are respected."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_5_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 5.3",
+      "cap": 3,
+      "tieu_de": "Fuel tank",
+      "text": "The fuel tank must be homologated to one of the following FIA standards : FT3-1999, FT3.5-1999, FT5-1999. It must be in accordance with the specifications of Article 253-14. The capacity of the fuel tank is free, provided that it complies with the conditions of the fuel sampling regulations. The location of the fuel tank must respect the following conditions : Must not be located in the cockpit, must be situated behind the seat in side view and must be separated from the cockpit by a fireproof bulkhead. Must be mounted in a sufficiently protected location inside the base construction structure and be firmly attached to the car. The fuel tank must be isolated from the engine and the exhaust by a leak-proof, non-flammable metallic container with a minimum material thickness of 1.5 mm. The fuel circuit must comprise only the following parts : • One fuel supply outlet for the engine • One fuel sampling connector • One fuel return into the tank • One breather in conformity with Article 253-3.4 of Appendix J The storing of fuel on board the car at a temperature of more than 10° centigrade below the ambient temperature is forbidden"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_5_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 5.3.1",
+      "cap": 4,
+      "tieu_de": "Ageing of tanks",
+      "text": "The ageing of safety tanks entails a considerable reduction in the strength characteristics after approximately five years. No bladder may be used more than 5 years after the date of manufacture, unless inspected and recertified by the manufac- turer for a period of up to another two years. In order to allow the checking of the validity expiry date, a leak-proof cover plate, minimum 1.5 mm thick, made from non-flammable material, easily accessible and removable only with the use of tools, must be installed in the protection for FT3-1999, FT3.5-1999 or FT5- 1999 tanks."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_5_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 5.4",
+      "cap": 3,
+      "tieu_de": "Filling and venting",
+      "text": "The location of the filler caps or the two quick-action couplings for refuelling is free, but they must be leak-proof and must not protrude beyond the perimeter of the chassis and bodywork."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_5_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 5.5",
+      "cap": 3,
+      "tieu_de": "Fuel sampling connector",
+      "text": "The car must be fitted with a self-sealing connector for sampling fuel. This connector must be FIA approved (Technical List n°5) and be fitted on the fuel supply outlet for the engine. The connector must be placed in a non-lockable area inside the engine compartment. It must be possible for a pipe to be fitted to this connector."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 6",
+      "cap": 2,
+      "tieu_de": "ELECTRICAL EQUIPMENT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.1",
+      "cap": 3,
+      "tieu_de": "Wiring loom & Fuses",
+      "text": "Free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.2",
+      "cap": 3,
+      "tieu_de": "Circuit breakers",
+      "text": "Circuit breakers may be freely changed vis-à-vis their use, position, or number in the case of additional accessories."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.3",
+      "cap": 3,
+      "tieu_de": "Launch controll switch",
+      "text": "A launch control switch is prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.4",
+      "cap": 3,
+      "tieu_de": "Battery(ies)",
+      "text": "Each car must have an on-board battery. Make and type of battery(ies): The make, capacity and cables of the battery(ies) are free. Location of the battery(ies): Its (their) location is free. The battery must be of the dry type if it is in the cockpit. Battery fixing: Each battery must be securely fixed, and the positive terminal must be protected. The securing system must be attached to the chassis using a metal seat, made of steel sheet of 3 mm minimum thickness, with same dimension of the battery floor and two metal clamps with insulating covering, fixed by bolts and nuts. The mounting of these clamps must use at least 2 bolts per strap with a minimum diameter of 6 mm, and under each bolt a metal sheet of 3 mm minimum thickness and with a minimum surface of 20 cm2 beneath the floor of the battery. The securing system must be able to withstand a deceleration of 25 g. Wet battery: A wet battery must be covered by a leakproof cover, attached independently of the battery."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.5",
+      "cap": 3,
+      "tieu_de": "Alternator / Generator / Starter",
+      "text": "Must remain as homologated with the engine."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.6",
+      "cap": 3,
+      "tieu_de": "General circuit breaker",
+      "text": "The general circuit breaker must cut all electrical circuits, battery, alternator or dynamo, fuel pumps, lights, hooters, ignition, electrical controls, etc.) and must also stop the engine. It must be a spark-proof model and must be accessible from inside and outside the car. As for the outside, the triggering system of the circuit breaker must compulsorily be positioned on the lower part of the windscreen/metal grill mountings on the left side of the car. It must be marked by a red spark in a white-edged blue triangle with a base of at least 12 cm."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_6_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 6.7",
+      "cap": 3,
+      "tieu_de": "Lights",
+      "text": "Brake light: Each car must be fitted with a minimum of two red LED rear lights with a diameter of at least 80 mm (36 LEDs minimum) or with two rain lights approved by the FIA (FIA Technical List n°19) that work whenever the brakes are on. They must be positioned between 1400 mm and 800 mm above ground level and must be visible from the rear. They must be placed symmetrically in relation to the longitudinal axis of the car and in the same transverse plane. Rear light: Each car must be fitted with one red LED rear light with a diameter of at least 80 mm (36 LEDs minimum) or with a rain light approved by the FIA (FIA Technical List No. 19). It must be clearly visible from the rear, and it must be permanently switched on when the car is driving and must be positioned between 1400 mm and 800 mm above ground level. It must be possible for the driver sitting at his steering wheel to switch them on."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 7",
+      "cap": 2,
+      "tieu_de": "TRANSMISSION"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.1",
+      "cap": 3,
+      "tieu_de": "Type of gearbox",
+      "text": "The engine integrated gearbox must not undergo any modifi- cations compared to the homologated one unless such modifications are explicitly allowed by the present regulations. The principle of changing gears by using paddles on the steering wheel or steering column is prohibited. The transmission system must be activated and controlled only by the driver."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.2",
+      "cap": 3,
+      "tieu_de": "Gearshift control",
+      "text": "Location / type : free. The gear change mechanism must be manual, linked to a gear change lever directly by rods or cables only. The gear lever must be fixed on the chassis and can be adjustable. No air, electrical or hydraulic assisted gear change system is allowed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.3",
+      "cap": 3,
+      "tieu_de": "Cut-off sensor for gear command",
+      "text": "Permitted."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.4",
+      "cap": 3,
+      "text": "Free, but the two rear wheels must be attached to the same shaft, which may have universal joints. Any kind of differential is forbidden. A secondary chain drive is permitted. A reverse gear is recommended. The reverse gear efficiency check is carried out as follows: • A load cell is attached to a stable fixed point in the scrutineering area. • An adequate rope/strap is attached to the load cell. • The other end of the rope/strap is fixed to the front end of the vehicule. The measuring method must be as follows : • Surface must be asphalt. • The vehicule must pull the load cell in reverse gear a certain amount. Rear axle drive unit : If the car is equipped with a rear axle type drive unit, the competitor must have a technical form describing the operating principle and the number of teeth of the different gears. Traction control is prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.5",
+      "cap": 3,
+      "tieu_de": "Clutch",
+      "text": "The series production clutch, homologated with the engine, must be kept; only the friction discs and/or the springs can be replaced. The parts used must be able to be fitted in place of the original parts without any modification. The clutch must be exclusively operated and controlled by the foot of the driver. A centrifugal assisted clutch can be used if it is the model homologated with the engine. The centrifugal assistance homologated with the engine can be blocked in order to make it inoperative."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.6",
+      "cap": 3,
+      "tieu_de": "Master-cylinder",
+      "text": "Free."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_7_6_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 7.6.1",
+      "cap": 4,
+      "tieu_de": "Clutch fluid tank",
+      "text": "If inside the cockpit, it must be securely fastened and be protected by a leak-proof and flameproof cover or must be made out of metallic material."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.7",
+      "cap": 3,
+      "tieu_de": "Transmission shafts",
+      "text": "Transmission shafts are free but must be made of steel. In addition, the joints must be derived from a manufacturer’s model of automobile produced in a quantity of more than 2,500 units (may be modified)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_7_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 7.8",
+      "cap": 3,
+      "tieu_de": "Sensors",
+      "text": "Any sensor, contact switch or electric wire on the four wheels and gearbox is forbidden. A gear cut sensor is allowed. Exception: Only one sensor for displaying the speed of one front wheel is allowed."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 8",
+      "cap": 2,
+      "tieu_de": "SUSPENSION"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_8_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 8.1",
+      "cap": 3,
+      "tieu_de": "General",
+      "text": "It is forbidden to use active suspension (any system which allows control of flexibility, damping, height and/or attitude of the suspension when the car is in motion)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_8_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 8.2",
+      "cap": 3,
+      "tieu_de": "Joints (wishbones/links and suspension parts)",
+      "text": "Rubber, ball joint, plain bearing, bearings (ball, roller, needle) : free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_8_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 8.3",
+      "cap": 3,
+      "tieu_de": "Suspension system",
+      "text": "Cars must be fitted with a sprung suspension. The operating method and the design of the suspension system are free. The use of active suspension is forbidden. Coil springs are compulsory. The number is free. They must be made from steel alloy. Suspension parts made partially or entirely from composite materials are prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_8_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 8.4",
+      "cap": 3,
+      "tieu_de": "Shock absorbers",
+      "text": "Only one shock absorber per wheel is authorised. Only maximum three-way adjustment systems are permitted. Only non-adjustable hydraulic bump stops are permitted. Roll control systems are prohibited. All shock absorbers must be independent of each other. Inertia shock absorber systems are prohibited. The checking of the operating principle of the shock absorbers must be carried out as follows : Once the springs are removed, the car must sink down to the bump stops in less than 5 minutes. With regard to their principle of operation, gas-filled shock absorbers are considered as hydraulic shock absorbers. If the shock absorbers have separate fluid reserves located in the cockpit, these (including hoses and joints) must be securely fastened and be protected by a liquid-proof and flameproof cover. A suspension travel limiter may be added. Only one cable per wheel is allowed, and its sole function must be to limit the travel of the wheel when the shock absorber is not compressed. Water cooling or heating systems are prohibited. Whatever the type of the shock absorbers, the use of ball or roller bearings with linear guidance is prohibited. Changes to the spring and shock absorber settings from the cockpit are prohibited. The adjustment of the springs and/or shock absorbers from the cockpit is forbidden. It must only be possible when the car is not in motion and only with the use of tools. The adjustment device must be situated on the shock absorber or its gas reserve. Any connections between dampers are forbidden; the only connections permitted are the damper fixing points passing through the frame; these must have no other function."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_8_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 8.5",
+      "cap": 3,
+      "tieu_de": "Antiroll bars",
+      "text": "They must respect the following : • Their operating principle must be solely mechanical. • The antiroll bars and their links must be made from metallic material and must not be adjustable from the cockpit. • Under no circumstances may the antiroll bars be connected to one another."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 9",
+      "cap": 2,
+      "tieu_de": "WHEELS AND TYRES"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_9_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 9.1",
+      "cap": 3,
+      "tieu_de": "Wheels",
+      "text": "The rims must have a maximum diameter of 10” and a maximum width of 6” at the front and 8” at the rear. Rims must be made from either iron-based alloy or aluminium alloy. Beadlock type rims are permitted. Beadlock rings are free but must be in conformity with the following: • Maximum outer Ø: 300 mm • Minimum inner Ø: 175 mm • Material: either iron-based alloy or aluminium alloy • No part of the beadlock ring and its attachment may protrude beyond the vertical plane of the outermost part of the tyre."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_9_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 9.2",
+      "cap": 3,
+      "tieu_de": "Wheel attachment",
+      "text": "Central wheel nut fixation systems are prohibited. No part of the wheel attachment (wheel studs and wheel nuts) may protrude beyond the vertical plane of the outermost part of the rim."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_9_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 9.3",
+      "cap": 3,
+      "tieu_de": "Tyres",
+      "text": "The complete wheel (flange + rim + inflated tyre) must always fit inside a U-shaped gauge of which the extremities are 260 mm apart, the measurement to be made on an unloaded part of the tyre. Any modification – retreading, mechanical or chemical treatment – is prohibited. Any means of warming the tyres – tyre blankets, ovens, roller systems, etc. – is prohibited."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_9_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 9.3.1",
+      "cap": 4,
+      "tieu_de": "Pressure control valves",
+      "text": "Pressure control valves on the wheels are forbidden."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_9_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 9.4",
+      "cap": 3,
+      "tieu_de": "Wheel trims",
+      "text": "Wheel trims are forbidden."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_9_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 9.5",
+      "cap": 3,
+      "tieu_de": "Air extractors",
+      "text": "The fitting of air extractors on the wheels is prohibited."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 10",
+      "cap": 2,
+      "tieu_de": "BRAKING SYSTEM"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_10_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 10.1",
+      "cap": 3,
+      "tieu_de": "Brakes",
+      "text": "Free, but must comply with Article 253-4 of Appendix J. Brake lines must comply with Article 253-3 of Appendix J. A hydraulic handbrake system is authorised; it must be efficient and simultaneously control the two front wheels or the two rear wheels. A central braking system on the rear axle is permitted. Brake discs must be made from iron-based alloy. Carbon brake discs are forbidden."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_10_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 10.2",
+      "cap": 3,
+      "text": "The braking system is free, provided that: • It is activated and controlled only by the driver • It includes at least two independent circuits operated by the same pedal (between the brake pedal and the callipers, the two circuits must be separately identifiable, without any interconnection other than the mechanical braking force balancing device) • The pressure is identical on the wheels of the same axle, with the exception of the pressure generated by the handbrake Components of the braking system: • The callipers must come from a series vehicle or from a catalogue of competition parts with a maximum of 4 pistons. • The discs must come from a series vehicle or from a catalogue of competition parts. • Master-cylinders: | Free • Proportional valve: | Free • Pedal box: | Free"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_10_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 10.3",
+      "cap": 3,
+      "tieu_de": "Brake fluid tanks",
+      "text": "If inside the cockpit, they must be securely fastened and be protected by a leak-proof and flameproof cover or must be made out of metallic material."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_11",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 11",
+      "cap": 2,
+      "tieu_de": "STEERING"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.1",
+      "cap": 3,
+      "tieu_de": "Wheel steering",
+      "text": "Only a direct mechanical and continuous linkage between the steering wheel and the steered wheels is permitted. 4-wheel steering is prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.2",
+      "cap": 3,
+      "tieu_de": "Steering mechanism",
+      "text": "The steering mechanism and its position are free. Flexible steering controls by e.g. chain, cable, etc. are prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.3",
+      "cap": 3,
+      "tieu_de": "Steering rods / Steering joints",
+      "text": "Free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.4",
+      "cap": 3,
+      "tieu_de": "Steering column",
+      "text": "Free, but it must be fitted with a retractable device in case of impact. The retractable part must derive from a series vehicle and must have a minimum travel of 50 mm."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.5",
+      "cap": 3,
+      "tieu_de": "Support / steering column",
+      "text": "Free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.6",
+      "cap": 3,
+      "tieu_de": "Steering wheel",
+      "text": "The steering wheel must be fitted with a quick release mechanism. This mechanism must consist of a flange concentric to the steering wheel axis, coloured yellow and installed on the steering column behind the steering wheel. The release must be operated by pulling the flange along the steering wheel axis. Controls and buttons on the steering wheel are prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_11_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 11.7",
+      "cap": 3,
+      "tieu_de": "Power steering",
+      "text": "Any power steering system is forbidden."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_12",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 12",
+      "cap": 2,
+      "tieu_de": "CHASSIS",
+      "text": "The multi-tubular space frame structure formed by the compulsory base construction of the safety cage, compulsory reinforcement tubes and any other tubular structure or elements welded together for the functioning of the car, must be considered as “the chassis”."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_12_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 12.1",
+      "cap": 3,
+      "tieu_de": "General",
+      "text": "The fitting of a safety cage is compulsory."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_1_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.1.a",
+      "cap": 4,
+      "text": "In all cases, it must be fabricated in compliance with the requirements of the following articles;"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_1_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.1.b",
+      "cap": 4,
+      "text": "It must be homologated or certified by an ASN in compliance with the requirements of the following articles. Any cage which is homologated or certified by an ASN must be identified by means of an identification plate affixed to it by the manufacturer; this identification plate must be neither copied nor moved (e.g. embedded, engraved, metallic plate). The identification plate must bear the name of the manufac- turer, the homologation or certification number of the ASN homologation form or certificate and the individual series number of the manufacturer. An authentic copy of the homologation document or certificate bearing the same numbers, approved by the ASN and signed by qualified technicians representing the manufacturer, must be presented to the competition’s scrutineers. Any modification to a homologated or certified safety cage is forbidden. Exceptions: 1. Adding, removing, or modifying specific brackets e.g. bodywork brackets, handbrake brackets, gear lever brackets, electric loom brackets, fuel line brackets, pedal box brackets, ballast brackets are permitted. Any of these modifications must be carried out by the manufacturer of the safety cage, or with its approval. 2. Any other modifications carried out by the manufacturer of the safety cage must be documented in an Option Variant (VO) of the Safety Cage Certificate. The modifications on the homologated chassis must not entail any variation of the length, geometry or tube dimensions of the compulsory members that are indicated in the chassis drawing of the Safety Cage Certificate. To be considered as a modification : any operation carried out on the cage by machining or welding that involves a permanent modification of the material or the safety cage. All repairs to a homologated or certified safety cage, damaged after an accident, must be carried out by the manufacturer of the cage or with his approval."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_12_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 12.2",
+      "cap": 3,
+      "tieu_de": "Definitions"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.1",
+      "cap": 4,
+      "tieu_de": "Safety cage",
+      "text": "Multi-tubular structure installed and welded to the chassis been an integral part of it, the function of which is to reduce the deformation of the cockpit in case of an impact."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.2",
+      "cap": 4,
+      "tieu_de": "Rollbar",
+      "text": "Tubular frame forming a hoop with two mounting feet."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.3",
+      "cap": 4,
+      "tieu_de": "Main rollbar (Drawing 279B-3)",
+      "text": "Transverse and near-vertical (maximum angle +/-10° to the vertical) single piece tubular hoop located across the car just behind the driver’s seat. The tube axis must be within one single plane. Dessin / Drawing 279B-3"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.4",
+      "cap": 4,
+      "tieu_de": "Front rollbar (Drawing 279B-4)",
+      "text": "Similar to main rollbar but located in front of the driver’s seat at windscreen level. Dessin / Drawing 279B-4"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.5",
+      "cap": 4,
+      "tieu_de": "Lateral half-rollbar (Drawing 279B-5)",
+      "text": "Lateral rollbar without the rear pillar. Near-longitudinal and near-vertical single piece tubular hoop located along the right or left side of the vehicle. Dessin / Drawing 279B-5"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.6",
+      "cap": 4,
+      "tieu_de": "Longitudinal member (Drawing 279B-6)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_2_6_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.6.a",
+      "cap": 5,
+      "text": "Near-longitudinal single piece tube joining the upper parts of the front and main rollbars."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_2_6_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.6.b",
+      "cap": 5,
+      "text": "Near-longitudinal single piece tube joining the mounting feet of the rear backstays, main rollbar, lateral half-rollbar or front rollbar and ending in front of the pedal box frame. The maximum permitted angle of the longitudinal member to the X axis in X/Y plane is ±45°. Dessin / Drawing 279B-6"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.7",
+      "cap": 4,
+      "tieu_de": "Transverse member (Drawing 279B-7)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_2_7_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.7.a",
+      "cap": 5,
+      "text": "Near-transverse single piece tube joining the upper parts of the lateral half-rollbars."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_2_7_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.7.b",
+      "cap": 5,
+      "text": "Near-transverse single piece tube joining the 2 mounting feet of the front rollbar, of the main rollbar, of the backstays, or the 2 front and rear ends of the lower longitudinal members. Dessin / Drawing 279B-7"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.8",
+      "cap": 4,
+      "tieu_de": "Diagonal member (Drawing 279B-8)",
+      "text": "Transverse tube between : One of the top corners of the main rollbar, and the lower mounting point on the opposite side of the rollbar. Dessin / Drawing 279B-8"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.9",
+      "cap": 4,
+      "tieu_de": "Removable members"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_10",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.10",
+      "cap": 4,
+      "tieu_de": "Cage reinforcement",
+      "text": "Member added to the safety cage to improve its strength."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_11",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.11",
+      "cap": 4,
+      "tieu_de": "Mounting foot"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_2_12",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.2.12",
+      "cap": 4,
+      "tieu_de": "Gusset (Drawing 253-34)",
+      "text": "Reinforcement for a bend or junction made from bent sheet metal with a U shape the thickness of which must not be less than 1.0 mm. The ends of this gusset (point E) must be situated at a distance from the top of the angle (point S) of between 2 and 4 times the outer diameter of the biggest of the tubes joined. A cut-out is permitted at the top of the angle, but its radius (R) must be no greater than 1.5 times the outer diameter of the biggest of the tubes joined. The flat sides of the gusset may have a hole the diameter of which must not be greater than the outer diameter of the biggest of the tubes joined. Dessin / Drawing 253-34"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_12_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 12.3",
+      "cap": 3,
+      "tieu_de": "Assembly of the safety cage",
+      "text": "The safety cage must be welded onto the structure to which the suspension loads are transmitted (with, if necessary, additional reinforcement at the joint between the chassis and the foot of the rollbar). The mounting points of the front, lateral half and main rollbars must be situated at least at the level of the cockpit floor. The chromium plating of all or part of the cage is forbidden. Tubes must not carry fluids or any other item. The safety cage must not unduly impede the entry or exit of the driver."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_12_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 12.4",
+      "cap": 3,
+      "tieu_de": "Specifications"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.1",
+      "cap": 4,
+      "tieu_de": "Base construction",
+      "text": "The base construction must be made according to one of the two (2) following designs :"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_4_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.1.1",
+      "cap": 5,
+      "tieu_de": "Base construction 1 (Drawing 279B-1)",
+      "text": "The base construction must be made according to one of the two (2) following designs : • 1 main rollbar • 1 front rollbar • 2 longitudinal members joining the upper part of the main and front rollbars • 2 backstays with 2 near-vertical extensions (maximum angle ± 10° to the vertical) of the same section and quality going down to the floor level and to the rear end of the car • 2 longitudinal side members joining the vertical extensions to the backstays, main rollbar and front rollbar, ending in front of the pedal box frame • 4 transverse members connecting the vertical extensions to the backstays, main rollbar, front rollbar and the front ends of the two lower longitudinal side members • 2 transverse members connecting each side of the main rollbar, 1 at the height of the doorbars (see Article 12.4.2.1.2) and a second one for the safety harnesses (see Article 14.3.2) • Pedal box frame • Door bars • Diagonale member (see article 12.4.2.1.1) • Windscreen pillar reinforcement • Transverse member on the front rollbar (Drawing 279B-12) Dessin / Drawing 279B-1",
+      "cau_dan": "The base construction must be made according to one of the two (2) following designs :"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_4_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.1.2",
+      "cap": 5,
+      "tieu_de": "Base construction 2 (Drawing 279B-2)",
+      "text": "The base construction must be made according to one of the two (2) following designs : • 1 main rollbar • 2 lateral half-rollbars • 1 transverse member joining the upper part of the lateral halfrollbars • 2 backstays with 2 near vertical extensions (maximum angle ± 10° to the vertical) of the same section and quality going down to the floor level and to the rear end of the car • 2 longitudinal side members joining the vertical extensions to the backstays, main rollbar and lateral half-rollbar, ending in front of the pedal box frame • 4 transverse members connecting the vertical extensions to the backstays, main rollbar, front rollbar and the front ends of the two lower longitudinal side members • 2 transverse members connecting each side of the main rollbar, 1 at the height of the doorbars (see Article 12.4.2.1.2) and a second one for the safety harnesses (see Article 14.3.2) • Pedal box frame • Door bars • Diagonale member (see Article 12.4.2.1.1) • Windscreen pillar reinforcement • Transverse member on the front rollbar (Drawing 279B-12) Dessin / Drawing 279B-2",
+      "cau_dan": "The base construction must be made according to one of the two (2) following designs :"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_4_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.1.3",
+      "cap": 5,
+      "text": "The base construction must be made according to one of the two (2) following designs : The vertical part of the main rollbar must have only one bend between its lower part and its upper part. The pillar of a front rollbar (or the front pillar or half-rollbar) must have only one bend between its lower part and its upper part. The angle between the lower part of the front rollbar and the longitudinal side member must be 90° ±1°. The following connections must be situated at the roof level : • Longitudinal members to the front and main rollbars • Lateral half-rollbar to the main rollbar • The backstays must be attached at the roof level and near the top outer bends of the main rollbar, on both sides of the car",
+      "cau_dan": "The base construction must be made according to one of the two (2) following designs :"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_4_1_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.1.4",
+      "cap": 5,
+      "tieu_de": "Removable members",
+      "text": "The base construction must be made according to one of the two (2) following designs : Only the base construction and optional members of the safety cage mounted behind the main rollbar may be made with removable members. Dismountable joints are authorised in order to allow the use of removable members. They must be homologated by the FIA (list in Homologation Regulations for Safety Cage appendix). Dismountable joints homologated by an ASN are also authorised in the following conditions (list in HR for SC appendix): • The joints must meet the FIA test procedure in appendix; • The reference of the test report must be mentioned on the ASN homologation form / certificate of the cage; • The dismountable joints used on a cage homologated/certified by an ASN must be detailed (photographs/drawings) on the ASN homologation form / certificate of the cage. They must not be welded once assembled.",
+      "cau_dan": "The base construction must be made according to one of the two (2) following designs :"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2",
+      "cap": 4,
+      "tieu_de": "Design",
+      "text": "Design is free, as long as it includes all the mandatory members defined in Articles 12.4.1.1 and 12.4.1.2. Once the base construction is defined, it must be completed with compulsory members and reinforcements (see Article 12.4.2.1), to which optional members and reinforcements may be added. Unless explicitly permitted, all members and tubular reinforcements must be single pieces."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_4_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1",
+      "cap": 5,
+      "tieu_de": "Other compulsory members"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_J279B_12_4_2_1_1",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1.1",
+      "cap": 6,
+      "tieu_de": "Diagonal member (Drawing 279B-9)",
+      "text": "The cage must have two diagonal members on the main rollbar according to Drawing 279B-9. Members must be straight. Dessin / Drawing 279B-9"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_J279B_12_4_2_1_2",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1.2",
+      "cap": 6,
+      "tieu_de": "Doorbars (Drawing 279B-10)",
+      "text": "Longitudinal members must be fitted on each side of the car according to Drawing 279B-10. The design must be identical on both sides. The side protection must be as high as possible, but its upper attachment point must not be higher than half the height of the lateral cockpit opening measured from its base. The lower attachment points of the members must be fitted directly onto the longitudinal side members, less than 100 mm from the junctions between the mounting points of the front rollbar / lateral half rollbars / main rollbar and the longitudinal side members. The connection of the doorbars to the windscreen pillar reinforcement (Drawing 279B-11) is compulsory. If the doorbars and the windscreen pillar reinforcement are not situated in the same plane, the reinforcement may be made of fabricated sheet metal, provided it complies with dimensions in Article 12.2.12. Dessin / Drawing 279B-10"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_J279B_12_4_2_1_3",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1.3",
+      "cap": 6,
+      "tieu_de": "Windscreen pillar reinforcement (Drawing 279B-11)",
+      "text": "It must be fitted on each side of the front rollbar (Drawing 279B-11). It may be bent on condition that it is straight in side view (maximum angle 30° to the vertical) and that the angle of the bend does not exceed 20°. Its upper end must be less than 100 mm from the junction between the front (lateral) rollbar and the longitudinal (transverse) member. Its lower end must be at the (front) mounting foot of front (lateral) rollbar. If this reinforcement intersects the doorbars, it must be divided into several parts. If the door bars and the windscreen pillar reinforcement do not intersect each other, a specific reinforcement made of fabricated sheet metal is compulsory (Drawing SC-GU-3). Dessin / Drawing 279B-11"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_J279B_12_4_2_1_4",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1.4",
+      "cap": 6,
+      "tieu_de": "Transverse member on the front rollbar (Drawing 279B-12)",
+      "text": "The transverse member fixed to the front rollbar must not encroach upon the space reserved for the driver. It may be placed as high as possible, but its lower edge must not be positioned below the steering column. Dessin / Drawing 279B-12"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_J279B_12_4_2_1_5",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1.5",
+      "cap": 6,
+      "tieu_de": "Pedalbox-frame (Drawing 279B-13)",
+      "text": "Tubular frame forming a protection around the pedal box. Dessin / Drawing 279B-13"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_J279B_12_4_2_1_6",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.2.1.6",
+      "cap": 6,
+      "tieu_de": "Backstays (Drawing 279B-15)",
+      "text": "Two backstays with two near-vertical extensions (maximum angle ± 10° to the vertical) of the same section and quality going down to the floor level and to the rear end of the car. Dessin / Drawing 279B-15"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.3",
+      "cap": 4,
+      "tieu_de": "Tube specifications",
+      "text": "Only tubes with a circular section are authorised. Specifications of the tubes used : Min. material spec. | Min. tensile strength | Dimensions minimales (mm) Minimum dimensions (mm) | Utilisation Use Cold drawn seamless unalloyed carbon steel (or other - see below) containing a maximum of 0.3 % of carbon | 350 N/mm2 | 40 x 2 mm | Main rollbar Front rollbar or Lateral half-rollbar 2 transverse members fitted to the main rollbar (material : see article 14.3.2) 40 x 1.5 mm | articles ci-dessus) Other parts of the safety cage (unless otherwise indicated in the articles above) NOTE: For unalloyed steel, the maximum content of additives is 1.7% for manganese (mn) and 0.6% for other elements. For alloyed steel, the maximum content of additives is: C = 0.29 % ; Si = 0.4 % ; Mn = 0.9 % ; Cr = 1.2 % ; Mo = 0.3 % ; other elements = (Pb) In selecting the steel, attention must be paid to obtaining good elongation properties and adequate weldability. The tubing must be bent by a cold working process and the centreline bend radius must be at least 3 times the tube diameter. If the tubing is ovalised during bending, the ratio of minor to major diameter must be 0.9 or greater. The surface at the level of the bends must be smooth and even, without ripples or cracks."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_4_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.4",
+      "cap": 4,
+      "tieu_de": "Guidance on welding",
+      "text": "Welding must be carried out along the whole perimeter of the tube. All welds must be with full penetration and preferably using a gasshielded arc. When using heat-treated steel the special instructions of the manufacturers must be followed (special electrodes, gas protected welding)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_4_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.4.5",
+      "cap": 4,
+      "tieu_de": "Protective padding",
+      "text": "All tubes of the safety cage marked in red on Drawing 253-68 must be fitted with paddings in compliance with FIA Standard 8857-2001 type A (see Technical List n°23). Each padding must be fixed in such a way as to prevent it from moving on the tube. The only cutouts which may be carried out on the compulsory roll cage paddings are those that are necessary for its fitting to the tubes of the safety cage marked in red (to prevent interference with the roof panel and/or engine bulkhead). If the engine bulkhead is fitted to the main roll bar on the cockpit side, the padding can be fitted to the bulkhead in front of the upper section of the main roll bar. Where the driver’s body could come into contact with the safety cage, flame-retardant padding is recommended for protection."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_12_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 12.5",
+      "cap": 3,
+      "tieu_de": "Cockpit"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.1",
+      "cap": 4,
+      "tieu_de": "Dimensions",
+      "text": "The width of the cockpit, maintained over 500 mm from the rearmost point of the seat in a horizontal plane towards the front, must not be less than 600 mm measured at the mid-point of the vertical height of the cockpit. The location provided for the seat must have a minimum width of 450 mm maintained over the complete depth of the seat. The minimum vertical height of the safety cage is 1050 mm between the cockpit floor (at seat location) measured at a point 300 mm forward of the lowest point of the main rollbar (cockpit side) and a line joining (on the outside of the cockpit) the two main rollbar and the front rollbar or the main rollbar and the transverse member between the lateral half rollbars. The two safety rollbars must be high enough for a line extended from the top of the main rollbar to the top of the front rollbar (or tranverse member between lateral half-roll- bars) to pass at least 50 mm over the top of the driver’s helmet when he is seated normally in the car with his helmet on and his safety harness fastened."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.2",
+      "cap": 4,
+      "tieu_de": "Pedal box",
+      "text": "The axis of the pedal box must be situated behind or directly above the axis of the front wheels. Furthermore, the driver’s feet must be located at all times aft of the vertical plane passing through the front axle centreline. The minimum width of the footwell must be 250 mm, maintained to a height of 250 mm, measured horizontally and perpendicularly to the longitudinal axis of the chassis directly above the pedals."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.3",
+      "cap": 4,
+      "tieu_de": "Floor",
+      "text": "The floor of the cockpit extended to the front of pedal box must be closed with a metallic sheet, minimum thickness 1.5 mm. The rear floor part of the chassis can be covered with a metallic sheet. The metallic sheet must be securely fixed to the chassis with steel bolts."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.4",
+      "cap": 4,
+      "tieu_de": "Roof",
+      "text": "A rigid roof panel made from steel sheet, minimum 1.5 mm thick, above the driver is mandatory. The panel may be fixed by welding to the safety cage tubes, or with a minimum of 6 M6 mm metallic bolts. The panel fixation brackets must be welded to the safety cage tubes. If the welded panel or the fixation brackets have to be repaired, the work can only be done by the chassis safety cage manufacturer."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.5",
+      "cap": 4,
+      "tieu_de": "Internal parts",
+      "text": "No mechanical part other than the controls necessary for driving the vehicle may be situated in the cockpit. No part of the cockpit, or situated in the cockpit, may have sharp or pointed parts. Particular care must be taken to avoid any protrusion which could injure the driver."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.6",
+      "cap": 4,
+      "tieu_de": "Cockpit - lateral openings",
+      "text": "The car must have lateral openings on both sides of the cockpit allowing the exit of the driver. The cockpit must be designed so as to allow the driver to exit it from his normal position in the car within 7 seconds. For the purpose of the above tests, the driver must be wearing all his equipment in accordance with Chapter 3 of Appendix L to the Code, the seat belts must be fastened, the steering wheel must be in place and in the most inconvenient position and the openings must be closed. These openings must be closed completely to prevent the passage of a hand or arm. The closing must be made of a steel grill with a maximum mesh of 25 mm x 25 mm, with a wire diameter or steel sheet thickness that is a minimum of 1 mm and a maximum of 2 mm. At the top, this steel grill must be fixed to the safety cage by two hinges allowing the grill to be swung upwards to a vertical position. At the bottom, this steel grill must have a locking device. The locking device’s latch must be fixed to the: - door bar, or - windscreen pillar reinforcement tube, or - gusset of the windscreen pillar reinforcement. The parts of the locking device must be made of steel. The locking device must be built in such a way: - that it can be opened from outside and inside the car; - that it cannot be opened or open accidentally."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.7",
+      "cap": 4,
+      "tieu_de": "Lateral cockpit protection",
+      "text": "The copckit must have a lateral protection, covering the space between the upper part of the top lateral doorbars to the floor level, and from the main rollbar to the most forward point of pedal box. This protection must consist of a minimum 1.5 mm thick metallic sheet or a minimum 2.5 mm thick Kevlar or carbon- Kevlar panel, securely fixed on the external face of the safety cage, using welded steel brackets. The lateral cockpit protection can be part of the bodywork."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_J279B_12_5_7_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.7.1",
+      "cap": 5,
+      "text": "In case a rocker arm type front suspension is used, a steel sheet, minimum thickness 1.5 mm, must separate the cockpit from the rocker arm suspension parts, including the shock absorbers. The steel sheet must be fixed on at least 4 welded steel brackets, minimum thickness 2 mm, using at least 4 M6 steel bolts."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.8",
+      "cap": 4,
+      "tieu_de": "Lateral anti-locking wheel protection",
+      "text": "Additional to that a tube structure which must conform to the material specifications given in Article 253-8.3.3 of 2020 Appendix J, with the exception of the dimensions of the tubes, which must measure at least 30 x 2 mm, must be fixed to the base construction of the car. This structure must not have any sharp corners. The outermost part of the protection must be situated at the level of the centre of the wheel hubs, over a minimum length of 60% of the wheelbase. This protection must extend outwards on both sides at least as far as the vertical planes passing through the middle of the foremost part of the rear tyres and through the middle of the rearmost part of the front tyres, but not further than the vertical planes passing through the outside of the foremost part of the rear tyres and through the outside of the rearmost part of the front tyres."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_12_5_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 12.5.9",
+      "cap": 4,
+      "tieu_de": "Fireproof bulkhead",
+      "text": "A fireproof and liquid-proof metallic bulkhead must separate the cockpit from the engine compartment. Behind the driver’s seat the bulkhead must be located from the floor up to the roof. From the floor to the height of the door bars, the bulkhead must be made of steel sheet with a minimum thickness of 1.0 mm. The remaining part of the bulkhead can be made of metallic material with a minimum thickness of 0.8 mm. The bulkhead must be securely fixed to the chassis with M6 steel bolts. Any object of a dangerous nature (inflammable products, etc.) must be carried outside the cockpit."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_13",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 13",
+      "cap": 2,
+      "tieu_de": "BODYWORK",
+      "text": "All parts of the bodywork must be carefully and fully finished, with no temporary or makeshift parts and no sharp corners. No part of the bodywork may present sharp edges or points. All parts having an aerodynamic influence and all parts of the bodywork must be secured rigidly to the completely sprung part of the car (chassis/body unit), must not have any degree of freedom, must be securely fixed and must remain immobile in relation to this part when the car is in motion except the driver’s ventilation sliders / scoops."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_13_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 13.1",
+      "cap": 3,
+      "tieu_de": "Front and side bodywork",
+      "text": "Bumpers are prohibited. The bodywork must cover the front part of the chassis entirely. At the front and at the sides there must be hard, opaque bodywork providing protection against stones. At the front, this bodywork must rise at least to the level of the centre of the steering wheel, and its height must not be less than 42 cm measured from the driver’s seat mounting. The height of the side bodywork must not be less than 42 cm, measured in relation to the plane passing through the driver’s seat mounting."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_13_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 13.2",
+      "cap": 3,
+      "tieu_de": "Rear bodywork",
+      "text": "All mechanical elements necessary for propulsion (engine, transmission, excluding the driveshafts) must be covered by the bodywork or mudguards. Seen from above, all parts of the engine must be covered by sturdy, hard and opaque bodywork; the sides of the engine may be left uncovered. From the outer perimeter of the bodywork, direct access to fan blades must be prevented either by being installed within the bodywork or by installing protection grilles."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_13_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 13.3",
+      "cap": 3,
+      "tieu_de": "Rear view mirrors",
+      "text": "An external rear-view mirror must be present on each side of the car. The reflecting surface of each of these rear-view mirrors must not be less than 90 cm2, and it must be possible to fit into this surface a square with sides measuring 6 cm."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_13_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 13.4",
+      "cap": 3,
+      "tieu_de": "Aerodynamic devices",
+      "text": "Front aerodynamic devices are prohibited. A rear aerodynamic device may be allowed under the following conditions: • It must be composed of just one wing (aerofoil profile), optional endplates and its supports. • The material wing, its endplates and the supports is free within the limits of Article 279B-2.2. • The wing must be made in one single piece and without any type of adjustments or any additional or dismountable elements • The shape of the supports is free. • The wing must be fixed to the supports. • The supports must be fixed either to the bodywork or the chassis. • The total width of the device in Y direction must not be more than 1080 mm"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_13_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 13.5",
+      "cap": 3,
+      "tieu_de": "Windscreen",
+      "text": "Must be made of polycarbonate or be a metal grill. Polycarbonate windscreen : The thickness must not be less than 4.75 mm. Cars with windscreens which are damaged to such an extent that visibility is seriously impaired or that there is a likelihood of their breaking further during the competition will be rejected. Windscreens must not be tinted. Steel grill: The windscreen may be replaced, or protected, by a steel grill covering the entire surface of the windscreen opening. The mesh size must be between 10 mm x 10 mm and 25 mm x 25 mm, and the diameter of the wire or steel sheet thickness of which the mesh is formed must be a minimum of 1 mm and a maximum of 2 mm. In cars which have a windscreen, or which have the steel grill defined above, motorcycle type goggles or a visor fitted on the helmet must be worn by the driver. Blanking material in the windscreen and windows may be accepted, on condition that it is properly fixed, and located only over a horizontal plane passing through the driver’s helmet visor’s highest point, when seated normally and with the seatbelts tightened. Apertures of a total area not exceeding 64 cm2 may be made in the windscreen."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_13_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 13.5.1",
+      "cap": 4,
+      "tieu_de": "Windscreen wipers, motor and mechanism",
+      "text": "Free."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_13_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 13.5.2",
+      "cap": 4,
+      "tieu_de": "Windscreen washer tank",
+      "text": "The capacity and the position of the windscreen washer tank are free. The pumps, lines and nozzles are free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_13_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 13.6",
+      "cap": 3,
+      "tieu_de": "Competition number",
+      "text": "This must be displayed once on each side of the car and on each side of a panel on the roof or on the engine bonnet. The car must bear no other number likely to be confused with it. The roof number must be permanently fixed on a vertical support, maximal size 24 cm x 35 cm, with no sharp edges and must be positioned along the longitudinal axis of the car. The number must be: - in Arial Black font, - vectorised for the following size: 18 cm x 31 cm."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_14",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B 14",
+      "cap": 2,
+      "tieu_de": "SAFETY EQUIPMENT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_14_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 14.1",
+      "cap": 3,
+      "tieu_de": "Safety - General",
+      "text": "Safety equipment must be used in its homologation configuration without any modification or removal of parts, and in conformity with the manufacturer's instructions."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_14_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 14.2",
+      "cap": 3,
+      "tieu_de": "Driver’s seat",
+      "text": "A complete, FIA-homologated seat is mandatory (8855-1999, 8855- 2021 or 8862-2009 standards). This seat may not be modified in any way. The driver’s seat backrest may be tilted backwards by a maximum of 15° to the vertical."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_14_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 14.2.1",
+      "cap": 4,
+      "tieu_de": "Anchorage points for fixing the seat supports",
+      "text": "The seat supports must be fixed on anchorage points for fixing seats in conformity with Construction “C” or “D” shown below, but instead of bolting the cross members to the base construction the crossmembers must be welded to the car base construction crosswise or length-wise. Installation proposals in the cross member It must be run parallel. Traverse / Cross Member Square extruded section 35 mm min. ; Wall thickness 2.5 mm min. Ou / Or Circular tube diameter 35 mm min. ; Wall thickness: 2.5 mm min."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_14_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 14.2.2",
+      "cap": 4,
+      "tieu_de": "Seat supports",
+      "text": "The seat supports must be fixed to the anchorage points for fixing seats via at least 4 mounting points per seat, using bolts measuring at least 8mm in diameter. Articles 253-16.4 to 253-16.5 of Appendix J are also applicable."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_14_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 14.3",
+      "cap": 3,
+      "tieu_de": "Safety harness"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_14_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 14.3.1",
+      "cap": 4,
+      "tieu_de": "Type",
+      "text": "Compulsory, with at least six points conforming to the specifications of Article 253-6 of Appendix J. The two shoulder straps must have separate anchorage points."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_J279B_14_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-J279B 14.3.2",
+      "cap": 4,
+      "tieu_de": "Installation",
+      "text": "It is prohibited for the safety harnesses to be anchored to the seats or their supports. Care must be taken in order to ensure that the straps cannot be damaged through chafing against sharp edges. The recommended geometrical locations of the anchorage points are described in Articles 253-6.2.1 to 253-6.2.3 of Appendix J. The shoulder straps must be fixed to a reinforcement bar on the safety cage by means of a loop or screws, but in the latter case, an insert must be welded for each mounting point (see Drawing 253-67 for the dimensions). The transverse reinforcement must be a tube measuring at least 40 mm x 2 mm, made from cold drawn seamless carbon steel, with a minimum tensile strength of 350 N/mm2 (Article 12.4.3). Dessin / Drawing 279B-14 The height of this reinforcement must be such that the shoulder straps, towards the rear, are installed in compliance with Drawings 253-61-c and 253-61-d. The straps may be attached by looping or by screws, but in the latter case an insert must be welded for each mounting point (see Drawing 253-67 for the dimensions). Dessin / Drawing 253-67 These inserts must be positioned in the reinforcement tube and the straps must be attached to them using bolts of M12 8.8 or 7/16 UNF specification. Each anchorage point must be able to withstand a load of 15 kN."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_14_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 14.4",
+      "cap": 3,
+      "tieu_de": "Mudguards",
+      "text": "It is obligatory to fix mudguards on each wheel. They must be made of a flexible plastic material at least 4 mm thick. They must be firmly mounted on minimum 2 mounting brackets. The mudguards must project over the wheels and provide at all times an efficient covering of at least the entire width of the tyre and must be situated behind the driven wheels no more than 5 cm above the ground. On the front wheels, the mudguard must cover the wheel at least up to a vertical (Z) plane passing through the front wheel axis. On the driven wheels, the wheel must not be visible from above. Mudguards must have no perforations or sharp angles. Should it be necessary to reinforce the mudguards, this may be done with an aluminium alloy tubing with a maximum diameter of 15 mm. Under no circumstances may the mudguard reinforcement be used as a pretext for the construction of crash bars or bumpers."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_14_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 14.5",
+      "cap": 3,
+      "tieu_de": "Towing device",
+      "text": "One front and one rear towing device are compulsory. They must : • Be clearly visible and marked in yellow, red or orange; • Allow the passage of a cylinder with a diameter of 60 mm; • Be a belt type, made from soft material; • Allow the car to be towed on a dry surface (concrete or asphalt), by applying traction on a plane parallel to the ground, with an angle of plus or minus 15 degrees to the longitudinal centreline of the car. This check must be carried out with the wheels blocked by means of the main braking system. The car must be fitted with tyres of a type identical to that used during the competition. It may take place during preliminary scrutineering."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_14_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B 14.6",
+      "cap": 3,
+      "tieu_de": "Drivers’ equipment",
+      "text": "According to Chapter 3 of Appendix L to the Code."
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_T1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B T1",
+      "cap": 2,
+      "tieu_de": "Appendix 1 – Cross Cars fitted with chassis certified by the ASNs and registered by the FIA",
+      "text": "ANNEXE 1 / APPENDIX 1 CROSS CARS FITTED WITH CHASSIS CERTIFIED BY THE ASNs AND REGISTERED BY THE FIA [Table: REGISTRATION | ASN | ASN CERTIFICATE N° | CHASSIS MANUFACTURER | MODEL | MAKE | CHASSIS IDENTIFICATION N°] * Safety Cage Certificate submitted by ASN after 01 October of each year will result in a Registration Year in the following year. [Table: REGISTRATION | ASN | ASN CERTIFICATE N° | CHASSIS MANUFACTURER | MODEL | MAKE | CHASSIS IDENTIFICATION N°] * Safety Cage Certificate submitted by ASN after 01 October of each year will result in a Registration Year in the following year. * Safety Cage Certificate submitted by ASN after 01 October of each year will result in a Registration Year in the following year."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.1",
+      "cap": 3,
+      "text": "FIA-XC-001 | 2020 | FFSA | SC-146 | PLANET KART CROSS | XC | K3 | SC 146-0XX"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.2",
+      "cap": 3,
+      "text": "FIA-XC-002 | 2020 | RACB Sport | 25.TN5.00X | LIFE LIVE sprl | TN5 | LIFELIVE | 25.TN5.00X"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.3",
+      "cap": 3,
+      "text": "FIA-XC-003 | 2020 | RFEDA | HES5350220 | INDUSTRIAS LAHOZ 2004 SL | WONDER | SPEEDCAR | SC WONDER 00X"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.4",
+      "cap": 3,
+      "text": "FIA-XC-004 | 2020 | FFSA | SC-160 | CAMONIN | XC | CAMOTOS | CAMOTOS XC – 00X"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.5",
+      "cap": 3,
+      "text": "FIA-XC-005 — ASN: 2020; ASN CERTIFICATE N°: KNAF; CHASSIS MANUFACTURER: 911.1195; MODEL: PETERS AUTOSPORT; MAKE: CROSS KART; CHASSIS IDENTIFICATION N°: BULLET"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.6",
+      "cap": 3,
+      "text": "FIA-XC-006 | 2020 | ACI | 141-CS | MASTER RACING | VIPER | MASTER RACING | VIPER #MRV***20"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.7",
+      "cap": 3,
+      "text": "FIA-XC-007 | 2020 | RFEDA | HES5430720 | YACARCROSS | SUPERCROSSCAR | YACARCROSS | YC SXC***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.8",
+      "cap": 3,
+      "text": "FIA-XC-008 | 2020 | FFSA | SC-169 | MYGALE | XC.02 | MYGALE | XC.02/2020/00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.9",
+      "cap": 3,
+      "text": "FIA-XC-009 | 2020 | FFSA | SC-166 | GUENOT SPORT | G-SPREED XC | G-SPEED | SC-166-00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.10",
+      "cap": 3,
+      "text": "FIA-XC-010 | 2020 | FFSA | SC-163 | SQUAL’CAR | FIA XCrossCar | SQUAL’CAR | SC-163-00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_11",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.11",
+      "cap": 3,
+      "text": "FIA-XC-011 | 2021 | KNAF | 911.XC1 | PETERS AUTOSPORT | CROSS KART | BULLET | 911.XC1.XXX"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_12",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.12",
+      "cap": 3,
+      "text": "FIA-XC-012 | 2021 | RFEDA | HES5511220 | CASMAT | XC | CASMAT | CASMAT XC ****"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_13",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.13",
+      "cap": 3,
+      "text": "FIA-XC-013 | 2021 | RFEDA | HES5481120 | KART CROSS VALLS | SP1R | KCV | SP1R ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_14",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.14",
+      "cap": 3,
+      "text": "FIA-XC-014 | 2021 | RFEDA | HES5471020 | SEMOG | BRAVO SPORT XC | SEMOG | SBS XC ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_15",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.15",
+      "cap": 3,
+      "text": "FIA-XC-015 | 2021 | FFSA | SC-170 | ROSCROSS | ROSCROSS | ROSCROSS | SC-170 N°00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_16",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.16",
+      "cap": 3,
+      "text": "FIA-XC-016 | 2022 | ACI | 146-CS | BARRACUDA | B5-XC | JACARE’ | BARRACUDA B5-XC #00**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_17",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.17",
+      "cap": 3,
+      "text": "FIA-XC-017 | 2022 | FFSA | SC-168 | LR MOTORS | XC Will'Oz Evo1 | WILL’OZ XC | SC-168 N°00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_18",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.18",
+      "cap": 3,
+      "text": "FIA-XC-018 | 2022 | FPAK | CC0220 | ASK | XC’R | ASK | ASK XC’R 00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_19",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.19",
+      "cap": 3,
+      "text": "FIA-XC-019 | 2022 | FFSA | SC-181 | MYGALE | XC.03 | MYGALE | MYGALE XC03 ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_20",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.20",
+      "cap": 3,
+      "text": "FIA-XC-020 | 2023 | FFSA | SC-185 | MYGALE | XC.04 | MYGALE | MYGALE XC04 ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_21",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.21",
+      "cap": 3,
+      "text": "FIA-XC-021 | 2023 | KNAF | 22.XC1.945 | JvdC FRAMES | JvdC XC1.0 | JvdC FRAMES | 22.XC1.945 ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_22",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.22",
+      "cap": 3,
+      "text": "FIA-XC-022 | 2023 | ACCR | 46/23 | RSK Trade s.r.o. | RSK-XC | RSK | A.C.C.R. 46/23 No. ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_23",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.23",
+      "cap": 3,
+      "text": "FIA-XC-023 | 2023 | FFSA | SC-176 | Debons / Lis Coves | LC1 XC | BALROG | LC1 XC N° 00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_24",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.24",
+      "cap": 3,
+      "text": "FIA-XC-024 | 2023 | RACB | 25-TN011 | LIFELIVE sprl | TN11 | LIFELIVE | 25-TN011 ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_25",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.25",
+      "cap": 3,
+      "text": "FIA-XC-025 | 2023 | KNAF | 23.XC1.962 | FS Chassis | F&SXC | FS Chassis | 23.XC1.962/XX"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_26",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.26",
+      "cap": 3,
+      "text": "FIA-XC-026 | 2023 | RFEDA | HES5541220 | MV Racing | Pro XC1 | MV Racing | ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_27",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.27",
+      "cap": 3,
+      "text": "FIA-XC-027 | 2023 | KNAF | 22.XC2.911 | PETERS AUTOSPORT | CROSS KART | BULLET | 22.XC2.911/**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_28",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.28",
+      "cap": 3,
+      "text": "FIA-XC-028 | 2023 | FFSA | SC-183 | PRIAT PERFORMANCE PP-Xc | PP-Xc | XC01 | XC01***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_29",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.29",
+      "cap": 3,
+      "text": "FIA-XC-29 | 2024 | FFSA | SC 190 | POLYCAR CONCEPT SPORT | XC | GR TECH | XC 2023 – 01**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_30",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.30",
+      "cap": 3,
+      "text": "FIA-XC-30 | 2024 | FFSA | SC 196 | LR MOTORS | XC Will'Oz Evo2 | LR MOTORS | XC WillOz evo 2 ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_31",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.31",
+      "cap": 3,
+      "text": "FIA-XC-31 | 2024 | FFSA | SC 197 | CAMOTOS | RAPACE | CAMOTOS | CAMOTOS RAPACE 2024 *001*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_32",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.32",
+      "cap": 3,
+      "text": "FIA-XC-32 | 2024 | PZM | PZM 13/23-SC | ASAMA RACING | VOSTO | ASAMA RACING | SC01-CH00**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_33",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.33",
+      "cap": 3,
+      "text": "FIA-XC-33 | 2024 | FFSA | SC 202 | CARROSSERIE DROUIN | XCrosscar V2 | SQUAL'CAR | XCrossCar 00**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_34",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.34",
+      "cap": 3,
+      "text": "FIA-XC-34 | 2024 | ACCR | 54/24 | MARAT Engineering, s.r.o. | X2 | MARAT | MARAT X2 00**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_35",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.35",
+      "cap": 3,
+      "text": "FIA-XC-35 | 2024 | FFSA | SC 195 | ALVES COMPETITION | AJC | ALVES COMPETITION | AJC 00**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_36",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.36",
+      "cap": 3,
+      "text": "FIA-XC-36 | 2024 | ACCR | 58/24 | RSK Trade s.r.o. | RSK-XC 2 | RSK | RSK-XC 2 00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_37",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.37",
+      "cap": 3,
+      "text": "FIA-XC-37 | 2024 | LAF | 601/24 | SIA \"VIDZEMES DĪZEĻU REMONTA CENTRS\" | XC-01 | EJK | XC-01/00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_38",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.38",
+      "cap": 3,
+      "text": "FIA-XC-38 | 2024 | RFEDA | HES5851123 | Kincar Competición | Kincar | KF | AF-24-KIN-F-***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_39",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.39",
+      "cap": 3,
+      "text": "FIA-XC-40 | 2024 | KNAF | 24.XC1.945 | JvdC Frames | JvdC XC1.0 | JvdC Frames | 24.XC1.945/***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_40",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.40",
+      "cap": 3,
+      "text": "FIA-XC-41 | 2024 | ACI | 168 - CS | NOVA ALVES | XCGMN | GMN MOTORSPORT | GMN – XC N° 000*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_41",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.41",
+      "cap": 3,
+      "text": "FIA-XC-42 — ASN: 2025; ASN CERTIFICATE N°: FFSA; CHASSIS MANUFACTURER: SC 201; MODEL: SC-201; MAKE: 3R; CHASSIS IDENTIFICATION N°: 3R XC ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_42",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.42",
+      "cap": 3,
+      "text": "FIA-XC-43 | 2025 | RFEDA | HES5940624 | Zue | Kiier | K16 | K16****"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_43",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.43",
+      "cap": 3,
+      "text": "FIA-XC-44 | 2025 | FFSA | SC-189 | MATTER | ATOME | AUTO LINE RACING | ATOME BY MATTER ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_44",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.44",
+      "cap": 3,
+      "text": "FIA-XC-45 | 2025 | FFSA | SC-214 | EURL MATHIEU EVEN | E20 | FLASHRACE | FLASHRACE E20-***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_45",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.45",
+      "cap": 3,
+      "text": "CROSS CARS FITTED WITH CHASSIS CERTIFIED BY THE ASNs AND REGISTERED BY THE FIA"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_46",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.46",
+      "cap": 3,
+      "text": "REGISTRATION CHASSIS ASN CHASSIS ASN MODEL MAKE IDENTIFICATION N° CERTIFICATE N° MANUFACTURER FIA No. YEAR* FIA No. RAPACE FIA-XC-46 2025 FFSA SC-215 RAPACE TECHNOLOGY X-EVO X-EVO **-2025 TECHNOLOGY RACING SYSTEMS FIA-XC-47 2025 CMSC M1934-XC01 RCX SYREN RCXD2025-XXX (PRIVATE) LIMITED FIA-XC-48 2025 FPAK FPAK:HN1025 LBS MOTOR CLUB LTD FX01 LaBAse LBS-FX01-*** FIA-XC-49 2026 RFEDA HES6060126 Semog White Shark Semog SMG02-*** FIA-XC-50 2026 LAF 060030070423 SIA Livas Grupa Hornet R1 SIA Livas Grupa *** FIA-XC-51 2026 KNAF 26.XC1.963 Van Wijlen Techniek XC VWT 26.XC1.963/XX FIA-XC-52 2026 EAU TK00430 P-Tech ESTfighter 2 P-Tech FIA *** FIA-XC-53 2026 FFSA SC-220 MGSL WINCAR EVO MGSL SC-220 n°*** Jurczak Auto Sport Jurzak Auto FIA-XC-54 2026 PZM PZM 58/26-SC Apex JAS-CC-**/** Jurczak Damian Sport FIA-XC-55 2026 ACCR 68/26 RSK Trade s.r.o. RSK-XC 3 RSK RSK-XC 3 00* *** variable ID | REGISTRATION | ASN | ASN CERTIFICATE N° | CHASSIS MANUFACTURER | MODEL | MAKE | CHASSIS IDENTIFICATION N° FIA No."
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_47",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.47",
+      "cap": 3,
+      "text": "FIA-XC-46 | 2025 | FFSA | SC-215 | RAPACE TECHNOLOGY | X-EVO | RAPACE TECHNOLOGY | X-EVO **-2025"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_48",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.48",
+      "cap": 3,
+      "text": "FIA-XC-47 | 2025 | CMSC | M1934-XC01 | RACING SYSTEMS (PRIVATE) LIMITED | RCX | SYREN | RCXD2025-XXX"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_49",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.49",
+      "cap": 3,
+      "text": "FIA-XC-48 | 2025 | FPAK | FPAK:HN1025 | LBS MOTOR CLUB LTD | FX01 | LaBAse | LBS-FX01-***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_50",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.50",
+      "cap": 3,
+      "text": "FIA-XC-49 | 2026 | RFEDA | HES6060126 | Semog | White Shark | Semog | SMG02-***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_51",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.51",
+      "cap": 3,
+      "text": "FIA-XC-50 | 2026 | LAF | 060030070423 | SIA Livas Grupa | Hornet R1 | SIA Livas Grupa | ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_52",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.52",
+      "cap": 3,
+      "text": "FIA-XC-51 | 2026 | KNAF | 26.XC1.963 | Van Wijlen Techniek | XC | VWT | 26.XC1.963/XX"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_53",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.53",
+      "cap": 3,
+      "text": "FIA-XC-52 | 2026 | EAU | TK00430 | P-Tech | ESTfighter 2 | P-Tech | FIA ***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_54",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.54",
+      "cap": 3,
+      "text": "FIA-XC-53 | 2026 | FFSA | SC-220 | MGSL | WINCAR EVO | MGSL | SC-220 n°***"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_55",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.55",
+      "cap": 3,
+      "text": "FIA-XC-54 | 2026 | PZM | PZM 58/26-SC | Jurczak Auto Sport Jurczak Damian | Apex | Jurzak Auto Sport | JAS-CC-**/**"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_56",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.56",
+      "cap": 3,
+      "text": "FIA-XC-55 | 2026 | ACCR | 68/26 | RSK Trade s.r.o. | RSK-XC 3 | RSK | RSK-XC 3 00*"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T1_57",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T1.57",
+      "cap": 3,
+      "text": "*** variable ID"
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_T2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B T2",
+      "cap": 2,
+      "tieu_de": "Appendix 2 – Homologated Cross Cars engines registered by the FIA",
+      "text": "ANNEXE 2 / APPENDIX 2 HOMOLOGATED CROSS CARS ENGINES REGISTERED BY THE FIA [Table: FIA REGISTRATION N° | MAKE OF THE ENGINE | MODEL OF THE ENGINE | MODEL YEAR OF THE ENGINE]"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T2.1",
+      "cap": 3,
+      "text": "2020-01-XCAR-GSXR — MAKE OF THE ENGINE: SUZUKI; MODEL OF THE ENGINE: GSXR 600; MODEL YEAR OF THE ENGINE: 2011-2017"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T2.2",
+      "cap": 3,
+      "text": "2020-02-XCAR-MT09 — MAKE OF THE ENGINE: YAMAHA; MODEL OF THE ENGINE: MT09; MODEL YEAR OF THE ENGINE: 2016-2020"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T2_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T2.3",
+      "cap": 3,
+      "text": "2020-03-XCAR-R6 — MAKE OF THE ENGINE: YAMAHA; MODEL OF THE ENGINE: R6; MODEL YEAR OF THE ENGINE: 2012-2020"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T2_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T2.4",
+      "cap": 3,
+      "text": "2023-04-XCAR-MT09 — MAKE OF THE ENGINE: YAMAHA; MODEL OF THE ENGINE: MT09 889cc; MODEL YEAR OF THE ENGINE: 2021-2023"
+    },
+    {
+      "id": "muc_phuluc_ISC_J279B_T3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-J279B T3",
+      "cap": 2,
+      "tieu_de": "Appendix 3 – Homologated Cross Car Junior engines registered by the FIA",
+      "text": "ANNEXE 3 / APPENDIX 3 HOMOLOGATED CROSS CAR JUNIOR ENGINES REGISTERED BY THE FIA [Table: FIA REGISTRATION N° | MAKE OF THE ENGINE | MODEL OF THE ENGINE | MODEL YEAR OF THE ENGINE]"
+    },
+    {
+      "id": "khoan_phuluc_ISC_J279B_T3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-J279B T3.1",
+      "cap": 3,
+      "text": "2023-06-XCAR-MT07 — MAKE OF THE ENGINE: YAMAHA; MODEL OF THE ENGINE: MT-07; MODEL YEAR OF THE ENGINE: 2016-2023"
+    }
+  ]
+}

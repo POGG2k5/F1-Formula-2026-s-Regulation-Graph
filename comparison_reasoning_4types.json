@@ -1,0 +1,96 @@
+{
+  "summary_by_category": {
+    "multi_step_reasoning": {
+      "count": 3,
+      "vector": {
+        "recall_at_5_pct": 100.0,
+        "recall_at_10_pct": 100.0,
+        "mrr": 0.7778,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 257.48,
+        "p95_latency_ms": 336.13,
+        "avg_context_chars": 30437.3,
+        "est_avg_tokens": 7609.3
+      },
+      "graph": {
+        "recall_at_5_pct": 0.0,
+        "recall_at_10_pct": 66.67,
+        "mrr": 0.0889,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 6801.9,
+        "p95_latency_ms": 12700.52,
+        "avg_context_chars": 0.0,
+        "est_avg_tokens": 0.0
+      }
+    },
+    "exception_override": {
+      "count": 3,
+      "vector": {
+        "recall_at_5_pct": 33.33,
+        "recall_at_10_pct": 33.33,
+        "mrr": 0.1667,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 221.58,
+        "p95_latency_ms": 237.41,
+        "avg_context_chars": 9762.3,
+        "est_avg_tokens": 2440.6
+      },
+      "graph": {
+        "recall_at_5_pct": 0.0,
+        "recall_at_10_pct": 0.0,
+        "mrr": 0.0,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 2234.31,
+        "p95_latency_ms": 2668.73,
+        "avg_context_chars": 0.0,
+        "est_avg_tokens": 0.0
+      }
+    },
+    "cross_regulation_synthesis": {
+      "count": 3,
+      "vector": {
+        "recall_at_5_pct": 66.67,
+        "recall_at_10_pct": 66.67,
+        "mrr": 0.5,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 211.93,
+        "p95_latency_ms": 224.49,
+        "avg_context_chars": 8238.0,
+        "est_avg_tokens": 2059.5
+      },
+      "graph": {
+        "recall_at_5_pct": 0.0,
+        "recall_at_10_pct": 0.0,
+        "mrr": 0.0,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 3150.43,
+        "p95_latency_ms": 3464.04,
+        "avg_context_chars": 0.0,
+        "est_avg_tokens": 0.0
+      }
+    },
+    "scenario_compliance": {
+      "count": 3,
+      "vector": {
+        "recall_at_5_pct": 66.67,
+        "recall_at_10_pct": 66.67,
+        "mrr": 0.6667,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 219.92,
+        "p95_latency_ms": 227.79,
+        "avg_context_chars": 6632.7,
+        "est_avg_tokens": 1658.2
+      },
+      "graph": {
+        "recall_at_5_pct": 33.33,
+        "recall_at_10_pct": 33.33,
+        "mrr": 0.1111,
+        "exception_coverage_pct": null,
+        "avg_latency_ms": 2216.18,
+        "p95_latency_ms": 3060.16,
+        "avg_context_chars": 0.0,
+        "est_avg_tokens": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,2714 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_L",
+      "loai": "PhuLuc",
+      "ma": "ISC App.L",
+      "cap": 1,
+      "tieu_de": "International Drivers Licences, Medical Examination, Equipment and Driving Conduct",
+      "text": "APPENDIX L TO THE INTERNATIONAL SPORTING CODE New text = thus Deleted text = Changes during the year = thus Future amendments (at the end of the Appendix) = thus or"
+    },
+    {
+      "id": "muc_phuluc_ISC_L_I",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L I",
+      "cap": 2,
+      "tieu_de": "FIA INTERNATIONAL DRIVERS’ LICENCES"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.1",
+      "cap": 3,
+      "tieu_de": "General"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.1",
+      "cap": 4,
+      "tieu_de": "Regulations",
+      "text": "The issuing of all International Drivers’ Licences is governed by the regulations of the International Sporting Code and in particular those Articles relating to competitors and drivers. This chapter of Appendix L specifies the grades, qualification requirements, content and validity of licences for circuit and road competitions, for historic car competitions, for drag racing, for handicapped drivers and for navigators. The term “championship” as used in this chapter includes trophies, cups and challenges."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "General. To be eligible for an International Driver’s Licence, applicants must have at least the minimum required age specified for each grade of licence. In all cases where the applicant is a minor, a parent or guardian must countersign the application. Proof of guardianship may be required."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.3",
+      "cap": 4,
+      "tieu_de": "World Accident Data Base Declarations of Consent (WADB)",
+      "text": "When applying for an International Driver’s Licence, applicants must indicate if they Accept or Do Not Accept the WADB Declarations of Consent (for the processing of personal data and sensitive data in the WADB). The WADB Declaration of Consent must be included in all licence application forms and procedures, as it is indicated in Supplement 2 to this Appendix L. Applicants must indicate their choice as shown, and sign the application to confirm their choice."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.4",
+      "cap": 4,
+      "text": "Content of International Drivers’ Licences: • The title “Fédération Internationale de l’Automobile” and name of the ASN. • The words “International Licence” • Licence number • Grade of licence • Dates of the beginning and end of validity of the licence (see Article 9.7 of the Code) • Recent photo of the driver • Driver’s full name • Driver’s date of birth • According to the results of the mandatory medical examination, the words: “Apt for the practice of motor sport, according to the FIA medical standards: Date: Corrected eyesight (glasses or lenses) YES/NO Special medical supervision YES/NO” • According to the choice made concerning the mandatory WADB Declarations of Consent in the licence application, the words: \"Consent to the processing of personal data in the WADB: YES/NO\" \"Consent to the processing of sensitive data in the WADB: YES/NO\" Optional: If an ASN would like to provide its licenceholders with permanent authorisation to compete in National and International Competitions abroad, the following must be included on the licence: • Authorisation to take part in National and International Competitions abroad in accordance with Articles 2.3.7 and 3.9.4 of the FIA ISC. It is recommended to include on International Driver’s Licence cards, according to Article 1.4, coding or abbreviated text, to facilitate production and inclusion of national language. FIA Coding or abbreviated text, as follows: FRONT “logo” | FIA name and logo “words” | International licence “logo” | ASN name and logo BACK - CODES OR ABREVIATED TEXTS “Specimen” | “photo” “grade” | “Licence grade” “name” | “Driver name” N. | LICENCE NUMBER | Number EXP. | LICENCE VALID | Date FIA M.S. | APT AS PER FIA MEDICAL STANDARDS | Date C.EYE. | CORRECTED EYESIGHT | Yes/No M.S | MEDICAL SUPERVISION | Yes/No WADB CONSENT | PERSONAL DATA SENSITIVE DATA | Yes/No Yes/No D.o.B | DATE OF BIRTH | Date OPTIONAL - CODES OR ABREVIATED TEXTS FIA ISC - (2.3.7/3.9.4) | AUTHORISATION COMPETITIONS ABROAD (FIA ISC 2.3.7/3.9.4) | Yes/No"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.5",
+      "cap": 4,
+      "tieu_de": "Issuing licences",
+      "text": "International Drivers’ Licences are issued by the driver’s ASN, unless otherwise indicated, in compliance with the Code and the present Appendix L, and after it has verified that the driver’s results, competence and conduct are satisfactory according to the criteria prescribed for the requested grade. Licence format Licences can be issued by ASNs in printed and/or digital format. It is strongly recommended that a mechanism to confirm the validity and/or status of the licence be put in place to facilitate competition administrative checks (example: ASN website portal). For environmental and sustainability reasons, it is strongly recommended to progressively implement digital licences."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.6",
+      "cap": 4,
+      "tieu_de": "Validity"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_1_6_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.1.6.1",
+      "cap": 5,
+      "text": "Higher licence grades are valid for competitions requesting lower licence grades:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_1_6_1_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.1.6.1.a",
+      "cap": 6,
+      "text": "Higher licence grades are valid for competitions requesting lower licence grades: Except where an age limit is prescribed, or",
+      "cau_dan": "Higher licence grades are valid for competitions requesting lower licence grades:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_1_6_1_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.1.6.1.b",
+      "cap": 6,
+      "text": "Higher licence grades are valid for competitions requesting lower licence grades: Unless specifically stated otherwise in this Appendix, or",
+      "cau_dan": "Higher licence grades are valid for competitions requesting lower licence grades:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_1_6_1_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.1.6.1.c",
+      "cap": 6,
+      "text": "Higher licence grades are valid for competitions requesting lower licence grades: Unless specifically stated otherwise in the sporting regulations of the competition.",
+      "cau_dan": "Higher licence grades are valid for competitions requesting lower licence grades:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_1_6_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.1.6.2",
+      "cap": 5,
+      "text": "Drivers can hold one grade of licence for Circuits and one grade of licence for Roads, as long as both grades are clearly indicated on the same licence and there is only one licence number. It is possible to indicate International and National grades on the same licence. ASNs must ensure that there is a clear distinction between International and National grades. In these cases, the licence is considered as a single licence in case of suspension."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_1_6_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.1.6.3",
+      "cap": 5,
+      "text": "Each grade of circuit race licence is valid for racing on banked oval speedway circuits, in the categories of cars indicated. However, it is recommended that the ASNs of countries with such circuits should insist that drivers new to oval racing be required to satisfy appropriate performance and regularity tests on such a circuit in order to obtain an authorisation to participate."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.7",
+      "cap": 4,
+      "tieu_de": "Safety training",
+      "text": "First-time applicants for an International Licence must have undergone FIA e-learning safety training, as specified for each grade of licence."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.8",
+      "cap": 4,
+      "tieu_de": "Historic Licence pricing",
+      "text": "In order to maintain a pricing structure which differentiates between historic and modern motor sport, ASNs may issue approved Grade licences, respecting qualification criteria, with the addition of an “H” code to the licence grade, together with the following indication: “for use in historic motor sport events only”."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_1_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.1.9",
+      "cap": 4,
+      "tieu_de": "Definitions Circuit",
+      "text": "Refers to competitions or cars on circuits (according to Appendix O, Art. 2): Karting, Single- Seaters, Prototypes, GT, Touring Cars, Autocross, Rallycross, Historic Circuit, Trucks and Drifting. Roads Refers to competitions or cars on closed or open roads (Rally, Cross-Country, Hill Climb and Historic Rally). Competitions counting towards licence qualification Only individual competitions, considered as such by the sporting regulations of the competition and as defined in the International Sporting Code, Art. 20, shall be considered as a competition counting towards licence qualification. Only National competitions appearing on the calendar of the ASN concerned, and/or International competitions appearing on the FIA International Sporting Calendar shall be considered. For a licence qualification competition to be considered achieved, the driver must actively enter the competition and be classified in the Official Final Classification of the competition (list of results) (Heats are not eligible). Weight/power ratio Weight = weight of vehicle in kg in running condition including driver as described in the relevant technical regulations. Power = maximum power output of vehicle in hp as measured at the crankshaft. ASN-sanctioned competitions Refers to any National or International competition, authorised or sanctioned by the ASN of the country where the competition takes place."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.2",
+      "cap": 3,
+      "tieu_de": "2. Type of licence grades",
+      "text": "Degrés de la licence Internationale pour pilotes et Grades of International Driver’s licence and the les compétitions, pour lesquelles ils sont requis et competitions, for which they are required and valid. valables. MINIMUM LICENCES GRADES REQUIRED BY DISCIPLINE / CATEGORY Weight/Power Article Grade Groups | Discipline / Category type ratio Karting Junior Art. 3 | ITG | Circuit | W/P Not applicable Autocross - XC Junior Karting Senior Restricted Art. 4 | ITF | Circuit | W/P Not applicable Autocross - XC Junior [Table: Art. 5 Autocross - XC Senior | ITE | Circuit | Karting Senior | W/P Not applicable] Rallycross Junior | W/P 5 < Kg/Hp Single seaters Prototypes GT´s W/P 3 < Kg/Hp Touring Cars Trucks 2 Art. 6 ITD - C | Circuit | Drifting D1 Autocross (except Super Buggy) Rallycross (except Supercar) Historic as describe in 6.1.a | W/P Not applicable Rally (Rally3, Rally4, Rally5) W/P 5 < Kg/Hp Cross Country (except T1) Hill Climb Category 1 Art. 7 ITD - R | Roads Historic speed Rally as describe in 7.1.b W/P Not applicable Historic Hill Climb Single seaters Prototypes W/P 2 < 3 Kg/Hp GT´s Touring Cars Trucks 1 Art. 8 IT C - C Circuit | Autocross Super Buggy Rallycross Supercar Historic as describe in 8.1.a | W/P Not applicable Rally (Rally1, Rally 2, RGT) W/P 3 < 5 Kg/Hp Cross Country (T1) Art. 9 IT C - R Roads Hill Climb Category 2 W/P Not applicable Historic rally as describe in 9.1.b Single seaters Prototypes W/P 1 < 2 Kg/Hp GT´s Art. 10 | ITB | Circuit Touring Cars Historic as describe in 10.1.a W/P Not applicable Single seaters Art. 11 | ITA | Circuit | W/P 0 < 1 Kg/Hp Prototypes [Table: Art. 12 | IT D1 | One off competition | Refer to article] Art. 13 | FIA F1 SL | FIA Formula 1 Art. 13.2 | FIA FP F1 SL | FIA Free practice F1 Art. 14 | FIA FE | FIA Formula E Art. 15 | IT LSR | Land Speed Records Art. 16 | 43 | Truck Racing Art. 17 | IT DR | Dragsters MINIMUM LICENCES GRADES REQUIRED BY DISCIPLINE / CATEGORY Article | Grade | Groups | Discipline / Category type | Weight/Power ratio Art. 18 | Participants with disabilities | Refer to article Art. 19 | IT LSC | International Grade Limited-Speed Competition Art. 20 | IT E-SPORT | International Grade Esport"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.3",
+      "cap": 3,
+      "tieu_de": "International Grade G (ITG)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.3.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_3_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.3.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Required for and limited to Karting OK Junior, Autocross Junior and XC-Junior, or equivalent categories",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_3_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.3.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for any road competition",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.3.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers aged between 11 (reaching their 11th birthday before 1 January of the year of participation) and 14 (reaching their 14th birthday during the calendar year of participation)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.3.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants, must complete the following qualification holding a National licence: The driver must be observed to compete to the satisfaction of the licencing ASN in at least five ASN-sanctioned competitions, as specified in Article 1.9. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_3_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.3.4",
+      "cap": 4,
+      "tieu_de": "Supplementary conditions",
+      "text": "Drivers must undergo a medical aptitude exam performed by an ASN-authorised doctor during which the height and weight of the Driver must be recorded. Additionally, a Driver’s weight (including the Driver’s equipment) must be a minimum of 35 kg at all times during a competition. The Licence may remain valid beyond the date of a Driver’s 14th birthday until the end of the current year. In exceptional circumstances linked to safety and which will be assessed by the FIA based on a dossier supported by the Driver’s ASN, an ITG Licence may be issued to a Driver reaching his 15th birthday during the year in which his Licence is issued. Upgrading to an ITF Licence during the year is final."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_3_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.3.5",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an ITG licence for the first time must have undergone FIA Junior e-learning safety training."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.4",
+      "cap": 3,
+      "tieu_de": "International Grade F (ITF)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.4.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_4_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.4.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Required for and limited to Karting OK Senior (only non-gearbox categories), Autocross Junior and XC-Junior, or equivalent categories.",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_4_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.4.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for any road competition",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.4.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers aged between 13 (reaching their 13th birthday before 1 January of the year of participation) and 15 (reaching their 15th birthday during the calendar year of participation)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.4.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade G licence or a National licence of similar grade. The driver must be observed to compete to the satisfaction of the licencing ASN in at least five ASN-sanctioned competitions, as specified in Article 1.9. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_4_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.4.4",
+      "cap": 4,
+      "tieu_de": "Supplementary conditions",
+      "text": "Drivers must undergo a medical aptitude exam performed by an ASN-authorised doctor during which the height and weight of the Driver must be recorded. Additionally, a Driver’s weight (including Driver’s equipment) must be a minimum of 40 kg at all times during a competition. The licence may remain valid beyond the date of a Driver’s 15th birthday until the end of the current year. Upgrading to an ITE Licence during the year is final."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_4_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.4.5",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an ITF Licence for the first time must have undergone FIA Junior e-learning safety training."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.5",
+      "cap": 3,
+      "tieu_de": "International Grade E (ITE)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.5.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_5_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.5.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Required for and limited to Karting OK-Senior (nongearbox and gearbox categories), Autocross Junior, XC-Senior, or equivalent categories, regardless of weight/power ratio. Rallycross cars with a weight/power ratio greater than 5 kg/hp.",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_5_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.5.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for any road competition.",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.5.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers aged 14 (reaching their 14th birthday before 1 January of the year of participation)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_5_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.5.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade F or G licence or a National licence of similar grade. The driver must be observed to compete to the satisfaction of the licencing ASN in at least five ASN-sanctioned competitions, as specified in Article 1.9. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_5_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.5.4",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an ITE licence for the first time must have undergone FIA Junior e-learning safety training."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.6",
+      "cap": 3,
+      "tieu_de": "International Grade D (ITD-C)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_6_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.6.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_6_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.6.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Required for all circuit cars with a weight/power ratio greater than 3 kg/hp. Single-Seaters, GT, Touring Cars, Autocross (except Autocross Super Buggy), Rallycross (except Super Cars), Trucks (except FIA Trucks) and Drifting, or equivalent categories Historic cars racing in circuit events (except those mentioned in Article 8.1a and 10.1a) (W/P ratio not applicable)",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_6_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.6.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for Road competitions",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_6_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.6.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers must have at least 16 years old (the date of the birthday being binding) and satisfy the qualification criteria prescribed in Article 6.3."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_6_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.6.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade E licence or a National licence of similar grade. The driver must be observed to compete to the satisfaction of the licencing ASN in at least five ASN-sanctioned competitions, as specified in Article 1.9. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_6_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.6.4",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an ITD C licence for the first time must have undergone FIA e-learning safety training for Circuits."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.7",
+      "cap": 3,
+      "tieu_de": "International Grade D (ITD-R)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_7_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.7.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Not valid for Circuit competitions",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Required for all road cars with a weight/power ratio greater than 5 kg/hp Sporting Rally cars (Rally3, Rally4, Rally5), Cross- Country cars (except Ultimate, W/P ratio not applicable), or equivalent categories Hill Climb cars, Category 1 (W/P ratio not applicable) Any historic rally car as defined and admitted by Appendix K, except those mentioned in 9.1b (W/P ratio not applicable)",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_7_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.7.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers must have at least 16 years old (the date of the birthday being binding) and satisfy the qualification criteria prescribed in Article 7.3."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_7_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.7.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade E licence or a National licence of similar grade. The driver must be observed to compete to the satisfaction of the licencing ASN in at least five ASN-sanctioned competitions, as specified in Article 1.9. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_7_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.7.4",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an ITD-R licence for the first time must have undergone FIA e-learning safety training for Roads. It is highly recommended that drivers applying for an ITD-R licence have completed a first aid course with a first aid training provider accredited by the relevant local authority within the previous three years. A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_4_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.4.a",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Scene safety",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_4_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.4.b",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Assessing an unconscious patient",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_4_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.4.c",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Recovery Position",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_4_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.4.d",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Cardiopulmonary Resuscitation (CPR)",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_4_e",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.4.e",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Burn Management",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_7_4_f",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.7.4.f",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Catastrophic Haemmorhage",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.8",
+      "cap": 3,
+      "tieu_de": "International Grade C (ITC-C)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_8_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.8.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_8_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.8.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Required for all circuit cars with a weight/power ratio of between 2 and 3 kg/hp. Single-Seater, Prototype, GT, Touring Car, FIA Autocross Super Buggy, FIA Rallycross Super Car and FIA Truck Championships, or equivalent categories. Historic Formula One cars (Period G onwards), Formula Two cars (Period H onwards), Indy Cars (Period G onwards), Formula 5000 and Formula A cars (all), Group C cars and IMSA GTP (IC), CanAm cars (all), and Sports Prototypes over 2 litres (Period G onwards), GT1-P (KGT) WSC – USRRC – SR1 LMP900 and LMGTP (KR), regardless of weight/power ratio. Except: JR1T, JR1, KR1 and KR2 periods.",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_8_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.8.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for Road competitions",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_8_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.8.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers must have at least 16 years old (the date of the birthday being binding) and satisfy the qualification criteria prescribed in Article 8.3."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_8_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.8.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade E or D- C licence or a National Licence of similar grade. The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_8_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.8.3.a",
+      "cap": 5,
+      "text": "The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application: with an ITD-C licence, in at least five ASNsanctioned circuit competitions Or",
+      "cau_dan": "The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_8_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.8.3.b",
+      "cap": 5,
+      "text": "The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application: with an ITE licence, in at least ten ASN sanctioned circuit competitions Or",
+      "cau_dan": "The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_8_3_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.8.3.c",
+      "cap": 5,
+      "text": "The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application: with a National licence of equivalent grade, in at least ten ASN-sanctioned competitions, (minimum of five circuit competitions). Competitions in Karting, Single-Seaters, GT, Touring Cars, Autocross, Rallycross, Historic circuit and Trucks, or equivalent (except Drifting). Any competitions in other disciplines cannot be considered. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN.",
+      "cau_dan": "The driver must be observed to compete satisfactorily to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_8_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.8.4",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an IT C-C licence for the first time must have undergone FIA e-learning safety training for Circuits."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.9",
+      "cap": 3,
+      "tieu_de": "International Grade C (ITC-R)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_9_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.9.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Not valid for Circuit competitions",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Required for all roads cars with a Weight/Power ratio between 3 and 5 kg/hp Sporting Rally cars (Rally1, Rally2 and RGT), Cross-Country (Ultimate, W/P ratio not applicable) cars, or equivalent categories Hill Climb cars, Category 2 (W/P ratio not applicable) Historic rally cars of KC and KRC periods (W/P ratio not applicable)",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_9_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.9.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers must have at least 16 years old (the date of the birthday being binding) and satisfy the qualification criteria prescribed in Article 9.3."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_9_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.9.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade D-R licence or a National Licence of similar grade. The driver must be observed to compete to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.3.a",
+      "cap": 5,
+      "text": "The driver must be observed to compete to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application: with an ITD-R licence, in at least five ASNsanctioned road competitions, Or",
+      "cau_dan": "The driver must be observed to compete to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.3.b",
+      "cap": 5,
+      "text": "The driver must be observed to compete to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application: with a National licence of similar grade, in at least ten ASN-sanctioned competitions (minimum of five road competitions). Competitions in sporting Rally, Cross-Country or Hill Climb, or equivalent. Any competitions in other disciplines cannot be considered. For the avoidance of doubt, the licencing ASN should request a report from the Host ASN of the competition should it not be sanctioned by the licencing ASN.",
+      "cau_dan": "The driver must be observed to compete to the satisfaction of the licencing ASN, in competitions as specified in Article 1.9, within the two years prior to application:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_9_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.9.4",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an IT C-R licence for the first time must have undergone FIA e-Learning Safety Training for Roads. It is highly recommended that drivers applying for an ITC-R licence have completed a first aid course with a first aid training provider accredited by the relevant local authority within the previous three years. A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_4_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.4.a",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Scene safety",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_4_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.4.b",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Assessing an unconscious patient",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_4_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.4.c",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Recovery Position",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_4_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.4.d",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Cardiopulmonary Resuscitation (CPR)",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_4_e",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.4.e",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Burn Management",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_9_4_f",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.9.4.f",
+      "cap": 5,
+      "text": "A first aid course should include at a minimum: Catastrophic Haemmorhage",
+      "cau_dan": "A first aid course should include at a minimum:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.10",
+      "cap": 3,
+      "tieu_de": "International Grade B (ITB)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_10_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.10.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_10_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.10.1.a",
+      "cap": 5,
+      "text": "Circuits Required for all cars with a weight/power ratio of between 1 and 2 kg/hp Single-Seaters, Prototypes, GT and Touring Cars, or equivalent categories Historic cars: JR1T, JR1, KR1 and KR2 periods (W/P ratio not applicable)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_10_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.10.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for Road competitions",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_10_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.10.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers must have at least 16 years old (the date of the birthday being binding) and satisfy the qualification criteria prescribed in Article 10.3."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_10_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.10.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Applicants must complete the following qualification holding an International Grade C-C licence. The driver must be observed to compete to the satisfaction of the licencing ASN, in at least five ASN-sanctioned circuit competitions, as specified in Article 1.9, within the two years prior to application. Competitions for Single-Seaters, Prototypes, GT or Touring Cars, where the minimum licence required is an IT C-C. Additionally, for mentioned historic single seaters cars in 10.1a), 150 km accredited test with one of the mentioned cars consistently at racing speeds, or a minimum of one competition (of the 5 requested) with a single seater where the ITC-C licence is required. Any competitions in other disciplines cannot be considered. For the avoidance of doubt, the licencing ASN should request a report from the Parent ASN of the competition should it not be sanctioned by the licencing ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_10_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.10.4",
+      "cap": 4,
+      "tieu_de": "Renewal or expiry",
+      "text": "In order to maintain the qualification for a Grade B licence, the driver must participate in at least one international competition of the appropriate category per 12-month period, or otherwise must again be observed, to the satisfaction of the licensing ASN, during practice for an international competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_11",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.11",
+      "cap": 3,
+      "tieu_de": "International Grade A (ITA)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_11_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.11.1",
+      "cap": 4,
+      "text": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_11_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.11.1.a",
+      "cap": 5,
+      "text": "Minimum licence required for: Circuits Required for all cars with a weight/power ratio less than or equal to 1 kg/hp. Single-Seaters, Prototypes or equivalent categories",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_11_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.11.1.b",
+      "cap": 5,
+      "text": "Minimum licence required for: Roads Not valid for Road competitions",
+      "cau_dan": "Minimum licence required for:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_11_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.11.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "The driver must be at least 17 years old (the date of the birthday being binding) and satisfy the qualification criteria prescribed in Articles 11.3 and 11.4."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_11_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.11.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "The driver must be the holder of a current FIA International Grade B licence; The driver must have completed six events in Grade C Championships."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_11_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.11.4",
+      "cap": 4,
+      "tieu_de": "Supplementary conditions"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_11_4_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.11.4.1",
+      "cap": 5,
+      "text": "The driver must have accumulated at least 14 points. The ASN will consider the number of points accumulated in either (a) the threecalendar year period immediately preceding the date of the application, or (b) the two-calendar year period immediately preceding the date of the application in addition to points accumulated in the year of the date of the application, whichever is higher. All points are listed in Supplement 1. The ASN will include in these considerations any points granted in the provisions of Articles 11.4.3 and 11.4.4."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_11_4_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.11.4.2",
+      "cap": 5,
+      "text": "The driver must have completed at least 80% of each of two full seasons of any of the Championships listed in Supplement 1."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_11_4_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.11.4.3",
+      "cap": 5,
+      "text": "Any driver who has completed two full seasons in Grade B Championships, or FIA F3 Regional Championships, will be granted a one-off 5 additional points. These additional points only count towards qualification for a Grade A licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_11_4_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.11.4.4",
+      "cap": 5,
+      "text": "Any driver considered by his ASN to have the appropriate skills and experience may, at the discretion of the licencing ASN, be granted an additional number of points from 1 up to a maximum of 5 points. These additional point(s) only count towards qualification for a Grade A licence."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_11_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.11.5",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "The driver must successfully complete a question session, conducted by his ASN, regarding the most important points of the International Sporting Code."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_11_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.11.6",
+      "cap": 4,
+      "tieu_de": "Renewal or expiry",
+      "text": "In order to maintain the qualification for a Grade A licence, the driver must participate in at least one international competition of the appropriate category per 12-month period, or otherwise must again be observed, to the satisfaction of the licensing ASN, during practice for an international competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_12",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.12",
+      "cap": 3,
+      "tieu_de": "International Grade D1 (ITD1)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_12_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.12.1",
+      "cap": 4,
+      "text": "Minimum licence required for: The ITD1 licence is valid only for specific international competitions which must have been individually approved by the FIA as open to ITD1 licence-holders and indicated as such on the FIA international calendar."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_12_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.12.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Drivers must have at least 16 years old (the date of the birthday being binding)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_12_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.12.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Does not require a qualifying period of probation. The ITD1 licence is valid for only one competition, the name and date of which must be indicated by the issuing ASN on the licence. The function of the holder and whether permitted to drive on the competition must be specified on the licence. If the competition is being conducted on public roads (either open or closed) ITD1 licenceholders must also hold a public road licence valid in the country of the competition. There is no limit to the number of times this licence may be issued to a participant."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_12_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.12.4",
+      "cap": 4,
+      "tieu_de": "Driver Training",
+      "text": "Drivers applying for an ITD1 licence for the first time must have undergone FIA e-learning safety training."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_13",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.13",
+      "cap": 3,
+      "tieu_de": "Qualification and conditions of issue for the Super Licence",
+      "text": "The FIA Formula One Driver Super Licence is issued by the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_13_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.13.1",
+      "cap": 4,
+      "tieu_de": "Qualifications for full Super Licence"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.1.1",
+      "cap": 5,
+      "text": "The driver must be the holder of a current FIA International Grade A licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.1.2",
+      "cap": 5,
+      "text": "The driver must be at least 18 years old at the start of the event of his first F1 competition. At the sole discretion of the FIA, a driver judged to have recently and consistently demonstrated outstanding ability and maturity in single-seater formula car competition may be granted a Super Licence at the age of 17 years old."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.1.3",
+      "cap": 5,
+      "text": "a) The first time he applies for a Super Licence or whenever he applies for a Super Licence under 13.1.6 c), the driver must successfully complete a question session regarding the most important points of the International Sporting Code and of the F1 Sporting Regulations."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_1_3_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.1.3.b",
+      "cap": 6,
+      "text": "For all successive F1 Super Licence requests, the F1 team concerned has to certify, through the F1 Super Licence application form, that they have held a briefing with their driver about the most important points of the International Sporting Code and of the F1 Sporting Regulations."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_1_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.1.4",
+      "cap": 5,
+      "text": "The first time he applies for a Super Licence, the driver must have completed at least 80% of each of two full seasons of any of the singleseater Championships reported in Supplement 1."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_1_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.1.5",
+      "cap": 5,
+      "text": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_1_5_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.1.5.a",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have accumulated at least 40 points. The FIA will consider the number of points accumulated in either (i) the three-calendar year period immediately preceding the year of the date of the application, or (ii) the two-calendar year period immediately preceding the year of the date of the application in addition to points accumulated in the calendar year of the application, whichever is higher. All points are listed in Supplement 1.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_1_5_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.1.5.b",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have been granted a Super Licence (excluding Free Practice Only Super Licence) and, prior to application, have previously completed at least 100 km during a free practice session of an FIA Formula One World Championship competition, in any of the previous 3 years.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_1_5_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.1.5.c",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have been granted a Super Licence prior to the previous 3 years (excluding Free Practice Only Super Licence). In this case, the driver must be judged at the sole determination of the FIA to have recently and consistently demonstrated outstanding ability in single-seater formula cars.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_1_5_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.1.5.d",
+      "cap": 6,
+      "text": "Have scored a minimum of 30 Super Licence points but judged at the sole determination of the FIA as unable to qualify under any of a) to c) above, while participating in one or more of the championships listed in Supplement 1, due to circumstances outside their control or reasons of force majeure. Additionally, for b), c) and d) above: The F1 Team concerned must show that the applicant has driven at least 300 km in a representative Formula One car [1] consistently at racing speeds, over a maximum period of two days and completed not more than 180 days prior to the application, either certified by the ASN of the country in which the test took place or during an event counting towards the FIA Formula One World Championship for Drivers. In cases where the driver has driven at least 300 km in a Historic Car, the F1 team concerned must certify, through the F1 Super Licence application form, that they have held a briefing with the driver to properly familiarise him with the all relevant Current Car controls and systems. (1) Current car, previous car or historic car as defined in the F1 Sporting Regulations"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_13_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.13.2",
+      "cap": 4,
+      "tieu_de": "Qualifications for Free Practice Only Super Licence"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.2.1",
+      "cap": 5,
+      "text": "The driver must be the holder of a current FIA International Grade A licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.2.2",
+      "cap": 5,
+      "text": "The driver must be at least 18 years old at the start of the event of his first F1 competition. At the sole discretion of the FIA, a driver judged to have recently and consistently demonstrated outstanding ability and maturity in single-seater formula car competition may be granted a Free Practice Only Super Licence at the age of 17 years old."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.2.3",
+      "cap": 5,
+      "tieu_de": "13.2.3"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_2_3_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.2.3.a",
+      "cap": 6,
+      "text": "The first time a driver applies for a Free Practice Only Super Licence, they must satisfy at least one of the following requirements: a) Have completed 6 events of the FIA Formula 2 Championship, or b) Have accumulated at least 25 points. The FIA will consider the number of points accumulated in either (i) the threecalendar year period immediately preceding the year of the date of the application, or (ii) the two-calendar year period immediately preceding the year of the date of the application in addition to points accumulated in the calendar year of the date of the application, whichever is higher. All points are listed in Supplement 1. In addition to a) or b) above, the driver must successfully complete a question session regarding the most important points of the International Sporting Code and of the F1 Sporting Regulations."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_13_2_3_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.13.2.3.b",
+      "cap": 6,
+      "text": "For all successive Free Practice Only Super Licence applications, the driver must satisfy at least one of the following requirements: a) Have completed a full season of the FIA Formula 2 Championship, or b) Have accumulated at least 25 points. The FIA will consider the number of points accumulated in either (i) the threecalendar year period immediately preceding the year of the date of the application, or (ii) the two-calendar year period immediately preceding the year of the date of the application in addition to points accumulated in the calendar year of the application, whichever is higher. All points are listed in Supplement 1. In addition to a) or b) above, the F1 team concerned must certify, through the F1 Super Licence application form, that they have held a briefing with their driver about the most important points of the International Sporting Code and of the F1 Sporting Regulations."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_2_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.2.4",
+      "cap": 5,
+      "text": "The driver must be judged by the FIA to have consistently demonstrated outstanding ability in single-seater formula cars. The F1 team concerned must show that the applicant has driven at least 300 km in a representative Formula One car(1) consistently at racing speeds, over a maximum period of 2 days, completed not more than 180 days prior to the application and certified by the ASN of the country in which the test took place. In cases where the driver has driven at least 300 km in a Historic Car, the F1 team concerned must certify, through the F1 Super Licence application form, that they have held a briefing with the driver to properly familiarise him with the all relevant Current Car controls and systems."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_2_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.2.5",
+      "cap": 5,
+      "text": "The driver will be on probation for a period of 12 months, during which the Free Practice Only Super Licence will be held provisionally and subject to review at any time. (1) Current car, previous car or historic car as defined in the F1 Sporting Regulations"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_13_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.13.3",
+      "cap": 4,
+      "tieu_de": "Application Procedure"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.3.a",
+      "cap": 5,
+      "text": "The complete application must be received by the FIA at least 14 days before scrutineering for the first FIA Formula One World Championship competition in which the candidate is to compete. In the case of a driver change in the Championship for reasons of force majeure, the FIA may accept applications up to 48 hours before the start of initial scrutineering for the competition."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.3.b",
+      "cap": 5,
+      "text": "The first time the driver applies for a Super Licence, the ASN which issued the driver’s current competition licence must submit to the FIA a specific recommendation, accompanied by the driver’s record of results and current International A licence number."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_3_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.3.c",
+      "cap": 5,
+      "text": "The driver must submit a completed Super Licence application form to the FIA."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_3_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.3.d",
+      "cap": 5,
+      "text": "The annual Super Licence fee must be paid to the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_13_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.13.4",
+      "cap": 4,
+      "tieu_de": "Conditions of issue"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_4_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.4.1",
+      "cap": 5,
+      "text": "When Articles 13.1 or 13.2 and 13.3 have been complied with to the satisfaction of the FIA, it will issue the licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_4_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.4.2",
+      "cap": 5,
+      "text": "The Super Licence and the Free Practice Only will be valid to the end of the year of issue."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_13_4_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.13.4.3",
+      "cap": 5,
+      "text": "A driver being granted a Super Licence will be on probation for a period of 12 months following his first Formula One race, during which the Super Licence will be held provisionally and subject to review at any time."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_14",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.14",
+      "cap": 3,
+      "tieu_de": "Qualification of issue for the e-Licence",
+      "text": "The FIA e-Licence is issued by the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_14_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.14.1",
+      "cap": 4,
+      "tieu_de": "Qualifications for the e-Licence"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.1.1",
+      "cap": 5,
+      "text": "The driver must be the holder of a current FIA International Grade B licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.1.2",
+      "cap": 5,
+      "text": "The driver must be at least 18 years old at the start of his first Formula E competition."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.1.3",
+      "cap": 5,
+      "text": "The driver must successfully complete a training session on the most important points of the Electrical safety and technical and sporting aspects of the competition."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_1_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.1.4",
+      "cap": 5,
+      "text": "The driver must successfully complete a question session on the most important points of the International Sporting Code and of the FIA Formula E World Championship Sporting Regulations."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_1_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.1.5",
+      "cap": 5,
+      "text": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_1_5_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.1.5.a",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have made at least three starts in races counting for the FIA Formula E World Championship for Drivers the previous season, or at least 10 starts within the previous 3 seasons.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_1_5_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.1.5.b",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have accumulated at least 20 points. The FIA will consider the number of points accumulated in either (a) the three-calendar year period immediately preceding the date of the application, or (b) the two-calendar year period immediately preceding the date of the application in addition to points accumulated in the calendar year of the application, whichever is higher. All points are listed in Supplement 1.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_1_5_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.1.5.c",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have accumulated at least 15 points (calculated according to Article 14.1.6.b) and have completed at least 100 km in a current Generation Formula E car during a Free Practice Session and/or during official test sessions. The 100 km must have been completed during the current season or the season immediately preceding the FIA Formula E World Championship.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_1_5_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.1.5.d",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have previously held an F1 Super Licence. In this case, the driver must be judged at the sole determination of the FIA to have recently and consistently demonstrated outstanding ability in the FIA Formula World Championship or in one or more of the championships listed in Supplement 1.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_1_5_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.1.5.e",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Be judged at the sole determination of the FIA to have consistently demonstrated outstanding ability in single-seater formula cars, or in championships listed in Supplement 1 granting a minimum of 20 points (for the winner / season), but with no opportunity to qualify under any of a) to d) above.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_14_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.14.2",
+      "cap": 4,
+      "tieu_de": "Qualifications for Free Practice Only e- Licence"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.2.1",
+      "cap": 5,
+      "text": "The driver must be the holder of a current FIA International Grade B licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.2.2",
+      "cap": 5,
+      "text": "The driver must be at least 18 years old at the start of the event of his first Formula E competition."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.2.3",
+      "cap": 5,
+      "text": "The driver must successfully complete a training session on the most important points of the Electrical safety and technical and sporting aspects of the Formula E competition."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_2_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.2.4",
+      "cap": 5,
+      "text": "The driver must successfully complete a question session on the most important points of the International Sporting Code and of the FIA Formula E World Championship Sporting Regulations."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_2_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.2.5",
+      "cap": 5,
+      "text": "The driver must not have previously participated in a race of the FIA Formula E Championship or FIA Formula E World Championship."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_2_6",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.2.6",
+      "cap": 5,
+      "text": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_2_6_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.2.6.a",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Have accumulated at least 10 points. The FIA will consider the number of points accumulated in either (a) the three-calendar year period immediately preceding the date of the application, or",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_2_6_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.2.6.b",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: the two-calendar year period immediately preceding the date of the application in addition to points accumulated in the calendar year of the application, whichever is higher. All points are listed in Supplement 1. b) Have accumulated at least 5 points (calculated according to Article 14.2.7.a) and have completed at least 200 km in a current Generation Formula E car during official test sessions. The 200 km must have been completed during the current season or the season immediately preceding the FIA Formula E World Championship.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_14_2_6_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.14.2.6.c",
+      "cap": 6,
+      "text": "The driver must also satisfy at least one of the following requirements: Be judged at the sole determination of the FIA to have consistently demonstrated outstanding ability in single-seater formula cars, or in championships listed in Supplement 1 granting a minimum of 15 points (for the winner / season), but with no opportunity to qualify under a) or b) above.",
+      "cau_dan": "The driver must also satisfy at least one of the following requirements:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_14_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.14.3",
+      "cap": 4,
+      "tieu_de": "Application Procedure"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_3_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.3.1",
+      "cap": 5,
+      "text": "The complete application for drivers qualifying under 14.1.6 a), b) or c), or 14.2.7 a) must be received by the FIA at least 14 days before scrutineering for the first FIA Formula E World Championship competition in which the candidate is to compete. In the case of a driver change in the Championship for reasons of force majeure, the FIA may accept applications up to 48 hours before the start of initial scrutineering for the competition."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_3_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.3.2",
+      "cap": 5,
+      "text": "The complete application for drivers qualifying under 14.1.6.d or 14.2.7.b) must be received by the FIA at least 21 days before scrutineering for the first FIA Formula E World Championship competition in which the candidate is to compete."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_3_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.3.3",
+      "cap": 5,
+      "text": "The first time the driver applies for an e- Licence, the ASN which issued the driver’s current competition licence must submit to the FIA a specific recommendation, accompanied by the driver’s record of results and current International B licence number."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_3_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.3.4",
+      "cap": 5,
+      "text": "The driver must submit a completed e-Licence application form to the FIA."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_3_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.3.5",
+      "cap": 5,
+      "text": "The annual e-Licence fee must be paid to the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_14_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.14.4",
+      "cap": 4,
+      "tieu_de": "Conditions of issue"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_4_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.4.1",
+      "cap": 5,
+      "text": "When Articles 14.1 or 14.2 and 14.3 have been complied with to the satisfaction of the FIA, it will issue the e-Licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_4_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.4.2",
+      "cap": 5,
+      "text": "The e-Licence will be valid to the end of the season of issue."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_14_4_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.14.4.3",
+      "cap": 5,
+      "text": "A driver being granted any e-Licence will be on probation for a period of 12 months following his first Formula E race, during which the e-Licence will be held provisionally and subject to review at any time."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_15",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.15",
+      "cap": 3,
+      "tieu_de": "Licences for all world land speed record attempts"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_15_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.15.1",
+      "cap": 4,
+      "tieu_de": "Driver Licensing"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_15_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.15.1.1",
+      "cap": 5,
+      "text": "Licence Requirements for All Drivers Conducting Distance, Time, or Absolute World Closed Course Land Speed Record Attempts on Closed Tracks or on Open Tracks of >10 km or >10 Miles. Distance, time, or absolute world closed course record attempts (as defined in Appendix D to the International Sporting Code) on closed tracks or on open tracks of >10 km or >10 miles require an FIA International driver’s licence. The required licence depends on the maximum speed anticipated during the record attempt, as specified in Table 1. An FIA Land Speed Records (LSR) Driver’s Licence is also required, as specified in Table 2. Table 1 [Table: Licence Type | Maximum speed] Grade D FIA International Driver’s Licence Minimum — Maximum speed: ≤200 kph (<125 mph) Grade C FIA International Driver’s Licence Minimum — Maximum speed: >200 kph (>125 mph)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_15_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.15.1.2",
+      "cap": 5,
+      "text": "Licence Requirements for Acceleration Record Attempts with Standing Start Conducted on an Homologated Drag Racing Track, or Other Track Where Both Passes Are Made in the Same Direction. Standing start acceleration record attempts (as defined in Appendix D) with drag racing cars and other cars on homologated drag racing tracks and other open tracks ≤ 1/4 mile must meet the drag racing driver licence regulations as specified in Article 17 “Licences for drag racing” of Chapter I “FIA International Drivers’ Licences” of Appendix L to the International Sporting Code."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_15_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.15.1.3",
+      "cap": 5,
+      "text": "Licence Requirements for Distance Record Attempts ≤ 1 mile Where the Record Backup Pass is Required in the Opposite Direction. The qualification for an LSR driver’s licence can be based on gradual increases in speed, prior experience or holding a current FIA International Driver’s Licence. The LSR licence is linked to the specific vehicle type (see Table 2)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_15_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.15.2",
+      "cap": 4,
+      "text": "Qualification Based on Gradual Increase in Speed."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_15_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.15.2.1",
+      "cap": 5
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_1_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.1.a",
+      "cap": 6,
+      "text": "The driver’s licence requirements for distance record attempts ≤ 1 mile with standing or flying start, where the record backup pass is made in the opposite direction, are based on the gradual increase in speed."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_1_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.1.b",
+      "cap": 6,
+      "text": "The requirements for the specific LSR licence level are in addition to the requirements for all Lower level licences, as specified in the table below."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_1_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.1.c",
+      "cap": 6,
+      "text": "The driver will submit the application for a provisional licence of desired level to the ASN. As the driver completes the requirements for successful runs, the upgrade will be validated by the FIA Steward. The validation will include information about the vehicle used to meet the licensing requirement (name, number and picture). When the requirements are met and submitted to the ASN, the ASN will issue the full licence. Table 2 Licence level Maximum allowed speed at any point during the record attempt | Exigences / Requirements LSR D | ≤200 kph (<125 mph) | nationales. / Minimum 16 years old (18 years for thrust powered cars). A driver holding a Grade D or higher FIA International Driver’s Licence will automatically qualify for an LSR D licence, but must submit an application for the LSR licence to the ASN. Note that certain race venues may also require a government-issued driving licence. LSR C | ≤300 kph (<186 mph) | Minimum 18 years old. For qualification based on gradual increases in speed, at least one successful, single pass between 75% and 85% of maximum anticipated speed must be completed. For qualification based on prior experience, at least two passes between 75% and 85% of the maximum anticipated speed performed within the same 12-month period in a similar vehicle type. A driver holding a Grade C or higher FIA International Driver’s Licence will automatically qualify for an LSR C licence, but must submit an application for the LSR licence to the ASN. The event Steward will give the final approval of the licence. LSR B | ≤400 kph (<250 mph) | Minimum 18 years old. For qualification based on gradual increases in speed, at least one successful, complete pass between 60% and 70% of the maximum anticipated speed and one successful pass between 75% and 85% of the maximum anticipated speed must be completed. For qualification based on prior experience, at least two passes between 75% and 85% of the maximum anticipated speed performed within the same 12-month period in a similar vehicle type. The event Steward will give the final approval of the licence. >400 kph (>250 mph) Minimum 18 years old. For qualification based on gradual increases in speed, multiple gradually increasing speeds including at least one successful, complete pass between 50% and 60% of the maximum anticipated speed, one successful pass between 65% and 75% of the maximum anticipated speed, and one successful pass between 75% and 85% of the maximum anticipated speed. For qualification based on prior experience, at least three passes between 75% and 85% of the maximum anticipated speed, performed within the same 12-month period in a similar vehicle type. The event Steward will give the final approval of the licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_15_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.15.2.2",
+      "cap": 5,
+      "text": "Qualification Based on Experience. The driver can apply for an LSR C licence or higher level LSR licence based on experience. The proof of experience equivalent to the requirements above has to be provided with the application for a licence of desired level."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_2_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.2.a",
+      "cap": 6,
+      "text": "To qualify for an LSR D or LSR C licence based on experience the driver must provide evidence in the form of time slips from land speed record attempts sanctioned by the FIA or other organisations, or proof of currently or previously held land speed records. Other documentation may be considered at the discretion of the event Steward."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_2_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.2.b",
+      "cap": 6,
+      "text": "To qualify for an LSR B or LSR A licence based on experience the driver must provide evidence as stated above and the experience should be with the vehicle that will be used in the record attempt or a very similar vehicle."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_2_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.2.c",
+      "cap": 6,
+      "text": "If the proof of experience is considered sufficient by the ASN, a non-provisional licence will be issued."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_2_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.2.d",
+      "cap": 6,
+      "text": "A driver holding a Grade C or higher FIA International Driver’s Licence will automatically qualify for an LSR C licence, but must submit an application for the LSR licence to the ASN."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_2_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.2.e",
+      "cap": 6,
+      "text": "The LSR licence will be reduced by one level for every three years of inactivity after issuance of the licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_15_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.15.2.3",
+      "cap": 5,
+      "tieu_de": "Vehicle Specific Licence"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_3_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.3.a",
+      "cap": 6,
+      "text": "The LSR driver’s licence is vehicle specific and gives the driver the permission to conduct record attempts in a specific car, which will be identified by name, number and picture."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_I_15_2_3_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L I.15.2.3.b",
+      "cap": 6,
+      "text": "In the event of a car change, the driver does not have to apply for a new licence, but must follow the requirements for a gradual speed increase starting from the LSR C level. As the driver fulfils the speed requirements, this will be noted on the licence."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_16",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.16",
+      "cap": 3,
+      "tieu_de": "Licences for truck racing",
+      "text": "The Grade ITC-C licence is required for all FIA Truck Championships. Results achieved in truck races are not valid to qualify for a higher grade of licence."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_17",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.17",
+      "cap": 3,
+      "tieu_de": "Licences for drag racing"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.1",
+      "cap": 4,
+      "text": "The FIA International Drag Racing Licence is valid within the categories of cars for which it is issued, for all FIA-sanctioned Drag Racing competitions, and is compulsory for such competitions."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.2",
+      "cap": 4,
+      "text": "The FIA International Drag Racing Licence is subject to all rules concerning international licences set out in the FIA International Sporting Code, chapters 2 and 8."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.3",
+      "cap": 4,
+      "text": "The FIA International Drag Racing Licence will be distinguished by a large DR overprint."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.4",
+      "cap": 4,
+      "text": "ASNs issuing the licences will be responsible for verifying the qualifications required for the different grades, including: All licence applicants must be at least 16 years of age. Minimum age for drivers in Pro Modified, Top Methanol Dragster, Top Methanol Funny Car, Pro Stock, Funny Car and Top Fuel is of 18 years of age. A 17-year-old may apply for a Pro Modified, Top Methanol Dragster, Top Methanol Funny Car, Pro Stock, Funny Car and Top Fuel Licence if all the following criteria are met: 1) the licence applicant’s ASN has sanctioned the licence application; 2) the applicant’s 18th birthday falls during the upcoming season; 3) the applicant was an active participant in another Drag Racing category with an ASN licence."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.5",
+      "cap": 4,
+      "text": "The licences are valid for the following categories of cars, as defined in the international regulations applicable to Drag Racing: [Table: Class | Type A Over 125” Wheelbase | Type B Up to 125” Wheelbase | Type C Bodied] 1 — Type A Over 125” Wheelbase: Top Fuel; Type B Up to 125” Wheelbase: Funny Car; Type C Bodied: Pro Modified 2 — Type A Over 125” Wheelbase: TM/D; Type B Up to 125” Wheelbase: TM/FC; Type C Bodied: Pro Stock License applicants for Top Fuel, Funny Car, Pro Modified, Pro Stock, Top Methanol Dragster and Top Methanol Funny Car must complete two runs at or below the requested class(es)’ minimum E.T. and at or above the requested class(es)’ mph standard. The class standards are: Top Fuel two (2) quarter-mile (402.33 m) runs of 5.40 or quicker and one (1) run of 260 mph (415 km/h) or faster - or - two (2) 1,000’ (304.8 m) runs of 4.70 or quicker and one (1) run of 240 mph (386 km/h) Funny Car two (2) quarter-mile (402.33 m) runs of 5.70 or quicker and one run of 250 mph (400 km/h) or faster - or - two (2) 1,000’ (304.8 m) runs of 4.90 or quicker and one (1) run of 230 mph (370 km/h) Pro Stock two (2) quarter-mile (402.33 m) runs of 7.60 or quicker and one run of 170 mph (270 km/h) or faster Pro Modified two (2) quarter-mile (402.33 m) runs of 7.40 or quicker and one run of 180 mph (280 km/h) or faster TMD/TMFC two (2) quarter-mile (402.33 m) runs of 6.40 or quicker and one run of 200 mph (320 km/h) or faster"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.6",
+      "cap": 4,
+      "text": "All license applicants are required to have an ASN physical examination before making any test runs. Physical forms and license applications are available from the ASN’s. Please refer to Article 1 of Chapter II of Appendix L regarding the standard medical requirements for International Licences. Likewise, the vehicle used for test runs must be current with respect to rules and regulations for the class/license being applied for."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.7",
+      "cap": 4,
+      "text": "The holder of a license in a particular class may race in slower classes of the same type (for example, a type A Class 1 license holder is authorized to compete in A/2 and A/4). Moreover, any other FIA driver’s license may replace a Class 4 drag racing license."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_17_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.17.8",
+      "cap": 4,
+      "text": "A new driver who has not previously held a Competition License will be given a special cockpitorientation (blindfold) test, and will be required to make a minimum of six runs under committee observation. All license applicants are required to have a physical examination before making any test runs. For complete instructions, see reverse of license application form (available from FIA ASN). No extra runs will be provided to the driver at FIA Championship events. A driver who is upgrading or crossgrading (bodied category to/from open-wheel category) is required to take the cockpit-orientation test and make three runs (per license application instructions). A licensed driver may drive a car classed under his or her license limitation. He is prohibited to cross over to or from the long wheelbase category to short wheelbase, dragster to bodied, etc. unless specifically licensed for each."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_18",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.18",
+      "cap": 3,
+      "tieu_de": "Licences for participants with disabilities",
+      "text": "This section is intended for physically impaired competitors (see Chapter II, Articles 1.4 and 1.5)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_18_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.18.1",
+      "cap": 4,
+      "tieu_de": "Driver",
+      "text": "Irrespective of the problems raised by chronic illnesses which preclude the practice of motor sport and disqualifying visual disorders, any person with an acquired or congenital disability and who, in the opinion of his national Medical Commission (where applicable) or of a doctor designated by the ASN, does not fulfil the conditions for obtaining an International Driver’s Licence, (see Chapter II, Article 1.5.2,), may apply to obtain an International Driver’s Licence, if all the conditions stated below are fulfilled (Articles 18.2 to 18.5)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_18_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.18.2",
+      "cap": 4,
+      "tieu_de": "Supplementary conditions",
+      "text": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.2.a",
+      "cap": 5,
+      "text": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered: Medical examination Participants with disabilities who are candidates for an International Driver’s Licence must be examined either by a member of the National Medical Commission in countries where such a body exists, or otherwise by a doctor appointed by the ASN, in compliance with the conditions set out in Chapter II, Articles 1.5.2 and 1.5.3.",
+      "cau_dan": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.2.b",
+      "cap": 5,
+      "text": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered: Driving Test The applicant must undergo a driving test, in his own competition vehicle and preferably on a circuit or rally stage and in the presence of an official from the ASN, in order for his capacities to be appraised.",
+      "cau_dan": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_2_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.2.c",
+      "cap": 5,
+      "text": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered: Ability to self-extract from the vehicle The ability of applicants with disabilities to extract themselves from the competition vehicles they intend to compete in (or from a similar model) as quickly as possible (simulations of immediate danger, outbreak of fire, etc.) must be evaluated. Applicants must, from a racing position with the seatbelt attached, be able, alone, according to the time requirements of the championship in which they wish to participate, to extract themselves and move away from the car. Should the mobility-impairment significantly affect the egress from the vehicle in which the applicants intend to compete, the case should be notified to the Race Director and/or the Clerk of the Course of the competition in which they intend to compete.",
+      "cau_dan": "For participants with disabilities, the following criteria for the awarding of an International Driver’s Licence must also be considered:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_18_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.18.3",
+      "cap": 4,
+      "tieu_de": "Certificate of Adaptations for vehicles of International Driver’s Licence holders with disabilities",
+      "text": "After successful evaluation by the FIA Adaptations Working Group of the FIA Disability and Accessibility Commission, a Certificate of Adaptations will be provided by the FIA for competition vehicles not in compliance with the corresponding homologation and/or technical regulations due to the adaptations required for participants with disabilities. The Certificate of Adaptations and its appendices must be presented at the time of scrutineering, and as soon as possible to the Technical Team of the competition in which they intend to compete. Only the modifications performed in accordance with the adaptations specified in the Certificate and its appendices are authorised. The Certificate of Adaptations is valid for the duration of the season for which it is issued, as long as the vehicle modifications remain unchanged during this period. It can be renewed between one season and the next. Using the FIA form intended for this purpose, the ASN of the participants with disabilities must submit the Certificate request to the FIA Adaptations Working Group at least two months prior to the competition in which they intend to compete. The FIA Adaptations Working Group will only accept requests for vehicles intended for competitions included in the International Sporting Calendar or competitions with regulations specifically requiring the FIA Certificate of Adaptations."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_18_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.18.4",
+      "cap": 4,
+      "tieu_de": "Co-driver",
+      "text": "Similarly, irrespective of the problems raised by chronic illnesses which preclude the practice of motor sport and disqualifying visual disorders, a participant with disabilities whose sporting activity is limited to the role of co-driver in rallies, as they are defined in Article 20 of the International Sporting Code, may apply for an International Co-driver’s Licence. The physical criteria to be met are the same as those required for the candidates for an International Licence for participants with disabilities. The ability of the applicants to extricate themselves from the vehicle in which they intend to perform their roles of co-driver (or from a similar model) must be evaluated in accordance with the same criteria as those required for the Licence for participants with disabilities Moreover, and where required, the applicants must be able to carry out the following exercises, in the order in which they are listed: - Place the SOS panel on the roof; - Place the red triangle approximately 50 metres to the rear of the vehicle; - Retrieve the SOS panel and wave it behind the vehicle."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_18_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.18.5",
+      "cap": 4,
+      "tieu_de": "Practice of motor sport for International Driver’s Licence holders with disabilities"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_5_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.5.1",
+      "cap": 5,
+      "tieu_de": "Emergency management",
+      "text": "For any competition in which one or more participants with disabilities are taking part, the Race Director and/or the Clerk of the Course, the Medical Delegate and/or the Chief Medical Officer and rescue services must be informed of these drivers’ racing numbers and be provided with the information about their disability, and in particular, if they are ambulant or non-ambulant. In particular, rescue services must be informed should the legs be strapped down, the torso be strapped to the seat and/or should modifications of the cockpit interfere with rescue. It is the drivers’ and/or their team’s responsibility to inform the above-mentioned senior officials as early as possible to allow them to cascade the information down to the track marshals, extrication and medical team members."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_5_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.5.2",
+      "cap": 5,
+      "tieu_de": "Universal symbol for participants with disabilities",
+      "text": "Licence holders who are non-ambulant must at all times display the universal symbol for participants with disabilities approved by the FIA Disability and Accessibility Commission distinguishing them as such for safety reasons. The symbol shall be affixed next to the number or the name on the racing car, on both car doors, and at the front and rear of their competition vehicle, during competition and testing. The sticker shall measure at least 50% of the size of the number – in any case, at least 8 cm2 in size – and shall be the same size as the name when affixed next to the latter. As far as possible, the section in white should have electroluminescent elements (or equivalent) to ensure the visibility of the symbol during night races."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_5_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.5.3",
+      "cap": 5,
+      "tieu_de": "Endurance racing",
+      "text": "For endurance racing and any other competition with several entrants in the same car, an advanced light device is required to determine when a participant with disabilities is racing."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_5_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.5.4",
+      "cap": 5,
+      "tieu_de": "Egress on live circuits or stages",
+      "text": "Non-ambulant drivers will only extract themselves from a stopped vehicle on a live circuit or stage in case of smoke or fire emergency. They will also extract themselves from their vehicle if it is in close proximity to a body of water and at risk of sinking. If the driver of a stopped vehicle is unable to drive the car off the circuit or stage to a safe location, they will remain in the vehicle protected by the cage, harnesses and safety equipment and await to be rescued."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_18_5_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.18.5.5",
+      "cap": 5,
+      "tieu_de": "Request for additional assistance",
+      "text": "Participants with disabilities who have specific needs, may request to be granted additional support from a crew member to proceed with various operations during the event they intend to compete in. As long as the request does not cause any safety concerns and is intended to compensate for a mobility impairment or to enable the competitor to receive special care from a physiotherapist or trainer, detailed explanations of the needs must be submitted as early as possible to the stewards of the competition. Whilst the ISC and relevant Sporting Regulations prevail, the decision for allowing the requested assistance remains at the discretion of the stewards of the competition in which the participant with disabilities wishes to compete."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_19",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.19",
+      "cap": 3,
+      "tieu_de": "International grade Limited-Speed Competition (IT LSC)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_19_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.19.1",
+      "cap": 4,
+      "text": "Minimum licence required for drivers and co-drivers for: Limited-speed competitions on circuits or roads. These are competitions in which the average speed is 50 kph maximum and/or which are held on open public roads subject to compliance with local traffic laws. The following (but not limited to) are considered as limited-speed competitions, as long as the speed limits are respected:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_19_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.19.1.a",
+      "cap": 5,
+      "text": "The following (but not limited to) are considered as limited-speed competitions, as long as the speed limits are respected: Circuits Demonstrations, parades, trials, ecocompetitions, regularity, or equivalent disciplines/categories.",
+      "cau_dan": "The following (but not limited to) are considered as limited-speed competitions, as long as the speed limits are respected:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_19_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.19.1.b",
+      "cap": 5,
+      "text": "The following (but not limited to) are considered as limited-speed competitions, as long as the speed limits are respected: Roads Regularity, eco-regularity, historic regularity, navigation, touring assembly, or equivalent disciplines/categories.",
+      "cau_dan": "The following (but not limited to) are considered as limited-speed competitions, as long as the speed limits are respected:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_19_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.19.2",
+      "cap": 4,
+      "tieu_de": "Age criteria",
+      "text": "Holders must be at least 16 years old (the date of birth being binding)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_19_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.19.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "Does not require a qualifying period of probation. If the competition is being conducted on public roads (open or closed), IT LSC licence-holders who drive the car must also hold a civilian driving licence valid in the country(ies) of the competition. Limited-speed competition results will not be considered for qualification for other licence grades."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_19_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.19.4",
+      "cap": 4,
+      "tieu_de": "Scope",
+      "text": "IT LSC licences can be issued:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_19_4_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.19.4.a",
+      "cap": 5,
+      "text": "IT LSC licences can be issued: for the calendar year (i.e., valid until 31 December of the year of application), or",
+      "cau_dan": "IT LSC licences can be issued:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_I_19_4_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L I.19.4.b",
+      "cap": 5,
+      "text": "IT LSC licences can be issued: per competition. There is no limit to the number of times that this type of licence can be issued per year.",
+      "cau_dan": "IT LSC licences can be issued:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_19_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.19.5",
+      "cap": 4,
+      "tieu_de": "Supplementary conditions",
+      "text": "Any Driver participating in Limited-Speed Competitions and who holds a valid road driving licence is exempt from showing a medical certificate of aptitude in accordance with the requirements of Article 1 “Annual medical visit for aptitude” of Chapter II “Regulations for the Medical Examination of Drivers”, except when the country that issued the road driving licence does not have medical requirements for renewing the road driving licence in relation to the driver’s age. Any Driver participating in Limited-Speed Competitions and who does not hold a valid road driving licence must be able to show on request a medical certificate of aptitude in accordance with the requirements of Article 1 “Annual medical visit for aptitude” of Chapter II “Regulations for the Medical Examination of Drivers”."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_I_20",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L I.20",
+      "cap": 3,
+      "tieu_de": "International Grade Esport (IT-Esport)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_20_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.20.1",
+      "cap": 4,
+      "text": "Minimum licence required for: The IT-Esport licence is valid for Esport competitions which must have been individually approved by the FIA as open to IT-Esport licenceholders and indicated as such on the FIA international calendar."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_20_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.20.2",
+      "cap": 4,
+      "text": "Age criteria: Drivers must have at least 14 years old (the date of the birthday being binding)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_20_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.20.3",
+      "cap": 4,
+      "text": "Qualification criteria: Does not require a qualifying period of probation Esport competition results will not be considered for qualification for other licence grades."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_I_20_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L I.20.4",
+      "cap": 4,
+      "text": "Supplementary conditions: Any Driver participating in Esport Competitions is exempt from showing a medical certificate of aptitude in accordance with the requirements of Article 1 “Annual medical visit for aptitude” of Chapter II “Regulations for the Medical Examination of Drivers”"
+    },
+    {
+      "id": "muc_phuluc_ISC_L_II",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L II",
+      "cap": 2,
+      "tieu_de": "REGULATIONS FOR THE MEDICAL EXAMINATION OF DRIVERS",
+      "text": "With the aim of resolving any issues that might result from the application of the present regulations, any ASN should have at its disposal a national medical commission or, failing that, a consulting physician with sufficient knowledge of sports medicine and in particular of the problems specific to motor sport."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_II_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L II.1",
+      "cap": 3,
+      "tieu_de": "Annual medical visit for aptitude"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.1",
+      "cap": 4,
+      "tieu_de": "Field of application of the medical control",
+      "text": "Taken together, the examinations described in the present chapter: - are necessary and sufficient to satisfy the medical requirements for the issuing of an FIA international driver’s licence. - are strongly recommended for the granting of a national driver’s licence. This medical visit must have been carried out by a doctor of medicine authorised to practise , less than 3 months before the application for a driver’s licence is submitted. Where appropriate, the ASN may lay down special conditions. It includes: - a written questionnaire concerning family history, personal history (medical, surgical, traumatological), the existence of concomitant diseases or infections, and the use of any medication; - a full clinical examination including in particular: - a cardiovascular aptitude examination; - an eye test; - an evaluation of the musculoskeletal system."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.2",
+      "cap": 4,
+      "tieu_de": "Cardiovascular aptitude examination",
+      "text": "- in all cases, blood pressure is taken; - For subjects aged 59 or under at the start of the year of their license application, an ECG should have taken place within the previous 36 months. If there is an abnormal ECG finding that may lead to risk of incapacity, a consultation with a cardiologist will be requested and a report should be provided. -For subjects aged 60 or over at the start of the year of their licence application, a consultation with a cardiologist will be requested and a report provided every three years (or earlier if clinically indicated) after the first consultation, and an exercise tolerance test, or CTCA, stress echocardiogram or cardiac MRI, will be requested every three years (or earlier if clinically indicated), with a resting ECG to be undertaken annually at all other licence renewal examinations. If there is an abnormal finding that may lead to risk of incapacity, a consultation with a cardiologist will be requested and a report should be provided. Reports that deviate from the above may be acceptable on a case-by-case basis after review by the ASN."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.3",
+      "cap": 4,
+      "tieu_de": "Eye test",
+      "text": "For the year that an international licence is issued, the following must be certified after a control by a qualified ophthalmologist, optometrist or any person qualified to perform the tests according to the legislation of the country concerned. It is not authorised to wear contact lenses during this vision examination; if required, the driver must wear his spectacles for this control."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.3.a",
+      "cap": 5,
+      "text": "visual acuity:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_1_3_a_i",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.1.3.a.i",
+      "cap": 6,
+      "text": "visual acuity: Before or after correction, at least 6/9, 20/30 or 0.67 for each individual eyeand 6/6, 20/20 or 1.00 for both eyes together.",
+      "cau_dan": "visual acuity:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_1_3_a_ii",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.1.3.a.ii",
+      "cap": 6,
+      "text": "Any subject whose visual acuity in one eye only is diminished but not totally absent and cannot be improved and who necessarily has contralateral vision, whether corrected or not, equal or greater to 20/20, 6/6 or 1.00, may obtain a driver’s licence under the following conditions: - conformity with points b, c and d below; - acceptable condition of the fundus - any old or congenital damage shall be strictly unilateral"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.3.b",
+      "cap": 5,
+      "text": "colour vision: normal (method of analysis: the Ishihara Table). In case of any anomaly, recourse to the Colour Assessment and Diagnosis (CAD) testor to an analogous system. In every case there must be no risk of any errors in perception of the colours of the flags used in international competitions – equivalent to ‘safe’ trichromatic colour vision (CV3)."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_3_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.3.c",
+      "cap": 5,
+      "text": "static field of vision: at least 120°; the central 20° must be free from any alteration. A perimetry must be carried out."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_3_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.3.d",
+      "cap": 5,
+      "text": "stereoscopic vision: functional. In case of doubt it must be assessed using Wirth, Bagolini (lenses) or similar tests."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_3_e",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.3.e",
+      "cap": 5,
+      "text": "sight correction: the wearing of contact lenses is permitted. 1.3.1 In the case of an acute ocular disease inducing long-term visual loss or long-term visual field alterations, a minimum period of two years is necessary before considering the driver for further ophthalmological assessment. In this case, specialised ophthalmological tests, including tests on his field of vision and stereoscopic vision, must be carried out. It is also suggested that, wherever possible, a real-time test be carried out at the circuit. These decisions should be made on a case-bycase basis."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.4",
+      "cap": 4,
+      "text": "Mobility of the articulations, amplitude of movements, inventory of amputations and possible prostheses, inventory of sensory and motor disorders The following are compatible with the granting of an international licence: - amputations of fingers, where the gripping function in both hands is unimpaired; - prosthetic limbs, if the functional result is equal or near to normal; - free movement of the limbs impeded by less than 50%."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.5",
+      "cap": 4,
+      "text": "List of illnesses and disabilities incompatible with the practice of motor sport or requiring a medical assessment by a specific body"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_5_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.5.1",
+      "cap": 5,
+      "tieu_de": "Absolutely excluded",
+      "text": "- psychosis, under treatment or not, with clinical manifestations confirmed during the past 10 years, - epilepsy, under treatment or not, with clinical manifestations confirmed during the 10 previous years, - any cardiovascular problem with risk of sudden death, - blindness in one eye (monocular blindness). The situation of those drivers suffering from monocular blindness will be examined on a case-by-case basis by the FIA Medical Commission. In addition, for every problem arising from one of the exclusions mentioned above, the FIA Medical Commission may, if it so desires, and for each dossier submitted, seek the opinion of a committee of experts."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_5_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.5.2",
+      "cap": 5,
+      "text": "Conditions incompatible for the granting of a standard licence that do, however, permit an application for a Licence for Drivers with Disabilities (see Chapter I, Article 18 of the present Appendix) - all limitations of the articulations, amputations and prosthetic limbs which do not satisfy the criteria defined in Article 1.4 - major central or peripheral sensor-motor malfunction (monoplegia, hemiplegia, paraplegia, etc.)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_5_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.5.3",
+      "cap": 5,
+      "text": "Illnesses or disabilities requiring a medical assessment by a body approved by the ASN (Medical Commission, or in its absence, a doctor approved by the ASN): - diabetes being treated with insulin or sulfonylureas, on condition that a confidential document proving the regular supervision of the party concerned and indicating the nature of his treatment is submitted to the medical body approved by the ASN and that the medical certificate of aptitude (see Article 1.8) bears the wording ‘‘medical supervision necessary’’; - any abnormal cardiac or arterial condition; - all psychological conditions including Attention Deficit Hyperactivity Disorder (ADHD) liable to lead to behavioural problems and requiring a specialised care; - any health problem that might, because of its nature or the treatment required, result in consequences that are harmful to participation in motor sport including in case of an accident."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.6",
+      "cap": 4,
+      "tieu_de": "Medical examination form",
+      "text": "In each country, the ASN, in accordance with local legislation or customs, must draw up and print: i) a medical questionnaire, ii) a medical form. In accordance with the requirements of the present regulations, these documents will be distributed to all applicants for a licence."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_6_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.6.1",
+      "cap": 5,
+      "tieu_de": "Medical questionnaire",
+      "text": "It will be signed by the driver concerned. The proposed wording of this questionnaire is available from the FIA."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_6_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.6.2",
+      "cap": 5,
+      "tieu_de": "Medical form",
+      "text": "The medical form must include: - the information necessary for the examining doctor (the proposed wording is available from the FIA), - the following information in full: - the height and weight of the subject, - the nature of the blood group and the Rh factor in those countries where this is required by law, - any allergies, whether to medication or other, - the date of the last anti-tetanus vaccination, - the results, with figures, of the evaluation of the musculoskeletal system, - the results, with figures, of the eye test, - the blood pressure values and a statement that the further examinations (simple ECG or stress test, depending on the age and the case) have been carried out. In those countries where laws or customs so demand, the national medical form may prescribe additional tests. It will be signed, above the stamp of the ASN, by the doctor who carried out the medical control. At the foot of the medical form, the applicant must sign a declaration stating that: - the information given to the doctor regarding his present state of health and previous medical history is correct, - he undertakes not to use any substance included on the World Anti-Doping Agency list of prohibited substances and methods: - he undertakes to advise his ASN without delay of any significant change in his state of health: - from a medical point of view, including any medication being taken for more than three weeks, - from a traumatology point of view, whether or not the accident is followed by a period off work and whether or not it is linked to the practice of motor sport."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_1_6_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.1.6.3",
+      "cap": 5,
+      "tieu_de": "Destination of the medical form and questionnaire",
+      "text": "These documents will be kept by the ASNs, observing the rules on respecting medical confidentiality. However, with the aim of creating a secure computer file, to be made available to the doctors intervening in motor sport on the occasion of an accident or an intercurrent disease, a copy may be requested by the FIA. The categories of drivers concerned will be determined in due course by the FIA Medical Commission."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.7",
+      "cap": 4,
+      "tieu_de": "Duties of the doctor carrying out the examination",
+      "text": "The doctor responsible for carrying out the medical aptitude test is obliged to use the national medical form presented by the applicant, filling in all the necessary details. The applicant must then immediately send this document to the relevant ASN. The decision as to fitness or unfitness shall be taken by the doctor who conducted the examination. This doctor may request the opinion of the body approved by the ASN (National Medical Commission or approved doctor)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.8",
+      "cap": 4,
+      "tieu_de": "Medical certificate of aptitude",
+      "text": "Each international licence must be accompanied by a medical certificate of aptitude as hereunder: - either on the back of the licence, - or on an attached document. Apt for the practice of motor sport, according to the FIA medical standards: Date: ............. Corrected eyesight (glasses or lenses) YES NO Special medical supervision YES NO"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_1_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.1.9",
+      "cap": 4,
+      "tieu_de": "Distribution of the regulations",
+      "text": "In addition to the documents which are in their care, the ASNs are requested to distribute the present regulations to the examining doctors or to indicate on the licence application a computer website where they may be found."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_II_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L II.2",
+      "cap": 3,
+      "tieu_de": "Medical control at competitions",
+      "text": "Verification of the medical certificate of aptitude by the Chief Medical Officer for the competition may replace the preliminary visit required in certain cases. Furthermore, at any time during a competition or after the finish, the Chief Medical Officer, the FIA Medical Delegate if present or the Clerk of the Course may demand that a medical examination of a driver be carried out, regardless of whether his behaviour warrants it. The sporting authorities will take whatever decisions are necessary following the report by the Chief Medical Officer and the FIA Medical Delegate if present."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.2.1",
+      "cap": 4,
+      "tieu_de": "Neurometric testing",
+      "text": "Drivers entered in an FIA World Championship may undergo neurometric testing. The methods of such testing are the responsibility of the FIA Medical Delegate of the championship concerned. The confidential data obtained shall be used for comparative purposes."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.2.2",
+      "cap": 4,
+      "tieu_de": "Procedure following an accident, physical disorder or any health problem"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_2_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.2.2.1",
+      "cap": 5,
+      "tieu_de": "In-Competition Procedure",
+      "text": "Following an accident, physical disorder or health problem experienced in competition (if the diagnosis was made at a later stage, see Article 2.2.2)"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_1_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.1.a",
+      "cap": 6,
+      "text": "Responsibility of the driver The driver (or his relatives in case of force majeure) is responsible for informing the Chief Medical Officer and the doctor in charge of the series or championship of any health problems (unless entirely benign) without delay. Particular measures for F1, WEC, WorldRX, FE, W2RC and WRC: Also notify the FIA Medical Delegate (by email) and the FIA (medical@fia.com)."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_1_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.1.b",
+      "cap": 6,
+      "text": "Medical check-up A medical check-up may be requested and carried out at any time by: - the Chief Medical Officer; or - the FIA Medical Delegate or the doctor in charge of the series or championship, if present. It is mandatory for the driver concerned to undergo this check-up and the driver’s team will be informed about it by the Chief Medical Officer or the FIA Medical Delegate, if present."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_1_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.1.c",
+      "cap": 6,
+      "text": "Decision following the check-up The doctor who requested and carried out the check-up will decide: - either to authorise the driver to continue the competition concerned; or - to forbid the driver from continuing the competition concerned and to request a reintegration examination."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_1_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.1.d",
+      "cap": 6,
+      "text": "Follow-up to be undertaken when a reintegration examination has been requested By the Chief Medical Officer of the competition in which the accident/problem occurred: - Inform the ASN of the driver of the accident/problem and that a reintegration examination has been requested. - When the driver has been transferred to hospital, inform the ASN of the driver of developments in his health condition. Particular measures for F1, WEC, WorldRX, FE, W2RC and WRC: Also notify the FIA Medical Delegate (by email) and the FIA (medical@fia.com) in real time. By the driver (or his relatives in case of force majeure): - Inform his ASN, the Chief Medical Officer of the competition in which the accident/problem occurred and the doctor in charge of the series or championship of developments in his health condition by enclosing clear and comprehensive information, including any imaging. - In addition, send all this information to the Chief Medical Officer of the next international competition in which the driver wishes to take part and inform him of the requirement to carry out a reintegration examination (to obtain the contact details of the Chief Medical Officer, contact the ASN of the country in which the competition will be held or, failing that, the FIA (medical@fia.com)). Particular measures for F1, WEC, WorldRX, FE, W2RC and WRC: Also notify the FIA Medical Delegate (by email) and the FIA (medical@fia.com) in real time. - Refrain from taking part in any motor sport competition registered on the FIA International Calendar until he has successfully passed the reintegration examination. By the driver’s ASN: - Based on the information and documents received from the driver, and after having organised any necessary medical check-up, when it considers that the driver has recovered sufficiently, provide him with a document confirming that it has monitored the case and that it approves the return of the driver concerned to competition subject to his successfully passing the reintegration examination carried out by the Chief Medical Officer of the next international competition in which the driver will participate. - Ensure that the driver has notified the Chief Medical Officer of the next international competition in which he intends to participate of his health condition and the requirement to organise a reintegration examination. - In the event of a serious accident, complete the medical section of the World Accident Database (http://www.fia.com/fia-world-accidentdatabase), then at a later stage complete the information concerning developments in the driver’s health condition. By the Chief Medical Officer of the next international competition in which the driver will participate: - Require the driver to undergo a reintegration examination upon presentation of a document from the driver’s ASN confirming that it approves his return to competition subject to his successfully passing the reintegration examination carried out by the Chief Medical Officer of the next international competition in which the driver will participate. Particular measures for F1, WEC, WorldRX, FE, W2RC and WRC: The reintegration examination will be carried out together with the FIA Medical Delegate unless conducted prior to an international competition that does not count towards an FIA World Championship."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_2_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.2.2.2",
+      "cap": 5,
+      "tieu_de": "Out-Of-Competition Procedure –",
+      "text": "Procedure following an accident (including domestic accidents), physical problem or any health problem experienced or diagnosed out of competition"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_2_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.2.a",
+      "cap": 6,
+      "text": "Responsibility of the driver The driver (or his relatives in case of force majeure) is responsible for informing his ASN of any physical or health problem (unless entirely benign) diagnosed outside of competition, and of any accidents occurring – or whose effects are diagnosed - outside of competition. Particular measures for F1, WEC, WorldRX and WRC: Also notify the FIA Medical Delegate (by email) and the FIA (medical@fia.com)."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_2_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.2.b",
+      "cap": 6,
+      "text": "Decision of the ASN or of the FIA Medical Delegate Based on the information and documents received from the driver and after having organised any necessary medical check-up, the driver’s ASN will have to decide whether or not the driver must undergo a reintegration examination and inform the driver of its decision. Particular measures for F1, WEC, WorldRX and WRC: The driver’s ASN must also inform the FIA Medical Delegate of its decision without delay. The FIA Medical Delegate may also request a reintegration examination if he considers it justified. The FIA will then inform the driver."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_L_II_2_2_2_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-L II.2.2.2.c",
+      "cap": 6,
+      "text": "Follow-up to be undertaken when a reintegration examination has been requested By the driver: - Inform his ASN of developments in his health condition and provide it with clear and comprehensive information, including any imaging. - In addition, send all this information to the Chief Medical Officer of the next international competition in which the driver wishes to take part and inform him of the requirement to carry out a reintegration examination (to obtain the contact details of the Chief Medical Officer, contact the ASN of the country in which the competition will be held or, failing that, the FIA (medical@fia.com)). Particular measures for F1, WEC, WorldRX and WRC: Also notify the FIA Medical Delegate (by email) and the FIA (medical@fia.com) in real time. - Refrain from taking part in any motor sport competition registered on the FIA International Calendar until he has successfully passed the reintegration examination. By the driver’s ASN: - Provide the driver with a document when it considers that the driver has recovered sufficiently, confirming that it has monitored the case and that it approves the return of the driver concerned to competition subject to his successfully passing the reintegration examination carried out by the Chief Medical Officer of the next international competition in which the driver will participate. - Ensure that the driver has notified the Chief Medical Officer of the next international competition in which the driver intends to participate of his health condition and the requirement to organise a reintegration examination. By the Chief Medical Officer of the next international competition in which the driver will participate: - Require the driver to undergo a reintegration examination upon presentation of a document from the driver’s ASN confirming that it approves his return to competition subject to his successfully passing the reintegration examination carried out by the Chief Medical Officer of the next international competition in which the driver will participate. Particular measures for F1, WEC, WorldRX and WRC: The reintegration examination will be carried out together with the FIA Medical Delegate unless conducted prior to an international competition that does not count towards an FIA World Championship."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_2_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.2.2.3",
+      "cap": 5,
+      "tieu_de": "Additional Requirements When There Is A Suspicion That A Driver Has Been Concussed",
+      "text": "In addition to the procedures described in Article 2.2.1 (In-Competition Procedure) and Article 2.2.2 (Out-of-Competition Procedure), the assessment of the driver and return to competition should be in accordance with current best practice, using a head injury assessment tool. If the assessment confirms concussion, the competitor shall be immediately excluded from competition until declared fit to race in accordance with Article 2.2.1 or Article 2.2.2. Prior to returning to competition, the competitor shall be assessed by the CMO of the next event, who may ask for a specialist opinion before making a decision on fitness to compete. The driver shall provide the results of any previous assessment, imaging or specialist opinion if undertaken."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_2_2_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.2.2.4",
+      "cap": 5,
+      "tieu_de": "Sanctions in the event of non-compliance",
+      "text": "Any failure on the part of the driver to comply with the procedure set out in Articles 2.2.1, 2.2.2 and 2.2.3 may be notified to the Stewards, either onsite during an event or at a future competition registered on the FIA International Calendar, so that they can make the appropriate decisions and impose penalties if justified."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_II_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L II.3",
+      "cap": 3,
+      "tieu_de": "Organisation of the fight against doping",
+      "text": "The purposes of the FIA anti-doping regulations are to protect the drivers’ fundamental right to participate in doping-free sport and thus promote health, fairness, equality and safety in motor sport. The regulations are in Appendix A to the International Sporting Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_II_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L II.4",
+      "cap": 3,
+      "tieu_de": "Appeals commission",
+      "text": "In each country a Medical Commission nominated by the ASN will be called upon to settle any controversy arising between doctors and drivers, the conditions laid down in Articles 1.3 and 1.4 of the present regulations being taken as the basis for discussion. A driver may possibly be required to undergo an observed test drive in the presence of a doctor who is a member of the Medical Commission or approved by the National Sporting Authority. The decisions reached by the National Commission will be recognised in all other countries falling under the sporting jurisdiction of the FIA."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_II_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L II.5",
+      "cap": 3,
+      "tieu_de": "Regulations for physiological studies during motor sport competitions"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.5.1",
+      "cap": 4,
+      "tieu_de": "General remarks",
+      "text": "Physiological studies are considered to be of a medical nature and may be carried out, in whole or in part:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.1.a",
+      "cap": 5,
+      "text": "Physiological studies are considered to be of a medical nature and may be carried out, in whole or in part: either away from the sporting competition venues and if the voluntary and personal agreement of the participants is obtained in strict accordance with the provisions of the applicable legislation and regulations, they are not subject to the regulations below (6.2, 6.3 and 6.4);",
+      "cau_dan": "Physiological studies are considered to be of a medical nature and may be carried out, in whole or in part:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.1.b",
+      "cap": 5,
+      "text": "Physiological studies are considered to be of a medical nature and may be carried out, in whole or in part: or during the actual running of a competition and/or the practice sessions that precede it; in this case, in addition to the direct rules of agreement as specified above, at no time and for no reason whatsoever must they interfere with the normal running of this competition and they must not disturb any competitors or drivers who are not involved. Consequently, they must be in conformity with the regulations specified below (6.2, 6.3 and 6.4).",
+      "cau_dan": "Physiological studies are considered to be of a medical nature and may be carried out, in whole or in part:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.5.2",
+      "cap": 4,
+      "tieu_de": "Initiative to conduct the experiment",
+      "text": "The initiative to conduct the experiment and the choice of its research theme may come:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.2.a",
+      "cap": 5,
+      "text": "The initiative to conduct the experiment and the choice of its research theme may come: from an independent research doctor or from a legal entity having at its disposal a medical team competent in the matter;",
+      "cau_dan": "The initiative to conduct the experiment and the choice of its research theme may come:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.2.b",
+      "cap": 5,
+      "text": "The initiative to conduct the experiment and the choice of its research theme may come: from an ASN, via its Medical Commission;",
+      "cau_dan": "The initiative to conduct the experiment and the choice of its research theme may come:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_2_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.2.c",
+      "cap": 5,
+      "text": "from the FIA Medical Commission. Note: for b) or c) the Commissions concerned shall appoint the research doctor(s)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_5_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.5.3",
+      "cap": 4,
+      "tieu_de": "Prior agreements",
+      "text": "No experiment planned to be carried out during a competition may be arranged without the prior agreement of the competent Medical Commission, namely:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_3_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.3.1",
+      "cap": 5,
+      "text": "No experiment planned to be carried out during a competition may be arranged without the prior agreement of the competent Medical Commission, namely: For national or international competitions outside the FIA World Championships and taking place during a competition within the geographic coverage area of a single ASN, the agreement of the national Medical Commission concerned is necessary and sufficient.",
+      "cau_dan": "No experiment planned to be carried out during a competition may be arranged without the prior agreement of the competent Medical Commission, namely:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_3_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.3.2",
+      "cap": 5,
+      "text": "No experiment planned to be carried out during a competition may be arranged without the prior agreement of the competent Medical Commission, namely: For all experiments involving drivers or codrivers participating in an FIA World Championship and for international experiments outside the FIA World Championships, which take place over one competition but are scheduled to run on the territory of several ASNs, the agreement of the FIA Medical Commission is obligatory; consequently, any request falling within these parameters, whether commissioned by a National Medical Commission or not, must be sent to the FIA Medical Commission.",
+      "cau_dan": "No experiment planned to be carried out during a competition may be arranged without the prior agreement of the competent Medical Commission, namely:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_5_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.5.4",
+      "cap": 4,
+      "text": "Additional conditions required for the normal running “in the field” of a physiological experiment during a competition and/or the associated practice sessions: In all cases, the agreement of the following parties is required: - the ASN in the territory in which the experiment takes place - the Organiser - the Race Director - the Chief Medical Officer - for the FIA World Championships, the Event Director. To this end, a written request must specify: - the type, the amount and the positioning of the medical equipment necessary for the experiment; - the place of and the time needed for the experiment, clearly indicating: • for a circuit competition, whether it is to be carried out during the practice sessions or during the race itself; • for rallies, whether it is to be carried out during a timed stage or during a road section. - the number of persons making up the medical research team, including the medical personnel. For competitions in which an FIA Medical Delegate is present, this written request shall be sent to the latter for information."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_II_5_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L II.5.5",
+      "cap": 4,
+      "tieu_de": "Use of the scientific data obtained",
+      "text": "The scientific work remains the sole property of the research doctors or, as the case may be, of a legal entity having at its disposal a medical team that is competent in the matter."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_5_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.5.a",
+      "cap": 5,
+      "text": "They therefore have total freedom to distribute it as they choose."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_II_5_5_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L II.5.5.b",
+      "cap": 5,
+      "text": "However, they shall undertake to communicate the results to their ASN and to the FIA."
+    },
+    {
+      "id": "muc_phuluc_ISC_L_III",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L III",
+      "cap": 2,
+      "tieu_de": "DRIVERS’ EQUIPMENT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_III_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L III.1",
+      "cap": 3,
+      "tieu_de": "Helmets"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.1",
+      "cap": 4,
+      "tieu_de": "Recognised Standard to be used with Frontal Head Restraint system (FHR)",
+      "text": "When the use of an FHR, according to Article 3 below, is mandatory, drivers competing in circuit competitions, hill climbs or rally special stages, registered on the FIA Calendar, must wear crash helmets homologated to one of the following FIA standards: - 8859-2015 (Technical List N°49), - 8859-2024 or 8859-2024-ABP (Technical List N°107) - 8860-2010 (Technical List N°33) or - 8860-2018 or 8860-2018-ABP (Technical List N°69)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_1_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.1.1.1",
+      "cap": 5,
+      "text": "Drivers participating in any competition of the championships listed below must wear a helmet in accordance with the following chart: Norme FIA / FIA standard 8860-2018-ABP 8860-2018-ABP 8860-2018-ABP 8860-2018-ABP 8860-2018-ABP 8860-2018 ou/or 8860-2018-ABP Rally Championship, if listed as a Priority 1 driver and co-driver or Priority 2 driver and co-driver competing with 8860-2018 ou/or 8860-2018-ABP 8860-2010, 8860-2018 ou/or 8860-2018-ABP 8860-2018 ou/or 8860-2018-ABP 8860-2018 ou/or 8860-2018-ABP 8860-2018 ou/or 8860-2018-ABP It is strongly recommended that all drivers in the World Rally Championship, and in those international series for which the technical regulations include crash structure requirements from the FIA Formula One or F3000 technical regulations, wear helmets homologated to the FIA Standard 8860 (Technical List N°33 or Technical List N°69)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.2",
+      "cap": 4,
+      "tieu_de": "Recognised Standard to be used without Frontal Head Restraint system (FHR)",
+      "text": "When the use of an FHR is not mandatory, drivers competing in circuit competitions, hill climbs or rally special stages, registered on the FIA Calendar, must wear crash helmets homologated to one of the standards listed in FIA Technical List N° 25."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.3",
+      "cap": 4,
+      "tieu_de": "Conditions of use",
+      "text": "Drivers of open cockpit cars, closed cockpit cars designed without windscreen and drivers participating in any competition of the WEC Championship must wear full-face helmets, of which the chin bar is an integral part of the helmet structure and is tested to an FIA-approved standard. This measure is recommended for historic open cockpit cars and Autocross SuperBuggy, Buggy1600, Junior Buggy and crosscars. Any tear-offs attached to visors may not be thrown unnecessarily onto the track or the pit lane. Full visors fitted on the full face helmets which are listed in Technical Lists N°33, 69, 49 and 107 must be labelled with an FIA sticker. The implementation dates are: • Visors manufactured as from 01.01.2016 must have an FIA sticker. • Visors manufactured before 31.12.2015 do not have to be labelled with an FIA sticker and may still be used without one. Drivers and co-drivers in closed cockpit cars who wear full-face helmets must be able to pass the following test(1), in order to ensure that appropriate access to the airway of an injured driver is possible: - the driver is to be seated in his car, with helmet and FIA-approved head restraint in place and attached and safety harness buckled. - In accordance with best practice, the medical intervention team must be able to remove the competitors’ helmet in a safe manner that facilitates access to the airway. If this cannot be carried out safely, the driver will be required to wear an open-face helmet. Drivers must contact the FIA medical delegate or the Chief Medical Officer in order to carry out the above test before the start of the event. (1)for historic cars, compliance is recommended."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.4",
+      "cap": 4,
+      "tieu_de": "Modifications",
+      "text": "No helmet shall be modified from its original specification as manufactured, except in compliance with instructions defined by the manufacturer. Accessories must be fitted in accordance with the helmet manufacturer instructions. Only accessories approved by the FIA shall be used. Any other modification or addition of non-approved accessories (helmet cameras, visors, etc.) will render the FIA helmet homologation void."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.5",
+      "cap": 4,
+      "tieu_de": "Maximum weight and communications systems",
+      "text": "Helmet weights may be checked at any time during a competition and must not exceed 1900 g for a fullface type or 1700 g for an open-face type, including all accessories and attachments. Helmet-mounted radio speakers are prohibited in all circuit and hill-climb competitions, excluding Rallycross and Autocross competitions (earplugtype transducers are allowed). Applications for waivers, on medical grounds only, may be made through the driver’s ASN’s Medical Commission. The fitting of microphones may be done only in respect of Article 1.4 above."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.6",
+      "cap": 4,
+      "tieu_de": "Decoration",
+      "text": "Paint can react with helmet shell material and affect its protective capacity; it is the competitor’s responsibility to decorate the helmet in accordance with the guidelines provided by the manufacturer, which are available in the helmet user guideline, published in the helmet manufacturer website or directly upon request from the manufacturer. The shell being painted should be efficiently masked, as paint penetrating the interior can affect the performance of the helmet liner. The manufacturer’s instructions should also be consulted for any considerations on the use of stickers and transfers."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_1_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.1.7",
+      "cap": 4,
+      "tieu_de": "Additional features",
+      "text": "Only FIA-homologated accessories attached to the helmet are authorised. Only glasses or contact lenses for the sole purpose of correcting eyesight and/or protect from glare are authorized."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_III_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L III.2",
+      "cap": 3,
+      "tieu_de": "Flame-resistant clothing",
+      "text": "In circuit competitions, hill-climbs, special stages of rallies and selective sections of cross-country competitions entered on the International Sporting Calendar, all drivers and co-drivers must wear overalls as well as gloves (optional for co-drivers), long underwear, a balaclava, socks and shoes homologated to the FIA 8856-2000 standard (Technical List N°27) or FIA 8856-2018 standard (Technical List No 74). Drivers and co-drivers participating in any competition of the championships listed below must wear overalls as well as gloves (optional for co-drivers), long underwear, a balaclava, socks and shoes homologated to the FIA 8856-2018 standard (Technical List No 74): * Formula E (from season 6) * Formula One World Championship * WEC (from season 2021) * FIA World Rally Championship, for all drivers (and accompanying co-driver) * Formula 2 * FIA World Rallycross Championship, for all drivers * FIA GT World Cup * FIA Motorsport Games: GT CUP * International Series in which GT3 cars compete * FIA World Championship for Cross-Country Rallies, for all drivers (and accompanying codriver) * FIA World Cup for Cross-Country Bajas, for all drivers (and accompanying co-driver) * Formula 3 * Formula (3) Regional * FIA European Rallycross Championship, for all drivers * FIA European Rally Championship, for all drivers (and accompanying co-driver) * FIA Regional Rally Championship, for all drivers (and accompanying co-driver) * FIA European Baja Cup, for all drivers (and accompanying co-driver) * FIA Middle East Baja Cup, for all drivers (and accompanying co-driver) * FIA Extreme H World Cup Drivers participating in any competition of the championship listed below must wear gloves homologated from 2023(1) to the FIA 8856-2018 standard (Technical List No 74): * Formula One World Championship (1) Gloves homologated from 2023 must have a homologation number equal to or higher than 23, as shown in the following example DC.XXX.23-G. For the WRC, it is recommended that drivers use a balaclava homologated to FIA 8856-2018 standard, and that is indicated in the technical lists as a balaclava that, reduces the loads transmitted to the driver’s neck while the helmet is being removed. Users must ensure that garments are not too tight, as this reduces the level of protection. The bottom of the balaclava must be worn under the racing suit. The neck, wrists and ankles shall always be covered by at least two pieces of safety equipment. The balaclava and top underwear shall overlap by a minimum of 3 cm around the driver’s neck, except at the front central line where they shall overlap by at least 8 cm. The upper and lower underwear shall overlap by a minimum of 7 cm around the waist of the driver. In case of justified medical reasons, non-FIAapproved underwear may be worn between the driver’s skin and the compulsory FIA-approved underwear. However, the use of synthetic, nonflameproof materials in contact with the driver’s skin is not authorised. Drivers and co-drivers can wear additional FIA-approved personal underwear, between their skin and the compulsory FIA-approved underwear. Only knee or elbow pads that are flameproof and compliant with ISO 15025 are authorised to be worn over the overalls. Embroidery sewn directly onto the overalls shall be stitched onto the outermost layer only, for better heat insulation. Backing material of badges and thread used for affixing them to the overalls must be flameproof. The stitching of badges can go through all the layers, provided that the thread is flameproof and compliant with ISO 15025. Printing or transfers on drivers’ clothing must be carried out only by the manufacturer of the product and must not reduce the performance of the suit as defined in the 8856-2000 or 8856-2018 standard. (see Appendix 1 of the FIA 8856-2000 Standard or Appendix F of the FIA 8856-2018 Standard for detailed requirements and instructions for use). Any FIA-approved 8856-2018 garment customised using printing or transfers must be accompanied by a certificate from the manufacturer. Drivers of single-seater cars in races with standing starts must wear gloves in a high-visibility colour which contrasts with the predominant colour of the car, so that the driver can clearly draw the attention of the race starter in case of difficulties. Substances which may circulate in any cooling system worn by a driver are restricted to water, or air at atmospheric pressure. Water systems must not require the saturation of a garment in order to function. For competitions taking place in extreme heat, it is recommended that a cooling system be used (connected, for example, to the underwear designed for that purpose and homologated according to the FIA 8856-2000 standard or to the FIA 8856-2018 standard)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.2.1",
+      "cap": 4,
+      "tieu_de": "Biometric Devices",
+      "text": "Drivers may wear a device to collect biometric data during racing. - If the biometric device is integrated into a protective garment homologated to FIA Standard 8856, the garment shall be homologated to FIA Standards 8856 and 8868-2018. - If the biometric device is a stand-alone device, then the device must be homologated to FIA Standard 8868-2018 only. This device must be worn in addition to the garment homologated to FIA Standard 8856."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_III_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L III.3",
+      "cap": 3,
+      "tieu_de": "Frontal Head Restraint (FHR)"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.3.1",
+      "cap": 4,
+      "text": "The wearing in an international competition of any device intended to protect the head or neck and attached to the helmet is prohibited, unless the device has been homologated according to the FIA 8858 standard. Homologated FHR systems are listed in the FIA Technical List N° 29. The minimum reclined HANS collar angle shall be 60° from the horizontal. Any padding used between the driver and the HANS® yoke must not be more than 15 mm thick when the driver is seated in the car fully equipped with the harness tightened. The padding must be covered by a flameproof material in conformity with the standard ISO 15025 and the padding must not be wider than 8 mm on each side of the HANS® yoke. FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_3_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.3.1.a",
+      "cap": 5,
+      "text": "FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is: mandatory for Formula 1 cars of period G and onwards except in case of written dispensation obtained from the FIA Safety Commission;",
+      "cau_dan": "FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_3_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.3.1.b",
+      "cap": 5,
+      "text": "FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is: recommended for other historic cars;",
+      "cau_dan": "FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_3_1_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.3.1.c",
+      "cap": 5,
+      "text": "not mandatory for the following categories of alternative energy vehicles: I, III, IIIA, IV, V Electric Karts, VII and VIII;"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_3_1_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.3.1.d",
+      "cap": 5,
+      "text": "FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is: recommended for alternative energy vehicles in categories II, V Cars and VI with a technical passport issued before 01.01.2006. For other cars in which for technical reasons it is impracticable to fit the FIA-approved FHR, it will be possible to apply to the FIA Safety Commission for a waiver.",
+      "cau_dan": "FIA-approved FHR systems must be worn by drivers and co-drivers in all International competitions, with the following exceptions or provisions: The wearing of an FIA-approved FHR system is:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.3.2",
+      "cap": 4,
+      "tieu_de": "Conditions of use",
+      "text": "FHR systems must be worn only with FIAapproved items according to the following chart: Tether system Helmet (2) (tether, tether end fitting and helmet anchorage) FIA 8860 (Technical List Nº 33 and 69) FIA 8858 (Technical List Nº 29) FIA 8859 (Technical List N°49 and 107) (2)Mandatory wearing of helmets in each championship according to Article 1.1 above. The FHR device must be worn in accordance with:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_3_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.3.2.a",
+      "cap": 5,
+      "text": "The FHR device must be worn in accordance with: the “Guide and installation specification for HANS® devices in racing competition”, or",
+      "cau_dan": "The FHR device must be worn in accordance with:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_L_III_3_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-L III.3.2.b",
+      "cap": 5,
+      "text": "The FHR device must be worn in accordance with: the “Guide and installation specification for Hybrid & Hybrid Pro devices in racing competition”.",
+      "cau_dan": "The FHR device must be worn in accordance with:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_III_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L III.3.3",
+      "cap": 4,
+      "text": "Compatibility and permitted use of items approved to the FIA 8858-2002, 8858-2010, 8859-2015, 8859-2024, 8860-2010 and 8860-2018 standards. FHR 8858-2010 | Tether (with end fitting) 8858-2010 | Helmet anchorage 8858-2010 | Helmet 8859-2015, 8859-2024, 8860-2010 and 8860-2018 HANS 8858-2002 | YES | YES | YES Tether (w / end fitting) 8858-2002 | NO | If mecha- nically compatible | YES FIA Standards 8858-2002, 8858-2010, 8859-2015, 8859-2024, 8860-2010 and 8860-2018 are valid when used as shown on the chart above."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_III_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L III.4",
+      "cap": 3,
+      "tieu_de": "Safety Belts",
+      "text": "Drivers must be properly restrained in their seat by safety belts in conformity with the technical regulations for the vehicle concerned, at all times during a competition when it is mobile on a circuit, pit lane, special stage or competition course."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_III_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L III.5",
+      "cap": 3,
+      "tieu_de": "Wearing of jewellery",
+      "text": "The wearing of any type of jewellery, such as but not limited to, neck chains, bracelets or watches is prohibited during the competition. Exceptions to this rule, providing the CMO and/or Medical Delegate do not consider that due to size or location they may delay rescue or hinder emergency care, are: i. the wearing of watch(es) by co-drivers, on the condition that the watch(es) is worn over the overall, ii. the wearing of a single band-style ring providing it does not restrict the natural range of motion of the hand, and iii. the wearing of body piercing(s) providing they are not worn in and/or around the oral cavity."
+    },
+    {
+      "id": "muc_phuluc_ISC_L_IV",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L IV",
+      "cap": 2,
+      "tieu_de": "CODE OF DRIVING CONDUCT ON CIRCUITS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_IV_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L IV.1",
+      "cap": 3,
+      "tieu_de": "Observance of signals",
+      "text": "The instructions detailed in Appendix H to the International Sporting Code are deemed to be part of this code of driving conduct. All drivers must abide by them."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_IV_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L IV.2",
+      "cap": 3,
+      "tieu_de": "Overtaking, car control and track limits"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_2_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.2.a",
+      "cap": 4,
+      "text": "A car alone on the track may use the full width of the said track, however, as soon as it is caught by a car which is about to lap it the driver must allow the faster driver past at the first possible opportunity. If the driver who has been caught does not seem to make full use of the rear-view mirrors, flag marshals will display the waved blue flag to indicate that the faster driver wants to overtake. Any driver who appears to ignore the blue flags will be reported to the Stewards."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_2_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.2.b",
+      "cap": 4,
+      "text": "Overtaking, according to the circumstances, may be carried out on either the right or the left. A driver may not leave the track without justifiable reason. More than one change of direction to defend a position is not permitted. Any driver moving back towards the racing line, having earlier defended his position off-line, should leave at least one car width between his own car and the edge of the track on the approach to the corner. However, manoeuvres liable to hinder other drivers, such as deliberate crowding of a car beyond the edge of the track or any other abnormal change of direction, are strictly prohibited. Any driver who appears guilty of any of the above offences will be reported to the Stewards."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_2_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.2.c",
+      "cap": 4,
+      "text": "Drivers must use the track at all times and may not leave the track without a justifiable reason. For the avoidance of doubt, the white lines defining the track edges are considered to be part of the track but the kerbs are not. Any part of a kerb which is contained between the white lines is considered as track for the purpose of this article. Should a car leave the track for any reason, the driver may rejoin. However, this may only be done when it is safe to do so and without gaining any lasting advantage. A driver will be judged to have left the track if no part of the car remains in contact with the track. A driver may be reported to the Stewards should they perform any act which results in debris being brought onto the track."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_2_d",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.2.d",
+      "cap": 4,
+      "text": "Causing a collision, repetition of serious mistakes or the appearance of a lack of control over the car (such as leaving the track) will be reported to the Stewards and may entail the imposition of penalties up to and including the disqualification of any driver concerned."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_2_e",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.2.e",
+      "cap": 4,
+      "text": "It is not permitted to drive any car unnecessarily slowly, erratically or in a manner deemed potentially dangerous to other drivers at any time."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_IV_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L IV.3",
+      "cap": 3,
+      "tieu_de": "Cars stopping during a race"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.a",
+      "cap": 4,
+      "text": "The driver of any car leaving the track because of being unable to maintain racing speed should signal the intention to do so in good time and is responsible for ensuring that the manoeuvre is carried out safely and as near as possible to a point of exit."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.b",
+      "cap": 4,
+      "text": "Should a car stop outside the pit lane, it must be moved as soon as possible so that its presence does not constitute a danger or hinder other drivers. If the driver is unable to move the car, it shall be the duty of the marshals to assist. If such assistance results in the driver rejoining the race, this must be done without committing any breach of the regulations and without gaining any advantage."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.c",
+      "cap": 4,
+      "text": "Repairs carried out on the track may only be made by the driver using tools and spare parts carried aboard the car."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_d",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.d",
+      "cap": 4,
+      "text": "Replenishment of any kind is prohibited save when the car concerned is stopped at its pit."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_e",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.e",
+      "cap": 4,
+      "text": "Apart from the driver and duly appointed officials, nobody is allowed to touch a car except in the pit lane."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_f",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.f",
+      "cap": 4,
+      "text": "Pushing a car on the track is prohibited."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_3_g",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.3.g",
+      "cap": 4,
+      "text": "Except during a race suspension, any car abandoned on the circuit by its driver, even temporarily, shall be considered as withdrawn from the race."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_IV_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L IV.4",
+      "cap": 3,
+      "tieu_de": "Entrance to the pit lane"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_4_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.4.a",
+      "cap": 4,
+      "text": "The section of track leading to the pit lane is designated the “pit entry road”."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_4_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.4.b",
+      "cap": 4,
+      "text": "During competition, unless otherwise defined in the regulations, access to the pit lane from the track is permitted through the pit entry road only."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_4_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.4.c",
+      "cap": 4,
+      "text": "Any driver intending to exit the track and enter the pit lane must make sure that it is safe to do so."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_4_d",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.4.d",
+      "cap": 4,
+      "text": "Except in cases of force majeure (accepted as such by the Stewards), or unless otherwise defined by the Race Director, if appointed, or Clerk of the Course, any part of a tyre of a car entering the pit lane must not cross, in any direction, any line painted on the track for the purpose of separating cars entering the pit lane from those on the track. For the avoidance of doubt, crossing means that the outside of any tyre should not go beyond the outside, with respect to the pit lane, of the relevant line painted on the track."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_IV_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L IV.5",
+      "cap": 3,
+      "tieu_de": "Pit Lane"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.a",
+      "cap": 4,
+      "text": "The pit lane is demarcated such that the lane closest to the pit wall is designated the “fast lane” and the lane closest to the garages (or in some cases the “working wall”) is designated the “inner lane” (or “working lane”)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.b",
+      "cap": 4,
+      "text": "Cars in the fast lane have priority over those re-joining from the working lane. Once a car has left its garage or pit stop position it should blend into the fast lane as soon as it is safe to do so, and without unnecessarily impeding cars which are already in the fast lane."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.c",
+      "cap": 4,
+      "text": "A speed limit will be imposed in the pit lane and must be respected at all times."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_d",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.d",
+      "cap": 4,
+      "text": "Cars in either the fast lane or working lane may not overtake other cars in the fast lane except in exceptional circumstances e.g., a slow car with an obvious mechanical problem, a stopped car, an obstacle."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_e",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.e",
+      "cap": 4,
+      "text": "A car will be deemed to have been released either when it has been driven out of its designated garage or after it has moved from its pit stop position."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_f",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.f",
+      "cap": 4,
+      "text": "Cars must not be released from a garage or pit stop position in a way that could endanger or unnecessarily impede pit lane personnel or another driver. Equipment or tyres may not be left in the pit lane in a manner that would endanger or unnecessarily impede pit lane personnel or another car."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_g",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.g",
+      "cap": 4,
+      "text": "Cars may not be released from a garage or pit stop position in an unsafe condition."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_5_h",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.5.h",
+      "cap": 4,
+      "text": "Any contact between cars in the pit lane may be referred to the Stewards."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_IV_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L IV.6",
+      "cap": 3,
+      "tieu_de": "Exit from the pit lane"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_6_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.6.a",
+      "cap": 4,
+      "text": "The section of track from the end of the pit lane leading to the track is designated the “pit exit road”."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_6_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.6.b",
+      "cap": 4,
+      "text": "There will be a green light and a red light (or similar signs) at the pit lane exit. Cars may only leave the pit lane when the green light is on (or sign is displayed)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_IV_6_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L IV.6.c",
+      "cap": 4,
+      "text": "Except in cases of force majeure (accepted as such by the Stewards), or unless otherwise defined by the Race Director, if appointed, or Clerk of the Course, any part of a tyre of a car exiting the pit lane must not cross any line painted on the track for the purpose of separating cars leaving the pit lane from those on the track. For the avoidance of doubt, crossing means that the outside of any tyre should not go beyond the outside, with respect to the pit lane, of the relevant line painted on the track."
+    },
+    {
+      "id": "muc_phuluc_ISC_L_V",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L V",
+      "cap": 2,
+      "tieu_de": "CODE OF DRIVING CONDUCT ON OFFROAD CIRCUITS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_V_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L V.1",
+      "cap": 3,
+      "tieu_de": "Observance of signals",
+      "text": "The instructions detailed in Appendix H to the International Sporting Code are deemed part of this code of driving conduct. All drivers must abide by them."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_V_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L V.2",
+      "cap": 3,
+      "tieu_de": "Overtaking, car control and track limits"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.a",
+      "cap": 4,
+      "text": "A car alone on the track may use the full width of the track, however as soon as it is caught by a car which is about to lap it, the driver must allow the faster driver to go past at the first possible opportunity."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.b",
+      "cap": 4,
+      "text": "Overtaking, according to the circumstances, may be carried out on either the right or the left. A driver may not deliberately leave the track without justifiable reason. More than one change of direction to defend a position is not permitted. Any driver moving back towards the racing line, having earlier defended his position off-line, should leave at least one car width between his own car and the edge of the track on the approach to the corner. However, manoeuvres liable to hinder other drivers, such as deliberate crowding of a car beyond the edge of the track or any other abnormal change of direction, are strictly prohibited. Pushing or other contact resulting in a lasting advantage is strictly prohibited. Any driver who appears guilty of any of the above offences will be reported to the Stewards."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.c",
+      "cap": 4,
+      "text": "Drivers must use the track at all times. Should a car leave the track for any reason, and without prejudice to 2(d) below, the driver may re-enter the track. However, this may only be done when it is safe to do so and without gaining any advantage. For the avoidance of doubt, the track edges may be defined by white lines, tyre stacks, marker poles or other devices defined by the Race Director, if appointed by the FIA, or the Clerk of the Course during the briefing. A driver will be judged to have left the track if no part of the car remains in contact with the track, where lines indicate the track edge, or should the car pass behind or substantially move any physical marker."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_d",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.d",
+      "cap": 4,
+      "text": "Repetition of serious mistakes or the appearance of a lack of control over the car (such as leaving the track) will be reported to the Stewards and may entail the imposition of penalties up to and including the disqualification of any driver concerned."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_e",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.e",
+      "cap": 4,
+      "text": "It is not permitted to drive any car unnecessarily slowly, erratically or in a manner deemed potentially dangerous to other drivers at any time."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_f",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.f",
+      "cap": 4,
+      "text": "Unless permitted in the regulations, spinning the wheels before the start of a race is only permitted in the designated pre-grid area."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_V_2_g",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L V.2.g",
+      "cap": 4,
+      "text": "If there is a Joker Lap, the driver must enter or leave the Joker Lap section in such a way that does not constitute a danger or hinder other drivers. At the exit of the Joker Lap section, the cars on the main track have priority."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_V_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L V.3",
+      "cap": 3,
+      "tieu_de": "Cars stopping during a race",
+      "text": "The driver of any car leaving the track due to not being able to maintain racing speed should do so in good time and is responsible for ensuring that the maneuver is carried out safely and as near as possible to an exit point."
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_V_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L V.4",
+      "cap": 3,
+      "tieu_de": "Exit from the track",
+      "text": "Any driver intending to leave the track during the race or after the chequered flag is shown should make sure that it is safe to do so and is responsible for ensuring that the maneuver is carried out safely."
+    },
+    {
+      "id": "muc_phuluc_ISC_L_VI",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L VI",
+      "cap": 2,
+      "tieu_de": "INTERNATIONAL LICENCE FOR COMPETITORS (ENTRANTS) ENTERING A CAR IN AN INTERNATIONAL COMPETITION"
+    },
+    {
+      "id": "khoan_phuluc_ISC_L_VI_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-L VI.1",
+      "cap": 3,
+      "tieu_de": "International Competitor Licence"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_VI_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L VI.1.1",
+      "cap": 4,
+      "text": "International Competitor Licence (Article 9 of the Code): Required for any Competitor (Article 20 of the Code), wishing to be accepted in an international competition, as accreditation of its responsibility for all acts and omissions as defined in Article 9.15 of the Code."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_VI_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L VI.1.2",
+      "cap": 4,
+      "tieu_de": "Issuing licences",
+      "text": "International Competitor Licences can be issued by the parent ASN (Article 20 of the Code) of the applicant (person or body)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_L_VI_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-L VI.1.3",
+      "cap": 4,
+      "tieu_de": "Qualification criteria",
+      "text": "For a person: not underage and must hold legal capacity. For a body (team, club, association, company, etc.): a person shall be nominated as a legal representative of the legal entity. If the legal representative cannot be present during a competition, a formal delegation of power from the licence representative mentioned in the licence is required and must be assigned to a person attending the competition, accompanied with the licence in question. In addition to the above, each ASN can define the criteria to issue an International Competitor Licence."
+    },
+    {
+      "id": "muc_phuluc_ISC_L_Suppl1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L Suppl1",
+      "cap": 2,
+      "tieu_de": "Points Table",
+      "text": "In order to be eligible for the below table, the championships concerned will also need to meet the following criteria: - Be composed of a minimum of 5 competitions. For the purpose of this article, a competition is only eligible provided that a minimum of 72 hours has elapsed between the end of one competition and the start of the subsequent competition, and each competition may have one or more races and all the races shall be considered in accordance with the championship sporting regulations for the final championship classification. For championships ending in 2022 and no later than 31.03.2023, the minimum number of competitions is 3. - Be held on a minimum of 3 different tracks. Any alternative circuit configuration recognised and licensed by the FIA may be considered to be a track for these purposes. For championships ending in 2022 and no later than 31.03.2023, the minimum number of tracks is 2. - Be regularly sanctioned by its ASN in compliance with the FIA International Sporting Code. - Be held on FIA-homologated tracks. For the FIA karting Championships, the first two above-listed criteria are not applicable. Where fewer than 16 drivers start the first race of a competition in a Championship, the number of points awarded to drivers for that Championship shall be reduced. The reduction shall be proportional to the deficit in the number of drivers below the minimum number of 16 and will be calculated incrementally with respect to this deficit on a basis of a 10% reduction per driver below the minimum (e.g. 100% points where 16 or more drivers start, 90% points where 15 drivers start, 80% where 14 drivers start, etc.). Where fewer than 16 drivers start the first race of more than one competition in a Championship, the competition with the lowest number of drivers starting the first race shall be decisive for the above purposes. For championships ending in 2022 and no later than 31.03.2023, the minimum number of drivers starting the first race of a competition to achieve 100% SL points is 10. Drivers competing in all National FIA Formula 4 Championships certified by the FIA must be at least 15 years old (the date of the birthday being binding). Any driver who competes in any FIA Formula 4 Championship certified by the FIA competition under the age of 15 years old will be ineligible to score Super Licence points in the current and following 2 years of competition. For the FIA Championships where a penalty points system is in place, any driver having competed in the whole championship without being given any penalty points will be granted an additional 2 points on top of his sporting results in the same calendar year, as established by the table below. The winner of the FIA Formula RegionalWorld Cup will be granted an additional 3 points on top of his sporting results in the same calendar year, as established by the table below. The winner of the FIA Formula 4 World Cup will be granted an additional 2 points on top of his sporting results in the same calendar year, as established by the table below. A Free Practice Only Super Licence holder will be granted one additional point per FIA Formula One World Championship event following successful completion of at least 100 km during a free practice session, provided that no penalty points were imposed. A maximum total of 10 such additional points shall be considered for a Super Licence application. Any such points awarded will be counted on top of his sporting results, calculated under Art 13.1.5 and shall be independent of the calendar year in which the free practice session(s) was completed. The results from a maximum of 2 championships can be accumulated from a single calendar year, provided that the start date of the second championship falls after the end date of the first championship during the year in question. A driver can accumulate a maximum of 12 points in FIA karting Championships. Points from karting are valid for five years. For championships in which the classification in the overall points standings was achieved by two or more drivers sharing the same car, points will be awarded in relation to the FIA Driver Categorisation of each driver according to the following ratio: • Platinum and Gold categorised drivers: 100% points; • Silver categorised drivers: 75% points; • Bronze categorised drivers: 50% points; • Drivers with no FIA Driver Categorisation: no points will be granted. In such circumstances where a driver did not hold an FIA Driver Categorisation during the relevant period of competition, at the sole discretion of the FIA, an FIA Driver Categorisation may be calculated and applied for the purpose of Super Licence points calculation. In all cases, any such categorisation will be based upon the applicable FIA Driver Categorisation regulations in force at the time of the competition. Notes: i) The following points table is applicable for the year of publication and considers championships that were completed in the same year. ii) Points are awarded according to the applicable regulatory text of the year in which the final championship result has been achieved. Classification in the annual overall points standings | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th 40 | 40 | 40 | 30 | 20 | 10 | 8 | 6 | 4 | 3 Indy Car / Indy Car * | 40 | 30 | 25 | 20 | 15 | 10 | 8 | 6 | 3 | 1 30 | 25 | 20 | 15 | 12 | 9 | 7 | 5 | 3 | 2 Championship | 30 | 25 | 20 | 10 | 8 | 6 | 4 | 3 | 2 | 1 FIA WEC (Hypercar uniquement) / FIA WEC (Hypercar only) | 30 | 24 | 20 | 16 | 12 | 10 | 8 | 6 | 4 | 2 Japonese Super Formula / Japanese Super Formula | 30 | 25 | 20 | 15 | 12 | 9 | 7 | 5 | 3 | 2 Formula Regional European Championship | 25 | 20 | 15 | 10 | 7 | 5 | 3 | 2 | 1 | 0 Japonese Super GT500 / Japanese Super GT500 | 20 | 16 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 IMSA Grand Touring Prototype (GTP) / IMSA Grand Touring Prototype (GTP) * | 20 | 16 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 Regional Americas Championship | 18 | 14 | 12 | 10 | 6 | 4 | 3 | 2 | 1 | 0 Formula Regional Japanese Championship Certified by FIA | 18 | 14 | 12 | 10 | 6 | 4 | 3 | 2 | 1 | 0 Formula Regional Indian Championship certified by FIA | 18 | 14 | 12 | 10 | 6 | 4 | 3 | 2 | 1 | 0 International Supercars Championship / International Supercars Championship * | 15 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 NASCAR Cup / NASCAR Cup * | 15 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 Indy Light / Indy Light * | 15 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 Euroformula Open / Euroformula Open | 15 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 Japanese Super Formula Lights | 15 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 FIA WEC – LMGT3 / FIA WEC – LMGT3 | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Classification in the annual overall points standings | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th Formula 4 Brazilian Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 FIA Formula 4 British Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 Chinese Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 French Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 Indian Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 Italian Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 Japanese Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 NACAM Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 Spanish Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 Formula 4 United States Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 FIA / Formula 4 Saudi Arabian Championship certified by the FIA | 12 | 10 | 7 | 5 | 3 | 2 | 1 | 0 | 0 | 0 10 | 8 | 6 | 4 | 2 | 0 | 0 | 0 | 0 | 0 10 | 7 | 5 | 3 | 1 | 0 | 0 | 0 | 0 | 0 Indy Pro 2000 * | 10 | 7 | 5 | 3 | 1 | 0 | 0 | 0 | 0 | 0 Championship partnered by the BRDC | 10 | 7 | 5 | 3 | 1 | 0 | 0 | 0 | 0 | 0 NASCAR National / NASCAR National * | 10 | 7 | 5 | 3 | 1 | 0 | 0 | 0 | 0 | 0 Eurocup 3 / Eurocup 3*** | 10 | 7 | 5 | 3 | 1 | 0 | 0 | 0 | 0 | 0 FIA / Formula Regional Middle East Trophy certified by FIA** | 6 | 5 | 4 | 3 | 2 | 1 | 0 | 0 | 0 | 0 Formula Regional Oceania Trophy certified by FIA** | 6 | 5 | 4 | 3 | 2 | 1 | 0 | 0 | 0 | 0 Deutsche Tourenwagen Masters (DTM) / Deutsche Tourenwagen Masters (DTM) | 6 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 GT3 Championships registered as International Series / Championnats GT3 en tant Internationales | 6 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 Japonais Super GT300 / Japanese Super GT300 | 6 | 4 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 World Championships in Senior Cat. | 4 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 Classification in the annual overall points standings | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th Formula 4 Middle East Trophy certified by the FIA** | 4 | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 Championnats Continentaux FIA karting en Cat. Senior / FIA karting Continental Championships in Senior Cat. | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 World Championships in Junior Cat. | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 Championnats Continentaux FIA karting en Cat. Junior / FIA karting Continental Championships in Junior Cat. | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 * Subject to all (road course) rounds being held on FIA homologated tracks. **The criterion of a minimum of five (5) competitions listed in Supplement 1 for a championship to be eligible to count towards Super Licence points is not applicable. ***Subject to homologation approval under Article 277."
+    },
+    {
+      "id": "muc_phuluc_ISC_L_Suppl2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-L Suppl2",
+      "cap": 2,
+      "tieu_de": "WADB Declaration of Consent",
+      "text": "Every International Driver’s Licence application form or procedure must contain the following texts concerning the processing of personal and sensitive data in case of a motor sport accident or incident: If the licence-holder who is the subject of this application is involved in an accident during a motor sport competition, the licencing authority (the ASN) may be required to submit personal or medical data relating to the circumstances of the accident to the FIA World Accident Database (\"WADB\"). Accident data collected for the purpose of processing through the WADB shall be neither submitted nor processed unless the Data Subject has expressly consented to this in the following, or equivalent, terms and that consent has been communicated to the Joint Data Controller. WADB Declaration of Consent The World Accident Database (“WADB”) is an electronic database managed by the FIA and the ASNs (National Sporting Authorities) as Joint Controllers* (hereinafter “Joint Controllers”). The aim of the WADB is to gather and analyse the circumstances and immediate consequences of racing accidents and/or incidents to improve safety in motor sport. By ticking the corresponding box: ☐ I consent to the processing, by the Joint Controllers, of my personal data in relation to my involvement in a motor sport accident or incident and its immediate outcome (to the exception of any health‐related data), namely identification data, data regarding the conditions under which an accident or incident occurred (car details, competition, location, time), or videos or photographs of the accident or incident, for the purpose of analysing the data to improve safety in motor sport. ☐ I consent to the processing, by the Joint Controllers, of my personal health-related data (sensitive data) in relation to an accident or incident, namely injuries, biometric data related to or collected from my personal protective equipment, or data regarding my physical condition and medical rescue, for the purpose of analysing the data to improve safety in motor sport. More information on how the Joint Controllers process personal data, including sensitive personal data, is available at the following link: https://www.fia.com/motorsport-privacynotice. The WADB guide, available at the following link: https://www.fia.com/sites/default/files/wadb_ guide_v3.2.docx, contains more information about the WADB. I acknowledge that I can withdraw my consent at any time. The withdrawal of consent shall not affect the lawfulness of processing data based on consent before the withdrawal. *List of Joint Controllers available here: https://www.fia.com/sites/default/files/asn_list_- _wadb_consent.pdf."
+    }
+  ]
+}

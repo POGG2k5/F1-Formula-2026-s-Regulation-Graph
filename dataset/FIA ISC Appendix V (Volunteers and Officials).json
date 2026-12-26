@@ -1,0 +1,926 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_V",
+      "loai": "PhuLuc",
+      "ma": "ISC App.V",
+      "cap": 1,
+      "tieu_de": "Rules and Procedures concerning Volunteers and Officials",
+      "text": "/ APPENDIX V TO THE INTERNATIONAL SPORTING CODE"
+    },
+    {
+      "id": "muc_phuluc_ISC_V_Intro",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V Intro",
+      "cap": 2,
+      "tieu_de": "Introduction",
+      "text": "Objectives The aim of this Appendix is to bring together, in a single document, everything pertaining to the role of Volunteers and Officials in motor sport. There are four main reasons behind this: • To make it easier for each ASN and for the FIA to manage its Volunteers and Officials; • To harmonise the rules at the national and international levels, to augment the actions of the Volunteers and Officials and to facilitate possible missions abroad; • To clarify, for the Volunteers and Officials, their rights, obligations and mission; • To give the Volunteers and Officials the recognition they deserve within the rules governing motor sport by providing them with their own dedicated Appendix to the International Sporting Code. Without their dedication, motor sport simply could not exist. Term “Volunteers and Officials” The term “Volunteers and Officials” was selected as the name for the FIA Commission dealing with this aspect of motor sport: the FIA Volunteers and Officials Commission. The emphasis is placed on the term “Volunteers”, to highlight the fact that most Officials are unpaid Volunteers and, therefore, people who give up their spare time, often on numerous occasions each year, for the benefit of motor sport. However, for the sake of brevity, only the term “Official” will be used in this Appendix. The term “Official” is attributed to any person formally nominated by the FIA, or the ASN or the Organising Committee of a competition, to accomplish defined duties and assume the responsibilities inherent and according to the position and capabilities of the official on the competition. Under the International Sporting Code and the present Appendix V, terms referring to natural persons, including those using the masculine pronoun, are applicable to all genders. Scope This Appendix comprises a comprehensive range of recommendations for the attention of the ASNs. Certain aspects are specific to the FIA but have exemplary value for those ASNs wishing to take their inspiration from them. The FIA is fully aware of the discrepancies existing from one ASN to another about the management of Officials. Its challenge – and the challenge of this Appendix – is therefore to harmonise this management as much as possible throughout the entire motor sport community, without adversely affecting or restricting the scope of operations of those ASNs that are the most developed in this domain. The FIA actively encourages exchanges among ASNs, to allow those ASNs that have not yet properly developed the way they manage their Officials to benefit from sharing the knowledge of those that have greater experience in the matter. If there is any conflict between this Appendix and the provisions of the International Sporting Code, the International Sporting Code shall prevail. Licensing Objectives Establishing a licence system is essential for three reasons: a) Each Official must be able to clearly visualise the route that will enable him to progress in his motor sport career and move up the Officials’ ladder, from trainee to senior Official, and up to the international level. b) The organiser of a competition needs to objectively assess the knowledge and experience of each Official, whatever the country in which he acquired them. c) A common system of licences will facilitate exchanges and the sharing of Officials between different countries. National and international A coherent and solid system of international licences for Officials should be based on a similar system at the national level. It is therefore desirable that each ASN establishes a system of national licences for Officials in conformity with the criteria described in this Appendix. For those ASNs that already have their own system of national licences, it will be a matter of identifying equivalences so they can progressively adopt a system common to the entire motor sport community."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 1",
+      "cap": 2,
+      "tieu_de": "LICENCES FOR OFFICIALS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 1.1",
+      "cap": 3,
+      "tieu_de": "Grades of licence issued by the ASNs – recommended by the FIA",
+      "text": "The FIA strongly encourages ASNs, where possible, to use the following template and the definitions included in the Articles below.: [Table: licence / Grade of Licence | Issued by | For whom is the licence intended? (*) | licence Who should request the licence? | Validity of the licence] A | ASN | Licence B / Officials designated by their ASN and currently holding, or having held in the previous year, a B Licence | ASN B — Issued by: ASN; For whom is the licence intended? (*): Licence C / Officials designated by their ASN and currently holding, or having held in the previous year, a C Licence; licence Who should request the licence?: ASN; Validity of the licence: National Competitions (+ International Competitions under supervision) C — Issued by: ASN; For whom is the licence intended? (*): Licence Stagiaire / Officials designated by their ASN and currently holding, or having held in the previous year, a Trainee Licence; licence Who should request the licence?: ASN; Validity of the licence: supervision) / Local Competitions (+ National Competitions under supervision) Stagiaire / Trainee — Issued by: ASN; For whom is the licence intended? (*): corresponding to the requirements for becoming a Trainee; licence Who should request the licence?: ASN; Validity of the licence: Local (+ possibly National) Competitions under supervision (*) Provided that requirements similar to those described in Article 1.3 have been fulfilled and that the candidate has officiated at least once during the current or previous year at the level of competition and for the role corresponding to the Official’s current licence. These grades of licence could be issued for any of the roles listed in the Articles below. It is important for the ASN to identify the minimum age requirements for Officials, considering factors that include the suitability/unsuitability of roles for young Officials and any government legislation that may exist regarding working with young people."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 1.2",
+      "cap": 3,
+      "tieu_de": "Grades of licence issued by the FIA",
+      "text": "[Table: Grade of Licence | Issued by | For whom is the licence intended? (*) | Demande should request the licence? | Validity of the licence] Super Licence | FIA | FIA | FIA Formula 1 World Championship Officials appointed for the FIA Formula 1 World Championship and having demonstrated the required competencies to upgrade. Platine / Platinum | FIA | Officials currently holding an FIA Gold Licence, and/or appointed by the FIA for an FIA World Championship and having demonstrated the required competencies to upgrade. | FIA after having consulted the parent ASN FIA Regional Championships All Formula Championships, All Regional Rally Championships, European Truck Championship, European Hill Climb Championship, FIA European Rallycross Championship, Or / Gold European Autocross Championship, European Drag Racing Championship, after having European Historic Rally consulted the Championship, Historic Hill parent ASN Climb Championship Licence, and/or appointed by the FIA for an | FIA World and Regional Baja FIA Regional Championship and having | Cups, demonstrated the required competencies to | FIA Karting European Championship Other FIA Regional Championship Autres championnats, Other FIA championships, cups, trophies, masters & series FIA Argent / Silver Officials appointed by the FIA for other FIA after having consulted the series and having demonstrated the parent ASN All the other FIA championships, cups, trophies, masters & series, FIA Karting Championship cups, series (*)Provided that the requirements described in Article 1.3 have been fulfilled and upon specific request and indication by the FIA. These grades of licence are issued for the following Officials’ roles (please note that in some disciplines not all of the grades are issued) appointed by the FIA: - FIA Stewards - FIA Race Director - FIA Delegates: Safety, e-Safety, Technical, Eligibility, Medical, Media, Sporting, other FIA Delegates - FIA Observers Delegate - FIA Chief Timekeepers - FIA Circuit Inspectors - FIA Medical Car Drivers - FIA Safety Car Drivers - FIA Driver Advisor - FIA Starter - FIA Secretary of the Stewards - FIA Master of Ceremonies - FIA Surveillance operator For all the other roles of Officials necessary for the smooth running of an FIA competition, the licence (if such system is in place) will be issued by the ASN. IMPORTANT: The licence for Officials will be issued by the FIA but only after a similar national licence (Grade A or equivalent) has been issued by the ASN concerned (with the exception of Officials employed by the FIA) and/or after having consulted the parent ASN. The ASNs are welcome to put forward to the FIA candidates who correspond to the requirements of the role concerned through the FIA Officials Department, writing to officials@fia.com. An accelerated curriculum may be admitted in cases where the candidate can show a satisfactory experience acquired in another context."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_1_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 1.3",
+      "cap": 3,
+      "tieu_de": "General requirements for issuing, renewing and upgrading a licence for Officials",
+      "text": "Any licence for Officials must be issued for a defined period. The FIA International Licence for Officials is issued yearly. The FIA International Licence for Officials, with the corresponding grade, is issued by the FIA based on the FIA Championship for which the Official is delegated by the FIA, subject to demonstration of the required competencies to operate in a specific championship To have his licence renewed or upgraded, the Official should be able to demonstrate a satisfactory record of performance. The role as described in the Articles below should form the subject of both theoretical and practical training, the duration of which will vary according to the complexity of the role concerned. A refresher course will be devised, which must be followed by any Official whose licence has not been renewed within a defined period. A refresher course will also be provided if major changes are made to the regulations. FIA Officials currently holding an FIA International Licence for Officials will not automatically be required to participate in all available training courses (once ready). However, the FIA Officials Licensing Committee (see see Article 1.3.1) may require an Official to participate in some of the available courses before renewing his licence. In the case of applications for the issuance, renewal or upgrade of an FIA International Super Licence for Stewards only, it is mandated that the Steward has, within the preceding two years, participated in an FIAorganised Stewards training programme. All Stewards (including ASN Stewards) appointed for a Competition counting towards an FIA Championship, Cup, Trophy or Series must have a strong command of English and be able to perform their duties without the assistance of an interpreter. The practical aspects relating to the FIA Officials Licensing system that are not described in this Appendix must be validated by the FIA Officials Licensing Committee (see Article 1.3.1). In case of a dispute, it is this same Committee that will study the case concerned and make a decision."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_1_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V 1.3.1",
+      "cap": 4,
+      "tieu_de": "FIA Officials Licensing Committee",
+      "text": "The FIA Officials Licensing Committee comprises the following three Members: - A Representative of the FIA Officials Department - A Representative of the relevant FIA Sport Department and - another member designated by the President of the FIA The FIA Officials Licensing Committee shall take its decisions by the majority vote of its members. Its role will be to: - consider applications from new FIA Officials according to their curriculum vitae and their participation in the training programme described in Article 1.3 as soon as it is launched; - validate the practical aspects relating to the system of FIA licences; - solve any issue or problem relating to the FIA Officials Licensing system; - submit to the Volunteers and Officials Commission any suggestions for improving the system."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_1_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 1.4",
+      "cap": 3,
+      "tieu_de": "Officials Licences",
+      "text": "Any person officiating at an event should hold a licence issued by the host ASN or the FIA. In addition, Officials from outside the organising ASN’s jurisdiction may be accepted for particular roles at the event at the sole discretion of the organising ASN, provided the visiting official’s ASN provides evidence of the competency of that individual. An Official shall only hold an Official’s licence from one ASN at any one time. Licences can be issued by the ASN or the FIA in printed and/or digital format. It is strongly recommended that a mechanism to confirm the validity and/or status of the licence be put in place to facilitate competition administrative checks (e.g. ASN website portal). For environmental and sustainability reasons, it is strongly recommended to progressively implement digital licences."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 2",
+      "cap": 2,
+      "tieu_de": "| ARTICLE 2 RIGHTS AND DUTIES OF OFFICIALS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 2.1",
+      "cap": 3,
+      "tieu_de": "Compliance",
+      "text": "It is the responsibility of each ASN to ensure that it complies with all civil and legislative requirements in their country that relate to Volunteers and Officials. All Officials shall be deemed to be aware of and comply with the International Sporting Code. All Officials appointed by the FIA within its Championships shall be deemed to be aware of and comply with the Statutes and Regulations of the FIA, including the International Sporting Code and Code of Ethics. Without prejudice to the discretionary powers of the Stewards, when guidelines are communicated to Officials by the FIA or an ASN, they are required to read them and follow the recommendations contained therein as far as possible."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 2.2",
+      "cap": 3,
+      "tieu_de": "Rights",
+      "text": "The rights of Officials may typically include: • being provided with an adequate induction to the ASN and its activities; • understanding the role(s) and expectations; • being allocated a task that suits their skills, experience and qualifications; • being trained or given advice on how to conduct their tasks; • knowing to whom they report and how to contact them; • being provided with adequate guidance and supervision; • being provided with protection, safety and insurance when carrying out their roles; • having their concerns and complaints heard; • being recognised for contributing their time, experience, ideas and skills."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_2_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V 2.2.1",
+      "cap": 4,
+      "tieu_de": "Travel Insurance for FIA Officials",
+      "text": "The FIA Travel insurance covers Officials nominated by the FIA from the moment they leave their home to take part in a mission for the FIA and ends the moment they arrive back home. Details of the coverage and types of risks insured are given to the FIA Officials and an emergency number is available 24/7 worldwide."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_2_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 2.3",
+      "cap": 3,
+      "tieu_de": "Duties",
+      "text": "The Duties of Officials may typically include: • understanding and agreeing with the responsibilities of the role to which they have been appointed; • being prepared to commit the time necessary to take on an Official position; • working within the policies and rules of the ASN and/or the organiser; • being reliable and dependable; • attending briefings and training sessions; • following instructions given; • being a team player and being considerate about the views of other Officials; • being accountable and accepting constructive criticism; and • abiding by relevant policies, regulations and rules. For further details, please refer to Article 11 of the International Sporting Code in particular, and to the following articles in this appendix."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_2_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 2.4",
+      "cap": 3,
+      "tieu_de": "Nomination of Officials",
+      "text": "Please refer to the International Sporting Code – Article 11.4 Among its Officials, the FIA may appoint the Delegates referred to in Article 11.1.2 of the International Sporting Code, as well as other FIA Delegates, such as for e-Safety, Eligibility and others."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_2_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 2.5",
+      "cap": 3,
+      "tieu_de": "Demarcation of Duties",
+      "text": "Please refer to the International Sporting Code – Article 11.6"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_2_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 2.6",
+      "cap": 3,
+      "tieu_de": "Remuneration of Officials",
+      "text": "Please refer to the International Sporting Code – Article 11.7 ROLES AND DUTIES Not all the roles described below need to be filled for each individual competition. ASNs and the FIA may specify the Officials who are required for each competition in accordance with the International Sporting Code. For harmonisation, each ASN is strongly encouraged to use this terminology (or a faithful translation) and these definitions for its own Officials. For further details on roles, positions or duties, please refer to the International Sporting Code, as well as to the applicable regulations and, where appropriate, the relevant guidelines. COMPETITION MANAGEMENT – COMMON AREAS The descriptions of the different roles are listed below in three main sections: one common to all types of competition, one specific to Circuit competition, and one specific to Road competition. Unless specified otherwise, the articles below refer to the roles and duties of Officials involved in all types of Competitions."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 3",
+      "cap": 2,
+      "tieu_de": "GOVERNANCE",
+      "text": "Regulations enforcement"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 3.1",
+      "cap": 3,
+      "text": "Steward Read also: FIA Steward, FIA Driver Steward (only F1), National Steward, or equivalent roles whose title includes the term “Steward”. Role The Stewards are in charge of enforcing the regulations during a Competition. The Stewards have supreme authority over the competition, as well as authority for the enforcement of the Code and national and Supplementary Regulations and Official Programmes. They may settle any matter that might arise during a competition , subject to the right of appeal provided for in the Code. For further details, please refer to the International Sporting Code – Article 11.9 Duties Please refer to the International Sporting Code – Article 11.8. Within the framework of their duties, defined in the Code and Appendix V, they notably (but not exhaustively): work towards the enforcement of the Code, in particular Articles 12, 13 and 14, and the regulations in force, in case of a breach of regulations or any other area they deem appropriate for the correct and fair execution of a competition."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_3_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V 3.1.1",
+      "cap": 4,
+      "tieu_de": "Panel of Stewards Read also: Chair of the Panel of Stewards, or equivalent role",
+      "text": "Please refer to the International Sporting Code. – Article 11.3 and 11.4.1."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_3_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 3.2",
+      "cap": 3,
+      "tieu_de": "Stewards Driver Advisor Read also: FIA Stewards Driver Advisor, or equivalent role",
+      "text": "Role Experienced driver with a recognised curriculum vitae, who is able to provide support on driving standards and other aspects of drivers’ behaviours. Duties To provide support to the Stewards on driving standards or subjects under the driver’s expertise, and support to other competition Officials in subjects where his expertise can help with the good management of the competition. Stewards Office"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_3_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 3.3",
+      "cap": 3,
+      "tieu_de": "Stewards’ Secretary Read also: FIA Stewards’ Secretary",
+      "text": "Role The Stewards’ Secretary provides administrative support to the Stewards in their duties. Duties The Stewards’ Secretary is responsible for the preparation and submission for circulation of all Stewards’ documentation during the competition, along with compiling complete electronic and hard copy dossiers post competition. Sporting regulations"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_3_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 3.4",
+      "cap": 3,
+      "tieu_de": "Sporting Delegate Read Also: FIA Sporting Delegate, ASN Sporting Delegate, or equivalent role",
+      "text": "Role The FIA Sporting Delegate is appointed by the FIA and shall be responsible for the global coordination between the ASN, Organiser and the Promoter for FIA Championships and Series. The ASN Sporting Delegate is appointed by the ASN, and shall be responsible for the global coordination between the ASN, Organiser and the Promoter for Championships and Series. Duties To manage the global coordination of ASNs, Organisers and Promoters of FIA Championships or Series, ensuring that they are provided with full information on their duties and the tools to perform their missions, and that their assignments are accomplished in accordance with the Regulations."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 4",
+      "cap": 2,
+      "tieu_de": "ADMINISTRATION",
+      "text": "Competition administration office"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 4.1",
+      "cap": 3,
+      "tieu_de": "Secretary of the Competition Read also: Secretary of the Event",
+      "text": "Role The Secretary of the competition is responsible for the coordination of a competition’s administrative activities, during the planning, delivery and closure of a sporting meeting. The main purpose of the role is to support the Clerk of the Course by producing documentation for a competition , communicating it with the FIA, and with key functional areas of the competition organising team. The Secretary of the competition ensures the preparation, submission, circulation and distribution of all Official documentation relating to the competition . The Secretary of the competition liaises with all the stakeholders of the competition , working closely with the Clerk of the Course. For further details, please refer to the International Sporting Code – Article 11.12. Duties To work closely with the Clerk of the Course and Timekeepers regarding notices, bulletins, lodging of protests and appeals and maintaining the Official “Notice Board”. To furnish the appointed Steward with all appropriate competition paperwork, competitor licences, permits, fees. To receive competitor entries for the competition and ensure that all entry forms have been properly completed. To be responsible for compiling, keeping up to date and maintaining a competition dossier, which contains the administrative data pertaining to the competition . When a competition is concluded, to be responsible for sending all the relevant documentation to the ASN/FIA. Competitors relations"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 4.2",
+      "cap": 3,
+      "tieu_de": "Competitor Relations Officer",
+      "text": "Role The Competitor Relations Officer is the link between the management (Race Director, Stewards) and the Competitors. He oversees providing the Competitors with relevant information. The Competitor Relations Officer is the point of liaison between the competition management and the competitors but is independent of both. Duties To deal with queries from competitors but not Protests or Appeals. To communicate relevant information to the competitor in instances where the driver is summoned by the Stewards of the competition or the Clerk of the Course. To provide relevant information to the competitors when any change in the regulations or any other issue that may affect them occurs Observers"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_4_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 4.3",
+      "cap": 3,
+      "tieu_de": "FIA Observer Delegate",
+      "text": "Role The FIA Observer is appointed to oversee FIA Championships and Series competitions and report on compliance with FIA competition organisation criteria. He evaluates candidate competitions and recommends regarding their suitability for inclusion in FIA Championships or Series. Duties To represent the FIA in a professional and responsible manner. To report to the FIA on all elements of the competition in a fair and balanced manner while maintaining confidentiality in communications with any other parties. To interview all the relevant stakeholders to obtain a full understanding of the running of the competition . To collate all the relevant competition documentation necessary, complete and submit the report in accordance with the FIA Observers’ guidelines and reporting template. To consult with the Race Director if appointed, or the Clerk of the Course/competition Director prior to report completion, ensuring common understanding of all items covered. To provide the competition organisers with any relevant advice to establish/maintain a programme of continuous improvement."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_4_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 4.4",
+      "cap": 3,
+      "tieu_de": "ASN Observer",
+      "text": "Role The role of the Observer is to provide a full evaluation report covering all aspects of the competition to enable the ASN/FIA to take whatever action as it may see fit; he also assists the organiser to develop its competition further. Duties To collate all the relevant competition documentation necessary to complete their report. To interview all the stakeholders to obtain a full understanding of the running of the competition . To complete and submit their report in a timely fashion as required, maintaining confidentiality where appropriate, to establish/maintain a programme of continuous improvement."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_4_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 4.5",
+      "cap": 3,
+      "tieu_de": "FIA Event Observer Role & Duties",
+      "text": "The FIA Event Observer may be appointed by the FIA to attend any Event listed on the International Sporting Calendar. The FIA Event Observer is responsible for monitoring and reporting exclusively to the FIA on the Event’s compliance with the Code and the applicable FIA regulations. The FIA Event Observer has a reporting role only without any executive or decision-making power over the conduct of the Event. The FIA Event Observer must act impartially and confidentially at all times. The FIA Event Observer may request and make use of the Reserved Areas, documents and information reasonably required for the performance of his duties, in cooperation with other Officials, Competitors and Organisers."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 5",
+      "cap": 2,
+      "tieu_de": "COMPETITION CONTROL",
+      "text": "Competition Direction"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 5.1",
+      "cap": 3,
+      "text": "Race Director Read also: FIA Race Director, Permanent Race Director, FIA Deputy Race Director, or equivalent role Role The Race Director has overriding authority to control the practice and the race itself. He works closely with the Clerk of the Course (who can give the relevant orders only with the express agreement of the Race Director) and the Stewards. Race Directors for FIA Championships or Competitions are nominated by the FIA. Duties Please refer to the International Sporting Code – Article 11.10."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 5.2",
+      "cap": 3,
+      "text": "Clerk of the Course Read also: Deputy Clerk of the Course, Assistant Clerk of the Course, or equivalent role Role The Clerk of the Course is responsible for conducting the Competition in accordance with the applicable regulations and should remain in permanent communication with the Race Director, if any Duties Please refer to the International Sporting Code – Article 11.11. On safety aspects, the Clerk of the Course is responsible for conducting the competition as defined in Appendix H and the Sporting Regulations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_5_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 5.3",
+      "cap": 3,
+      "tieu_de": "Judge of Fact",
+      "text": "Role In a competition in which a decision has to be made as to whether or not a driver has touched or crossed a given line, or as to any other fact laid down in the Supplementary Regulations or in any applicable regulations for the competition, one or more Judges of Fact shall be approved by the Stewards, upon the proposal of the organiser, to be responsible for one or more of these decisions. Start line judges and Finish line judges are Judges of Fact. One or more of the Track Marshals or/and Grid Marshals may be appointed by the Stewards as Judges of Fact. Judges of Fact are appointed to report directly to the Clerk of the Course on all infringements of the regulations by the drivers, or on any other fact they are assigned to identify. Duties To be properly appointed and officially identified (by name or role) with specific facts to be judged To position themselves where they are best able to judge the specific facts they are appointed to judge. To remain available to the Clerk of the Course only, should a review of the judgements made be required. Please refer to the International Sporting Code – Article 11.16."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_5_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 5.4",
+      "cap": 3,
+      "tieu_de": "Judge (Drifting only)",
+      "text": "Role It is the duty of the Judge(s) to score the performance of each competitive run following defined criteria of line, angle, style and speed. Judges should be able to utilise any tools available to them when determining scores, but the results of any electronic judging systems must always be secondary to the decisions of the Judge(s). The Judge(s) are involved only in the scoring element of the competition, with the Clerk of the Course and/or Race Director responsible for the safe running of the competition. The Drifting Judge should be considered as a Judge of Fact, in accordance with Article 5.3. Duties To determine the course layout before the competition, in cooperation with the Clerk of the Course and/or Race Director. To be available to provide exact feedback to the Competitors throughout the competition in dedicated time and place. To determine responsibility for any contact/incidents on track during judged runs. Beyond this, if further action is required, the Judges can refer the matter for the consideration of the Stewards Competition surveillance"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_5_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 5.5",
+      "cap": 3,
+      "text": "Surveillance operator Read also: Stewards Operator, Race Control Operator, Tracking Surveillance, CCTV Video Surveillance, OBSC Officer (On Board Surveillance Camera delegate) Role Official in charge of the electronic tracking (positioning) systems. Official in charge of the CCTV systems Official in charge of the on-board cameras and any other systems. Duties To control and supervise the competition through the tracking and positioning systems. To control and supervise the competition through the CCTV systems installed for the surveillance of the circuit. To support Rally or Race Control with information on the positioning of the cars, more importantly with information on any stopping or issues with the cars during the competition that could compromise safety. To support Rally or Race Control with the surveillance system and any other similar tools, providing information on any incident during the competition and/or supporting the Stewards with the video and other evidence of a given incident. Radio communications"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_5_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 5.6",
+      "cap": 3,
+      "text": "Chief of Communications Read also: Communication Chief/Officer, Chief of Radio Communications, or equivalent roles Role The Chief of Communications manages all competition communication requirements. He must ensure that an appropriate communication system is set up and operates properly, so that communications between Race or Rally Control and the responsible Marshal are assured. The Chief of Communications manages the planning and operation of the competition radio and communications networks, ensuring that there is a free flow and constant exchange of information between the various motor sport Officials and particularly that any response to a safety-related incident is properly coordinated with the Chief Medical Officer and Chief Rescue Officer. Duties To have a thorough understanding of the competition organisation and the area in which the competition is taking place, to establish an effective communication network prior to the competition . To ensure that contingencies are in place to cover potential loss of the primary communication system. To manage a timed competition log so that observations can be consulted during and after the competition and organise the collection of any written reports. To ensure compliance with any legislation concerning the use of radio communications equipment."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 6",
+      "cap": 2,
+      "tieu_de": "TIMEKEEPING CONTROL",
+      "text": "Competition timekeeping"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 6.1",
+      "cap": 3,
+      "text": "FIA Chief Timekeepers The FIA Chief Timekeepers, if nominated by the FIA, supervise and support the Chief Timekeeper and timekeeping support team."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 6.2",
+      "cap": 3,
+      "tieu_de": "Chief Timekeeper",
+      "text": "Role The Chief Timekeeper manages the timing system, processes and records, operating the technological devices at their disposal for all competitors within the competition . The Chief Timekeeper manages and oversees the timing and scoring team for a competition by using appropriate timing equipment and instruments which are compliant with the competition regulations to ensure the calculation and production of accurate and credible results Duties To ensure that contingencies are in place to cover the potential loss of the primary timekeeping system. To liaise with the Clerk of the Course and the Secretary of the competition on any changes to the programme or Competitor lists. To prepare and approve grids, start lists, classifications documents, etc, based on competition regulations. To implement the decisions of the Clerk of the Course and the Stewards, where these are relevant to the results. For further details, please refer to the International Sporting Code – Article 11.13."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_6_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 6.3",
+      "cap": 3,
+      "tieu_de": "Timekeeper Read also: Timing Marshals, or equivalent role",
+      "text": "Role The Timekeeper operates and ensures the accurate functioning of the appropriate timing hardware and software that are in compliance with the competition regulations. He conducts calculations and timely production of accurate and credible results. Duties To operate appropriate timing equipment while working as part of the timing or lap charting team for a competition. To liaise with the Chief Timekeeper and report any inconsistencies or issues. To produce grid/start lists and results based on the competition regulations for the Chief Timekeeper’s approval. To only convey timing/results to the Chief Timekeeper."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 7",
+      "cap": 2,
+      "tieu_de": "SAFETY",
+      "text": "Safety"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.1",
+      "cap": 3,
+      "tieu_de": "FIA Circuit Inspector",
+      "text": "Role The Inspector’s duty is to ensure that the circuit complies with Appendix O to the International Sporting Code (and the Circuits Guidelines) for competitions entered on the FIA International Sporting Calendar, and that the circuit corresponds to the type of Competition for which this circuit has been homologated. The role of the CircuitInspector is to ensure that the track/route conforms with the relevant ASN/FIA regulations. Duties To periodically visit and appraise all venue facilities to ensure the provision of appropriate safety measures for spectators, Officials, Marshals and competitors and assess the suitability of each venue relative to the planned competition use. To report on each inspection with recommendations regarding the issuing of appropriate venue track licence(s) and make recommendations for further improvements. To be available to the competition Stewards to assist in their reporting of fatal accidents or those involving serious injuries."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.2",
+      "cap": 3,
+      "tieu_de": "FIA Safety Delegate Read also: ASN Safety Delegate",
+      "text": "Role The Safety Delegate is designated to help the safety Officials of the competition to perform their duties, to ensure, within their fields of competence, that all the safety regulations governing the FIA Championship are respected, to make any comments they judge necessary, and to draw up any necessary reports concerning the competition . In Rallies, he has the power to delay the start of a special stage by a maximum of 30 minutes. The role of the Safety Delegate is to review and validate the Event Safety Plan prior to the event and its implementation during the event, and to supervise the work of the Chief Safety Officer throughout. Duties To attend safety planning and evaluation meetings in relation to the competition . To monitor the safety of the public and media areas. To coordinate between the FIA and ASN on any administrative items regarding safety. To evaluate and report on any safety-related incident at the competition ."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.3",
+      "cap": 3,
+      "tieu_de": "FIA Deputy Safety Delegate",
+      "text": "Role The role of a FIA Deputy Safety Delegate was introduced in WRC competitions in 2019, sitting in Rally Control monitoring the live onboard footage available from the first 15 cars into each special stage. This raw footage allows the delegate to monitor any spectator in an unsafe location. Duties To monitor the compliance of the safety measures, in particular the safe location of spectators. To diligently report to the Clerk of the Course concerning any situation which could compromise the safety of the competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.4",
+      "cap": 3,
+      "tieu_de": "Chief Safety Officer Read also: Deputy Safety Officer / Competition Safety Officer",
+      "text": "Role The appointment of a Chief Safety Officer will be included in the regulations of the rally. He will belong to the organising committee and will take part in the compiling of the safety dossier. The Chief Safety Officer (and Deputy if nominated) is responsible for all aspects of safety on the special stages, producing a safety manual and ensuring that it is adhered to during the competition. The Chief Safety Officer ensures the development of the event safety plan prior to the competition and that the competition is run in accordance with that plan. He will report directly to the Clerk of the Course and will work with the Chief Medical Officer, the Chief Marshal and the Chief Rescue Officer. Duties To maintain overall control over safety and communications at the competition . To liaise with all relevant public safety organisations To monitor the operation of the event Safety Plan throughout the competition , and to make future recommendations regarding its formulation. To ensure sufficient viewing areas are available for the anticipated number of spectators. To ensure that relevant details from the Competition Safety Plan are distributed to the appropriate personnel prior to the competition . On the day of the competition , to check the correct position of all safety vehicles and personnel (and if necessary, work closely with the Clerk of the Course to make any changes). During the rally he will be in permanent communication with Rally Control, the Chief Medical Officer and the start of each special stage (by telephone or radio). He will be responsible for the implementation and enforcement of the Safety Plan."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.5",
+      "cap": 3,
+      "tieu_de": "Spectator Safety Officer",
+      "text": "Role Reporting to the Chief Safety Officer The Spectator Safety Officer should contribute to the safety plan, particularly the sections on spectator safety and spectator access for each stage. The role of the Spectator Safety Officer may also be carried out by the Chief Safety Officer or Deputy Clerk of the Course. Duties On competition the Spectator Safety Officer will travel through the stages according to an agreed schedule prior to each special stage going ‘live’, to identify and deal with any issues that may arise. E – Safety Control"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.6",
+      "cap": 3,
+      "tieu_de": "FIA E-Safety Delegate",
+      "text": "Role The E-Safety Delegate possesses valid electrical or electrical engineering/High-Voltage Safety credentials and motor sport knowledge. He performs electrotechnical supervision and intervention duties during e-series competitions . During track activities, he is based alongside the rescue and medical teams to join them in case of track intervention. Outside of track activities, he is the key point of contact for any e-safety matter, delivers e-safety briefings and runs e-safety controls and audits on location. Duties To follow the Chief E-Safety Specialist’s instructions regarding implementation of FIA esafety regulations. To apply safety operational measures for all personnel on site during the competition. To conduct and document hazard analysis. To possess and apply knowledge relating to all relevant e-safety matters. To deliver e-safety briefings on location. To liaise with relevant team personnel regarding their vehicle and the precautions they have in place. During on-track rescue interventions in the presence of a high-voltage risk: To join the rescue and medical team on track (recommended presence in the medical car). To wear appropriate personal protection clothing. To evaluate the condition of competition vehicles at the venue. To de-energise and confirm the status of competition vehicles. To secure the workplace of the rescue and medical team."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_7_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 7.7",
+      "cap": 3,
+      "text": "E-Safety Delegate Read also: Chief E-Safety Specialist, E-Safety Specialist, Electrical Safety Coordinator, TIV E-Safety Contact, E-Safety National Officer, or equivalent role Role The E-Safety Delegate or Chief E-Safety Specialist is a qualified electrical and/or electrical engineering/High-Voltage Safety specialist with motor sport knowledge, who assumes technical and supervisory roles for all matters regarding e-safety during e-series competitions. He has authority over all e-safety delegates across FIA championships and can support decision-making in critical situations. He has a managerial role of the network of esafety delegates and is responsible for all FIA procedures and briefings. Duties To possess and apply knowledge relating to all e-safety matters. To select, appoint and manage the FIA e-safety delegates. To endorse technical and supervisory roles for electrotechnical work during a competition. To control and supervise hazard analysis and work processes. To support the creation, update and delivery of e-safety briefings."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 8",
+      "cap": 2,
+      "tieu_de": "MEDICAL",
+      "text": "Medical coordination"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.1",
+      "cap": 3,
+      "tieu_de": "Medical Delegate Read also: FIA Medical Delegate, ASN Medical Delegate, or equivalent role",
+      "text": "Role The Medical Delegate supervises the medical services of a competition. He makes sure that the medical service on site corresponds to the rules and he makes suggestions for the improvement of the medical services for future competitions. The role of the Medical Delegate is to review and validate the level of preparedness and the provision of medical services at the competition, and to supervise the work of the Chief Medical Officer throughout. Duties To familiarise himself with all the documents connected with the medical preparation for a competition . If needed or required by regulation, to make a preliminary inspection of the medical facilities available to the competition . To be present on site throughout the competition , working with the Chief Medical Officer but never replacing him. Please refer also to Appendix H to the International Sporting Code – Supplement 8. Medical Cars"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.2",
+      "cap": 3,
+      "tieu_de": "Medical Car Driver Read also: FIA Medical Car Driver, ASN Medical Car Driver, or equivalent role",
+      "text": "Role The Medical Car Driver operates the medical car, dispatched by the Race Director or Clerk of the Course to an incident scene to oversee medical intervention."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.3",
+      "cap": 3,
+      "tieu_de": "Medical Intervention Vehicle - MIV Driver",
+      "text": "Role The MIV Driver ensures that the intervention vehicle arrives on scene promptly, safely and rapidly, once it has been dispatched by Race/Rally Control, along with its safe placement on site for the crew to provide specialised intervention that may be required. Duties To be on standby/alert at a predetermined location of the track/route. To be fully aware of race/rally activities and prepared to enter the track/route immediately, when deployed by Race/Rally Control via the Clerk of the Course. To transport the medical personnel on board to an incident in the safest, fastest manner driving within his capabilities and those of the vehicle. To assist with the provision of a safe working environment for medical personnel, marshals, other officials and competitors at the scene, while responding to an incident. To wear appropriate personal protection clothing. Medical structure"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.4",
+      "cap": 3,
+      "text": "Chief Medical Officer Read also: FIA Medical Officer, Deputy Chief Medical Officer, Chief National Medical Officer, or equivalent role Role A Doctor of Medicine, the Chief Medical Officer, and Deputy if nominated, is responsible for the organisation of the medical service connected with all activities generated by a competition organised by the FIA or by an ASN. He is approved by his ASN. For FIA world championships, he must also be approved by the FIA. The Chief Medical Officer has overall control of the provision of medical services at motor sport competitions , liaising directly with the Race Director/Clerk of the Course as appropriate. Duties To manage the organisation and administration of the medical services at competitions , which includes the recruitment of appropriately trained and qualified medical personnel. To plan and coordinate the medical teams for competitions , supervise their on-event deployment and take responsibility for medical decision making at the highest level. To act in compliance with the full extent of the FIA International Sporting Code, Appendix H, Article 2.8 and Supplement 2."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.5",
+      "cap": 3,
+      "tieu_de": "Medical Contingency Officer",
+      "text": "Read also: COVID Officer Role The Medical Contingency Officer conducts preand on-event risk assessment and ensures compliance of the delivery of the competition with the applicable national guidelines for medical contingencies (e.g. COVID 19) Duties To liaise with local/national health authorities as required. To ensure all sanitary measures are implemented and adhered to during the competition . To report to the stewards any individual who refuses to comply. To act as a point of clarification for all questions/matters/issues arising from compliance. To report to the stewards all breaches as necessary. Rescue"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.6",
+      "cap": 3,
+      "tieu_de": "Rescue Chief Read also: ASN Rescue Chief",
+      "text": "Role Operational command of the intervention, i.e. on track, shall be under the control of the Rescue Chief who will be responsible for overall scene safety, command and control and management of personnel, resources and equipment. The Rescue Chief is trained to intervene under the orders of Race Control or Rally Control in case of accidents on roads and on racetracks in which cars are involved. The Rescue Chief supervises the safe accessing and/or extrication of competitors involved in incidents, either directly, or through delegation to the leaders of individual rescue teams. He is approved by his ASN. For FIA world championships, he must also be approved by the FIA and the FIA Medical Commission President. He is at all times under the authority of the Clerk of the Course and ultimately (where applicable) the Race Director. Duties To attend regular training and refresher courses in accordance with ASN/FIA requirements. To have a good knowledge and understanding of the safety rules, intervention techniques and types of rescue/extrication equipment available. To report to the race control on the progress/outcome of the intervention. To request the assistance of external emergency services if required. In the event of an intervention on track, he is responsible for overall scene safety, command and control, firefighting, and technical rescue operations. He must ensure that the provision of all rescue, firefighting and e- Safety equipment is as required within Supplement 3 of Appendix H. Additionally, he must ensure the provision of the correct level of personal protective equipment for all personnel involved. In the event of any incident on track, he must arrive on the first attending vehicle establish a safe system of work oversee scene safety, firefighting, and technical rescue activities liaise with local doctor to ensure effective extrication where applicable, liaise with the FIA E-Safety Delegate to ensure safety. He must act as signatory on the medical questionnaire to ensure adequate provision of appropriate equipment. Where interventions occur, he must provide a report to the CMO to detail the nature of the incident, the methods and the equipment used."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.7",
+      "cap": 3,
+      "tieu_de": "Extrication Team",
+      "text": "Role The members of the Extrication Team conduct extrications of drivers involved in incidents from their vehicles. Their task is to extricate from his vehicle any driver who has been involved in an accident and is unable to get out of the cockpit without outside help. Their number shall be determined according to the length and nature of the track. Duties To take part in any mandatory training to build and maintain practical extrication skills. To build and maintain knowledge of handling relevant tools and equipment. To build competence working as a team and achieve appropriate extrication targets. To be aware of the surroundings when arriving on scene to perform extrication duties. To mitigate and manage hazards while at an incident scene. To perform extrication in organised manner. To perform extrication in a manner where risk of any further injury to competitors is minimised. To maintain awareness during the entire process of casualty’s stabilisation, removal from the vehicle and transportation to a medical facility. To wear appropriate personal protection clothing."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.8",
+      "cap": 3,
+      "tieu_de": "Technical Intervention Vehicle - TIV Driver",
+      "text": "Role The Technical Intervention Vehicle (TIV) is deployed whenever there is an immediate hazard but the conditions do not require the race to be interrupted. It ensures the safety of the marshals and other race drivers around the track."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_8_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 8.9",
+      "cap": 3,
+      "tieu_de": "Medical Crews",
+      "text": "Medical Team or Crews: composed of Doctor, Paramedic, Rescue Chief, Extrication, or equivalent roles. Identification of the medical, rescue and paramedical personnel. The wearing of regulatory medical overalls, preferably fire-resistant, is recommended for all disciplines. It is desirable that their status is indicated on the back and chest, particularly those of “DOCTOR”, “RESCUE CHIEF”, “PARAMEDIC” and “EXTRICATION”."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 9",
+      "cap": 2,
+      "tieu_de": "TECHNICAL SCRUTINEERING",
+      "text": "Technical regulations"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_9_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 9.1",
+      "cap": 3,
+      "tieu_de": "FIA Eligibility Delegate (Historic)",
+      "text": "Role The Elegibility Delegate is responsible for the compliance of a historic competition vehicle with its Historic Technical Passport (HTP) and Appendix K of the ISC; he also supervises scrutineering. Duties • Review HTPs for competing vehicles prior to the start of the competition, to ensure that they are in-date and correct on the FIA database. • Lead Person responsible for ensuring compliance with tyre marking/registration management during the competition, in compliance with the Sporting Regulations. • Attend Pre-Event Scrutineering. Senior person responsible for ensuring compliance with the FIA Appendix K and the Technical Regulations of the FIA. • Senior Delegate responsible during the event for compliance with technical regulations – sets plan and oversees activities of local scrutineering team. • Work directly alongside Chief Scrutineer to create technical inspection programme during the competition. • Advise competitors/teams on any noncompliance through the ‘Red Dot/Black Dot’ system for FIA HTP. • Nominated on-site person to visit on behalf of the FIA in the event of a serious/fatal accident to help assess the situation for the Serious Accident Report to the FIA (i.e. inspect the vehicle). • Create the list of cars to attend Post- Event Scrutineering. • Attend Post-Event Scrutineering, and be the lead Eligibility person, directing the local scrutineers to complete eligibility checks, supported by the FIA Sporting Delegate. • Compile the Post-Event Scrutineering Report for the FIA Stewards, highlighting any technical non-compliance with homologation of the vehicles presented. • Attend the FIA Stewards’ final meeting prior to results going final to present any noncompliance or technical issues found."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_9_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 9.2",
+      "cap": 3,
+      "tieu_de": "FIA Technical Delegate",
+      "text": "Read also: FIA Deputy Technical Delegate, FIA Technical assistant, or equivalent role Role The Technical Delegate is responsible for all technical matters, including scrutineering. The FIA Technical Delegate manages the examination of competition vehicles and competitor personal protective equipment using appropriate and accurate technical equipment to confirm compliance with all technical regulations. Additionally, he provides reports and advice on all vehicles involved in accidents, including assessing their suitability to resume competition activity. The FIA Technical Delegate will have full authority over the national scrutineers. Duties To be responsible for all technical matters, including scrutineering. To oversee and coordinate all technical checks carried out by the team of scrutineers nominated for the competition . To liaise with the Chief Scrutineer to guarantee that all technical aspects of the competition organisation are fulfilled. To advise on the correct application and interpretation of FIA technical regulations and/or control procedures. To propose specific conformity or safety technical checks that may be deemed relevant. To liaise with and report to the Clerk of the Course/Race Director and/or the Stewards regarding the findings of the technical or safety checks. Scrutineering"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_9_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 9.3",
+      "cap": 3,
+      "tieu_de": "Chief Scrutineer",
+      "text": "Read also: Chief National Scrutineer, or equivalent role Role The Chief Scrutineer examines the competition vehicles and the drivers’ personal protective equipment, to ensure their conformity with the regulations. The Chief Scrutineer manages the examination of competition vehicles and competitor personal protective equipment using appropriate and accurate technical equipment to confirm compliance with all technical regulations. Additionally, he provides reports and advice on all vehicles involved in accidents, including assessing their suitability to resume competition activity. Duties To manage the scrutineering teams’ examination of competition vehicles and competitor personal protective equipment before, during and after the competition . To monitor pit lane, garage and/or service park activities as and when required. To ensure that technical equipment and regulations are accurate and used correctly, as per instructions and compliances notes. To provide the Stewards/Race Director with a written report on any technical infringements or irregularities. For further details, see the FIA International Sporting Code, Article 11.14."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_9_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 9.4",
+      "cap": 3,
+      "tieu_de": "Scrutineer",
+      "text": "Role The Scrutineer conducts examination of competition vehicles and/or parts and competitor personal protective equipment, using appropriate technical equipment to establish compliance with applicable technical regulations. Duties To have a clear understanding of the relevant technical regulations to fairly and competently examine competition vehicles and driver safety apparel. To have a clear understanding of the safety features/equipment relevant for the vehicles competing. To monitor technical activities of the team he is assigned to in the pit lane, garage, parc fermé or service park. To competently operate equipment used in scrutineering and produce accurate reports. To report any technical or safety concerns to the Chief Scrutineer. For further details, please refer to the International Sporting Code – Article 11.14."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 10",
+      "cap": 2,
+      "tieu_de": "COMPETITION CONTINGENCIES",
+      "text": "Emergencies"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_10_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 10.1",
+      "cap": 3,
+      "tieu_de": "Emergency Coordinator Read also: Emergency controller",
+      "text": "Role The Emergency Coordinator facilitates liaison and co-operation between competition HQ/Command/Race or Rally Control and external emergency services in case of a critical incident, injury to a member of the public, or large-scale emergency. He coordinates the overall and formal response to incidents. Duties To liaise with the relevant external emergency services and coordinate overall response, along with the competition ’s planned emergency intervention, which is activated in case of major and/or critical incidents. To oversee the actions of the marshals at a critical incident scene to prevent unauthorised interference and protect evidence for FIA/ASN and local authorities’ investigation. If necessary, to arrange impounding of vehicles involved in an incident, along with personal safety equipment of the affected individuals. To identify, document and liaise with relevant witnesses who may be further required for any investigation. To assist the Stewards and, if necessary, local authorities with information and evidence collection. To collate and complete a full incident report using the evidence and data available. To give any further support as may be required until the incident investigation is completed."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_11",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 11",
+      "cap": 2,
+      "tieu_de": "ENVIRONMENTAL",
+      "text": "Environmental"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_11_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 11.1",
+      "cap": 3,
+      "tieu_de": "Environmental Officer",
+      "text": "Role The Environmental Officer should, on behalf of the organiser and the owner of the facilities, have the operational responsibility for all environmental issues during the competition . He must also manage environmental issues ahead of the competition , to ensure that its organisation respects the principles of sustainability. The Environmental Officer oversees the Environmental Management of the competition and compliance with regulatory and legislative requirements relating to the Environment whilst encouraging the development of a sustainable competition . Duties To create and/or monitor the competition Environmental Management plan. To work closely with the Promoters/organisers of the competition from the planning stage, through its running, and in the postcompetition review process in line with the Environmental Management Plan. To liaise with the Chief Safety Officer on issues of Environmental Health and non-sporting aspects of public safety. To establish a dialogue with those attending the competition (teams, suppliers, spectators, etc.) and investigate areas for improvement. To provide the management with an environmental report at the conclusion of the competition , to establish/maintain a programme of continuous improvement."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_12",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 12",
+      "cap": 2,
+      "tieu_de": "MEDIA AND COMMUNICATION",
+      "text": "Media coordination"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_12_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 12.1",
+      "cap": 3,
+      "tieu_de": "FIA Media Delegate",
+      "text": "Role , The FIA Media Delegate takes overall responsibility for all official media activities and works closely with the National or Event Media Officer at a Competition. He is the executor of the FIA’s regulatory authority on media matters relating to the Competition, and is also responsible for protecting, monitoring and enhancing the image of the FIA, the sport and its competitions. The FIA Media Delegate is the day-to-day link between the FIA, media and competition organisers. Working within the FIA Communications Department and in close collaboration with the relevant FIA Sport Departments, his goal is to make the Federation the global voice for motor sport and a key player in the shaping of a more sustainable, inclusive and accessible motor sport for tomorrow. The role of the Media Delegate is to manage communications and media operations activities before, during and after the Competition and to ensure alignment with the FIA’s communication plans and crisis management protocols. He must also manage and approve all media accreditation for each Competition, as well as administer and enforce the FIA’s safety procedures as appropriate for the specific category. Media"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_12_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 12.2",
+      "cap": 3,
+      "tieu_de": "Media Officer",
+      "text": "Role Where there is an appointed FIA Media Delegate , the Media Officer for the Competition is responsible for the preparation of onsite facilities and any local/national media accreditation (subject to approval by the FIA Media Delegate). He is often also responsible for the local PR activations that may take place before a competition, which should be discussed with the FIA Media Delegate. Where no FIA Media Delegate is appointed for a competition, a Media Officer will be responsible for carrying out the same operational functions, specifically regarding accreditation, management of the media centre and media safety-related responsibilities. Duties - Preparation of the media centre according to the Media Facilities and Operations Guidelines. - Processing of local/national media accreditation requests. - Management of local media team to ensure that the media centre and media accreditation centre are appropriately staffed throughout the Competition. - Monitoring of local/national media coverage for the Competition and reporting to the FIA Media Delegate. - Assistance with organisation and operation of official media activities. - Planning and implementation of local media and PR activations."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_13",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 13",
+      "cap": 2,
+      "tieu_de": "PROTOCOL",
+      "text": "Ceremonies / Podium"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_13_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 13.1",
+      "cap": 3,
+      "tieu_de": "Master of Ceremonies Read also: FIA Master of Ceremonies",
+      "text": "Role The Master of Ceremonies is responsible for overseeing all official ceremonies of the competition, such as the national anthem and the podium ceremony. This role includes coordinating the arrival of the drivers and ensuring the correct placement and briefing of dignitaries Duties • Coordinate with the local organisers to obtain the official list of dignitaries. • Position dignitaries for the national anthem, according to their protocol ranking. • Ensure correct placement of the drivers during ceremonies. • For the podium, plan and assign which dignitary presents which trophy to which driver. • Communicate all ceremony details to the relevant parties and ensure that they clearly understand the timings and procedures. • Escort the drivers from parc fermé to the cool-down room. • Brief the dignitaries on their roles during the ceremony. • Prepare and oversee the playing of the anthems. CIRCUIT COMPETITION MANAGEMENT From the article below onwards, until stated otherwise, this refers to the top roles and duties of Officials in Circuit Competitions."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_14",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 14",
+      "cap": 2,
+      "tieu_de": "CIRCUIT COMPETITION – MARSHALS",
+      "text": "Marshals Coordination"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.1",
+      "cap": 3,
+      "tieu_de": "Chief Marshal",
+      "text": "Role The Chief Marshal is responsible for the Marshals present at a competition . He reports, or answers, directly to the Clerk of the Course on all Marshalling matters before, during and after the competition . He will have appropriate and relevant experience in all Marshalling roles for the specific type of competition to which he is appointed. The Chief Marshal manages the securing, allocation and deployment of Marshals and equipment at the competition in compliance with the regulatory requirements, to maintain the required level of safety cover. Duties To liaise directly with the Clerk of the Course regarding all marshalling matters. To act as the main point of contact for the Chiefs of all other delegated specialist marshalling teams and brief all Marshals as to their duties, roles and responsibilities before and during the competition . To always ensure the safety and welfare of himself and his fellow Marshals. To arrange the provision of the required equipment at each post or control. To keep Race Control fully informed of all sporting- and safety- related incidents that might occur in areas covered by any of his marshalling teams. To complete or verify assessments on the competence of individual Marshals where required. To ensure that all Safety requirements set out in Appendix H are implemented. Paddock Marshals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.2",
+      "cap": 3,
+      "tieu_de": "Chief Paddock Marshal",
+      "text": "Role The Chief Paddock Marshal oversees the operation of the paddock area to ensure that a safe environment is established and maintained throughout the competition , in particular the movement of vehicles within the paddock and assembly area. He is responsible for the correct starting order of competition vehicles in the assembly area and their safe and timely departure to the start line. Duties To oversee safety of the paddock marshals, other officials, competitors and competition personnel at all times. To monitor competitor activities and report any relevant infringements to the Clerk of the Course. To ensure that unauthorised personnel are prevented from accessing the paddock. To wear appropriate personal protection clothing."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.3",
+      "cap": 3,
+      "tieu_de": "Paddock Marshals",
+      "text": "Role The Paddock Marshals will report to the Chief Marshal or Chief in charge of the paddock and are positioned around the paddock and grid assembly areas at circuits. The Paddock Marshals assist with the safe movement and organisation of vehicles within the paddock and assembly areas, in particular, immediately before and after each race or practice session. Duties To maintain Paddock and Assembly area safety and discipline at all times. To ensure that vehicles are called and are present at the appropriate times for each race or practice session. To obtain all the necessary information to perform the role, including the order of track activities for the races that they will be dealing with. To always ensure the safety of themselves and Pit lane and Grid Marshals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.4",
+      "cap": 3,
+      "tieu_de": "Chief Pit/Grid Marshal",
+      "text": "Role The Chief Pit and Grid Marshal oversees and is responsible for all operations in the Pit Lane and on the Grid, from the starting procedures (pit lane opening) up to the end of the race (race finish and parc fermé). Duties The Chief Pit/Grid Marshal manages the operation of the Pit and Grid areas to ensure that a safe environment is established and maintained throughout the competition for protected operations of all the authorised parties. His responsibility is to ensure that competitors have a safe passageway through the Pit Lane, that teams can work in a safe environment and that their actions comply with relevant pit lane regulations. He also ensures that only authorised personnel have access to the Pit Lane and the Grid and that his team members are duly trained to work in a safe environment. The Chief Pit/Grid Marshal is responsible for the correct starting order for the vehicles on the Grid and for removal of those that will not start. Additionally, he ensures that the team provides reports on any incidents occurring in the Pit Lane."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.5",
+      "cap": 3,
+      "tieu_de": "Grid Marshal",
+      "text": "Role The Grid Marshal will report to Race Control, or to the Starter or Post Chief as the case may be. The number of Grid Marshals and their location will be dictated by the number of vehicles in a particular race. The Grid Marshal arranges the correct starting order for the vehicles on the grid and their safe departure either by the signal to start the formation lap, the start of race, or by assisting with the removal of vehicles that will not start due to mechanical failure. Duties To maintain grid/start line area safety and discipline at all times. To obtain all the necessary information to perform the role, including the order of track activities and grid sheets for the races with which they will be dealing. To position the vehicles on the grid in a safe manner and in their allotted position. To ensure that drivers are aware of where they should stop following a formation lap. If at all possible, this should be done from the pit wall. To assist with the removal from the grid of any vehicle that may present a hazard or obstruction due to mechanical failure. To always ensure the safety of themselves and their fellow Marshals."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.6",
+      "cap": 3,
+      "tieu_de": "Pit Lane Marshal",
+      "text": "Role The Pit Lane Marshals will report to the Chief Marshal or the Chief Pit Lane Marshal and are located at various points along the Pit Lane. The Pit Lane Marshal ensures as far as possible that drivers have a safe passageway through the Pit Lane, that team members have a safe environment in which to work and that all competitors comply with the regulations pertaining to their actions in the Pit Lane. Duties To maintain Pit Lane area safety and discipline at all times. To obtain all the necessary information to perform the role including specific Pit Lane regulations for that particular race. To immediately report any infringement of the Regulations by competitors or crew members to the Chief Pit Lane Marshal or another nominated Official. To always ensure the safety of themselves and their fellow Marshals. Start and Finish Lane (gantry)"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.7",
+      "cap": 3,
+      "tieu_de": "Chief Starter/Finisher Read also: Permanent Starter or Chief Flag Starter",
+      "text": "Role The Chief Starter conducts start and finish procedures for each competition in accordance with regulations. He communicates with the driver of a competing vehicle, by means of appropriate coloured flags and/or equivalent electronic devices. Duties To be in communication with Race Control at all times. To implement the correct Start/Finish procedures through the display of light panels, appropriate boards and/or displaying the chequered flag, at the control line if in a different location. To communicate Race Control instructions to competitors by the display of flags and boards. To monitor the race and continuously identify competitor positions, including the leader, and monitor the number of laps remaining. To wear appropriate personal protection clothing. Post or Sector marshals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.8",
+      "cap": 3,
+      "tieu_de": "Sector Marshal",
+      "text": "Role The Post/Sector Chief/Marshal manages and controls sections of the circuit and special stage at all times, including critically during racing incidents, ensuring that Officials remain diligent to assigned duties in a safe environment. The Post/Sector Chief reports to the Chief Marshal before the race but may report to the Clerk of the Course during the Competition. The Post/Sector Chief also coordinates track or stage clearance operations in the assigned sector along with personnel from other teams that may be involved in the management of an incident. The Post/Sector Chief/Marshal manages the competition area (Stage Commander) or assigned sector (Sector Marshal), by ensuring the diligence, discipline, health, safety and wellbeing of all Volunteer Officials, competitors and spectators. Duties To provide effective briefings to all area/sector personnel. To manage all available equipment and human resources in the area/sector. In the event of an incident, to keep Race Control informed whilst observing and managing the safe co-ordination of Officials attending the incident, and thereafter to manage the return of the competition surface to a satisfactory condition after an incident as quickly as possible."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.9",
+      "cap": 3,
+      "tieu_de": "Post Chief Read also: Deputy Post Chief, or equivalent role",
+      "text": "Role The Post Chief reports to the Clerk of the Course for managing the team of marshals within a designated part of the competition route, and for performing defined safety operations in accordance with established procedures. Duties To ensure his own safety and oversee the team’s personal safety and welfare at all times. To ensure the post is fully operational in accordance with the competition timetable. To ensure the post has all the necessary equipment and supplies prior to the competition . To oversee the fulfilment of the roles of track marshals during the competition . To manage all activities within his area of operation. To ensure the post has working communication links with Race Control. To ensure appropriate and safe placement of personnel. To take control of incident management within his area of operation. To handle reporting and documentation on post. To monitor driver infringements, track condition and status, and report such incidents to Race Control. To prevent access of any unauthorised personnel within the post area. To wear appropriate personal protection clothing. Each main post shall be placed under the responsibility of a Post Chief (the observer) and his deputy, both recognised fit for their office after a special examination under ASN control. They should have at their disposal persons who have received basic training in the duties of a marshal post. The Post Chief or his deputy should maintain verbal communication with Race Control."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.10",
+      "cap": 3,
+      "tieu_de": "Radio Marshal Read also: Radio Official, Radio Controller, Radio Point Marshal, or equivalent role",
+      "text": "Role The Radio Controller or Radio Official is responsible for radio communications between the post or sector under his supervision and Race or Rally Control . Duties Radio Controller. Signalling Marshals (Flags/Panels/Lights)"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_11",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.11",
+      "cap": 3,
+      "tieu_de": "Flag Marshal",
+      "text": "Role Reporting to a Post Chief, Flag Marshals are assigned to Marshalling posts around the circuit to use appropriate flags to communicate track conditions and race regulations to vehicles on the track. At certain tracks, light signals may be used to supplement the flag signals. The Flag Marshal instructs, directs or communicates with the driver of a competing vehicle, by means of appropriate coloured flags (and/or equivalent electronic devices). Duties To ensure his own safety and oversee the safety of his fellow Marshals at all times. To have a clear understanding of the rules and regulations relating to the role. To react in a timely manner to track incidents and conditions with the appropriate signal. To react in a timely manner to directions from the Post Chief. Flag marshals are specifically entrusted with flag signalling (see Appendix H). They may also be track or road marshals."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_14_12",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 14.12",
+      "cap": 3,
+      "tieu_de": "Light Panel Marshal",
+      "text": "Role The Light Panel Marshal is responsible for communicating messages to drivers, within designated parts of the circuit, by operating digital flags, when required and in accordance with established procedures. Duties To ensure his own safety and oversee the safety of his fellow marshals’ at all times. To implement understanding of the rules and regulations related to flagging and his correct working position in relation to the preceding and following post. To react immediately to track incidents and conditions with the appropriate digital light signal. To react in a timely manner to directions from the Post Chief. To attend any mandatory briefings regarding light panel operations. To wear appropriate personal protection clothing."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_15",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 15",
+      "cap": 2,
+      "tieu_de": "FIRE FIGHTING",
+      "text": "Fire intervention"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_15_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 15.1",
+      "cap": 3,
+      "tieu_de": "Chief Fire Marshal",
+      "text": "Role The Chief Fire Marshal is responsible for the planning and allocation of firefighting assets for the competition, along with conducting risk assessment of fire hazards. He supervises firefighting operations, if any, to ensure safety and rescue of people and/or property on site. Duties To be in permanent contact with Race Control and marshal posts, coordinating all firefighting forces to prevent fires and eliminate propagation of fires."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_15_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 15.2",
+      "cap": 3,
+      "tieu_de": "Fire Marshal Read also: Firefighter Marshal, or equivalent role",
+      "text": "Role The Fire Marshal is a Marshal trained to fight fires at all competitions on roads and on racetracks under the orders of Race or Rally Control. The Fire Marshal’s role is to prevent fires and remove fire hazards by eliminating all possible means of starting and propagating a fire, and by fighting fires if they do break out, in order to ensure the safety of the competitors and any other people on the site, and rescuing them if necessary. Duties To regularly attend fire training. To have a good knowledge and understanding of the safety rules, intervention techniques and types of firefighting assets available at the competition . To request the intervention of professional firefighters if required."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_16",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 16",
+      "cap": 2,
+      "tieu_de": "RECOVERY",
+      "text": "Vehicle recovery"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_16_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 16.1",
+      "cap": 3,
+      "tieu_de": "Recovery Chief Read also: Chief Vehicle Recovery (CVR)",
+      "text": "Role The Recovery Chief is responsible for the recovery of any type of vehicle from the road or racetrack. The Recovery Chief manages and directs recovery operations at the scene of an incident (in cooperation with the Rescue Chief where appropriate) to ensure safe and controlled recovery of damaged or broken-down vehicles using appropriate technical equipment and in compliance with recovery plans developed for the competition. Duties To attend regular training and refresher courses in accordance with ASN/IA requirements. To have a good knowledge and understanding of the safety rules, recovery techniques and types of recovery equipment available. To report to Race Control on the progress/outcome of the recovery. To have an awareness of the type of competing vehicle present at the competition and the appropriate techniques to be employed in its recovery, including an awareness of the environment and surroundings in which the competition is operating."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_16_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 16.2",
+      "cap": 3,
+      "tieu_de": "Vehicle Recovery Marshal",
+      "text": "Role The Vehicle Recovery Marshal conducts competition vehicle recovery operations to ensure safe and controlled recovery of damaged or broken-down vehicles using appropriate technical equipment, in compliance with recovery plans developed for the competition. Duties To ensure his own safety and oversee the safety of his fellow marshals at all times. To have good knowledge and understanding of different types of competition vehicles. To have practical experience of operating different types of recovery and lifting equipment. To follow the instructions of the Chief of vehicle recovery and perform the assigned tasks using available technical and human resources on location. To have an awareness of the environment and surroundings in which the recovery is conducted. To wear appropriate personal protection clothing. Intervention Marshals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_16_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 16.3",
+      "cap": 3,
+      "tieu_de": "Intervention Marshal",
+      "text": "Role The Intervention Marshal is responsible for initial intervention in case of an incident, providing trackside support, which includes always keeping the track clear of debris, as well as vehicle recovery assistance, when required, in accordance with the established procedures. Duties To ensure his own safety and oversee the safety of his fellow marshals at all times . To make an initial assessment of driver and marshals’ safety in case of an incident. To have a clear understanding of intervention rules and procedures, such as track clearance and debris collection, basic firefighting and vehicle recovery. To react in a timely manner to instructions and to communicate efficiently by radio or appropriate hand signals. To wear appropriate personal protection clothing. Other Circuit Marshals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_16_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 16.4",
+      "cap": 3,
+      "tieu_de": "Boundary Rider",
+      "text": "Role The Boundary Rider ensures prompt and safe delivery of an uninjured driver from a retirement scene to the paddock, following instructions from Race Control. When on standby, he may also conduct minor logistical duties. Duties To be familiar with the circuit, service roads and his vehicle, and ensure access to all areas of potential deployment. To be prepared at any moment for deployment by Race Control to collect uninjured drivers from the vehicle and transport them to the paddock. To be aware of the venue and service road traffic, to obey the speed limit and drive safely and responsibly. To be on standby for any deployment from Race Control to conduct minor logistical duties, deliveries or collection of documentation and/or equipment. To wear appropriate personal protection clothing."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_16_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 16.5",
+      "cap": 3,
+      "tieu_de": "Chief of Marshal Logistics/Welfare",
+      "text": "Role The Chief of Marshal Logistics and Welfare manages the team responsible for the logistics and welfare of all competition officials. Duties To anticipate all event personnel needs before the competition, and ensure that adequate equipment, supplies and resources are available to meet them. To respond promptly to officials’ needs and minimise the need to pass on questions regarding logistical matters to Race Control. To always remain in contact with relevant officials in Race Control. To manage and coordinate the work of the welfare team to ensure access and equal coverage across the venue. To ensure timely distribution of appropriate documentation, supplies and/or equipment."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_16_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 16.6",
+      "cap": 3,
+      "tieu_de": "Circuit maintenance",
+      "text": "Role Circuit maintenance personalle Vehicles, equipment and personnel for the repair of damaged barriers, surfaces and structures during the competition. Duties To be on alert and at the orders of the Clerk of the Course, to intervene in case of circuit damage preventing the running of the races."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_17",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 17",
+      "cap": 2,
+      "tieu_de": "CIRCUIT COMPETITION SAFETY NEUTRALISATION",
+      "text": "Safety car"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_17_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 17.1",
+      "cap": 3,
+      "tieu_de": "Safety Car Driver Read also: FIA Safety Car Driver",
+      "text": "Role The Safety Car Driver operates the safety car, dispatched by the Race Director or Clerk of the Course, to neutralise a race, start a race in exceptional conditions, pace a rolling start or resume a suspended race. Duties To be on standby/alert at a predetermined location. To be fully aware of race activities, and prepared to enter the track immediately, when deployed by Race Control, driving within his capabilities and that of the vehicle. To lead competition vehicles at a speed agreed with the Race Director, if appointed, or the Clerk of the Course. To wear appropriate personal protection clothing."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_17_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 17.2",
+      "cap": 3,
+      "tieu_de": "Safety Car Observer/Communicator",
+      "text": "Role The Safety Car Observer or Communicator is responsible for radio communication with Race Control. He communicates with competitors through light signalling when the Safety Car is dispatched to neutralise a race, start a race in exceptional conditions, pace a rolling start or resume a suspended race. Duties To be fully aware of race activities and anticipate Safety Car deployment by Race Control. To perform all communications from the Safety Car to/from Race Control and instruct the Safety Car driver accordingly. To observe and communicate the track condition and status to Race Control during a Safety Car deployment. To assist with the identification of the leader and other cars during a Safety Car deployment. To operate the car’s signalling lights and give signals, where required. To wear appropriate personal protection clothing. Digital neutralisation"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_17_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 17.3",
+      "cap": 3,
+      "tieu_de": "Digital neutralisation and competitors communications",
+      "text": "Role Official/Technician, to oversee digital neutralisations (VSC, FCY, etc.) and competitors/drivers communications. Duties To properly operate all digital systems provided to control the competition and safety operations communications. ROAD COMPETITION MANAGEMENT From the article below onwards, until stated otherwise, this refers to roles and duties of Officials in Road Competitions."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_18",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 18",
+      "cap": 2,
+      "tieu_de": "ROAD MARSHALS",
+      "text": "Marshals' coordination"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_18_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 18.1",
+      "cap": 3,
+      "tieu_de": "Chief Marshal /Post Chief",
+      "text": "Role The Chief Marshal is the most senior Marshal present at a competition . He reports, or answers, directly to the Clerk of the Course on all Marshalling matters before, during and after the competition . He will have appropriate and relevant experience in all Marshalling roles for the specific type of competition to which he is appointed. The Chief Marshal manages the securing, allocation and deployment of Marshals and equipment at the competition in compliance with the regulatory requirements, to maintain the required level of safety cover. Duties Please refer to the International Sporting Code – Article 11.15. To liaise directly with the Clerk of the Course regarding all marshalling matters. To act as the main point of contact for the Chiefs of all other delegated specialist marshalling teams and brief all Marshals as to their duties, roles and responsibilities before and during the competition. To ensure the safety and welfare of himself and his fellow Marshals at all times. To arrange the provision of the required equipment at each post or control. To keep Rally Control fully informed of all sporting- and safety- related incidents that might occur in areas covered by any of his Marshalling teams. To complete or verify assessments on the competence of individual Marshals where required. The Chief Marshal should ensure that there are sufficient marshals available to cover the competition and stage start areas, as per the Safety Dossier, and that they have the correct paperwork and suitable control boards and equipment. Where practicable the Chief Marshal should complete the route in full, as laid down in the road book or any other official route information. On arrival at each control the Chief Marshal should lead by example and always wear an official tabard or competition clothing and/or identification. He should ensure that every marshal at each post he visits has a clear and concise understanding of what duties they are expected to perform and that all stage personnel are wearing tabards. To ensure that all Safety requirements set out in Appendix H are implemented. Stage Marshals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_18_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 18.2",
+      "cap": 3,
+      "tieu_de": "Stage Commander Read also: Special Stage Commander, Special Stage Deputy Commander",
+      "text": "Role The Stage Commander manages and controls the stage at all times, including incidents, ensuring that Officials remain diligent to their assigned duties in a safe environment. The Stage Commander reports to the Clerk of the Course and also coordinates the stage clearance operations with his radio points and marshals that may be involved in the management of an incident. The Stage Commander manages the special stage at all times, by ensuring the diligence, discipline, health, safety and well-being of all Volunteer Officials, competitors and spectators. Duties To provide effective briefings to all stage personnel. To manage all available equipment and human resources to run the stage. In the event of an incident, to keep Rally Control informed whilst observing and managing the safe co-ordination of Officials attending the incident, and thereafter to manage the return of the competition to a satisfactory condition after an incident as quickly as possible. The Stage Commander should have full knowledge of the special stage(s) assigned to him, be part of the stage safety plan creation and implementation including set up diagrams, spectator management and areas. At any moment, it is the Stage Commander's responsibility to ensure that the stage run according to the current FIA safety measures. He must also ensure that marshals have received a briefing on their duties from either him or the relevant official. The Deputy Stage Commander needs to have the ability to step in and deputise for the stage commander in the event of an incident. The Stage Commander, or delegated person, must ensure that each crew is safely equipped (i.e. with helmets, FHR and belts tightened, etc.) If the crew does not comply with the safety regulations, the Stage Commander or delegated person shall enter a new time on the timecard and prevent the crew from starting the stage until they comply with the safety recommendations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_18_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 18.3",
+      "cap": 3,
+      "text": "Road Marshal Read also: Stage Marshal, Special Stage Marshal, Route Marshal, Spectator Marshal, or equivalent role Role The role of Road Marshals is to ensure that competitions can run safely and unimpeded by any obstruction on the special stage and that competitors and Officials can participate in the safest possible environment. The Road Marshal assists the safe passage of competing vehicles and controls any other individuals in his immediate area of jurisdiction, reporting to the stage commander. All marshals need to receive a briefing before the competition in relation to any safetyspecific matters. This can be done by either the Clerk of the Course, the Chief Safety Officer or the Stage Commander, and through either a physical meeting, via video presentation or online meeting or email or any other reasonable means of direct communication. A briefing from the Stage Commander or their nominated representative must take place as marshals arrive at the special stage. In certain situations, this may be done prior to the competition by telephone with known and experienced team leaders, but it must take place. Duties Rally Marshals are stationed at various points within the rally special stage, as per the safety plan, with responsibility for the safety of competitors and control of spectators and/or media personnel that may be posing a safety risk. They record the passage of competitor and safety cars and may be in radio contact with the Stage Commander and/or Rally Control. To ensure his own safety and the safety of others in his team before, during and after any incident – to advise members of the public and media appropriately where necessary. To secure and report any incident first before approaching the vehicle. To safely remove debris, vehicles and other obstructions caused by incidents or mechanical malfunctions, to ensure the safe continuation of activities for other competitors. To safely reduce and remove the risk of fire from all incidents – using fire-fighting equipment if provided. After incidents, to assist drivers – once outside their vehicles – to a place of safety. To request intervention from trained Rescue and Medical personnel if necessary and to assist them as required in their work. To prevent any unauthorised person encroaching on or entering areas that have been defined as prohibited areas. To not leave their assigned post unattended. For further details, please refer to the International Sporting Code – Article 11.15."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_18_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 18.4",
+      "cap": 3,
+      "tieu_de": "Radio Marshals Read also: Radio Official, Radio Controller, Radio Point Marshal, or equivalent role",
+      "text": "Role The Radio Controller or Radio official is responsible for radio communications between the post or sector under his supervision and Rally control. Duties Radio Controller. The ‘ears’ of Rally Control. The controller keeps detailed notes from the moment he starts communicating with each special stage until the sweeper car has cleared the stage at the end of that run. He is also the person who delivers the instructions from Rally Control to each special stage."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_19",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V 19",
+      "cap": 2,
+      "tieu_de": "ROAD COMPETITION SAFETY",
+      "text": "Safety"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_19_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 19.1",
+      "cap": 3,
+      "tieu_de": "Special Stage Safety Officer",
+      "text": "Role Each special stage should have a Special Stage Safety Officer (SSO) as well as a Deputy Stage Commander. Each special stage will have a safety officer who will assist the Chief Safety Officer (App. H 5.2.5). The Special Stage Safety Officer should have a complete understanding of the safety plan as it relates to his special stage. He should also have complete knowledge of the personnel and equipment available on his stage. Duties He will travel from the start of the special stage with one of the first official cars to give a final check on the stage set-up. The Special Stage Safety Officer will take up the senior role at the end of the special stage after carrying out this full stage check. The Special Stage Safety Officer ensures that the special stage is inspected and certified in conformity with the safety plan prior to the passage of the zero car."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_19_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 19.2",
+      "cap": 3,
+      "tieu_de": "Equipment Officer/Stage Safety Officer",
+      "text": "Role The Equipment Officer, if used, or Stage Safety Officer, is responsible either for ensuring that the stage is set up in a condition ready to run or for ensuring that the Stage Commander has the correct equipment required for each location and timing point. If the former, no alterations should be required to anything on the special stage after it has been checked by the Equipment Officer. Duties Not all competitions have an Equipment Officer at the front of the field, but those that do should take the following into consideration: The Equipment Officer should run through the stage approximately 90 minutes before the due time of the first car. Should the competition be delayed, there is no need to re-schedule the timing of the Equipment Officer. He should have an in-depth knowledge of the complete route (both stage and road sections) and as far as reasonably practicable, should know all the permutations of the special stages being used. The Equipment Officer should be driven round the route by a competent person, thus allowing him to concentrate on the stage furniture etc. and ensure that it is all set up as per the setup book from which he is working. He should carry as a minimum a complete set of stage start and finish boards, along with barrier tape, stakes, mallet, arrows, a staple gun and staples. He should also have a direct means of contact with the Chief Timekeeper, Chief Marshal, Rally Control and the Clerk of the Course. Wherever possible he should inform Rally Control that he is about to enter the stage and ensure that the radio controller knows when he has exited the stage. As with all Safety Cars it is essential that he maintains the “if you see it, you sort it” attitude to any problems which he may encounter. When the Equipment Officer has passed through all stages, he should remain in a location central to the competition, to co-ordinate any equipment requirements that may arise."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_19_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V 19.3",
+      "cap": 3,
+      "tieu_de": "Spectator Safety Officer",
+      "text": "Role The Spectator Safety Officer should contribute to the safety plan, particularly the sections on spectator safety and spectator access for each stage. The role of the Spectator Safety Officer is to ensure that spectators can participate the competition in the safest possible environment and not endanger themselves or the competitors or the running of the competition, reporting to a Senior or Chief Marshal in case of incidents regarding spectators. Duties On a competition the Spectator Safety Officer will travel through the stages to an agreed schedule prior to each special stage going ‘live’, to identify and deal with any issues that may arise. The role of the Spectator Safety Officer may also be carried out by the Chief Safety Officer or Deputy Clerk of the Course. To advise spectators of the approach of a vehicle, whether that is an official car, a safety car or a competitor, by using a whistle. To advise spectators, exactly 30 minutes before the First Car is Due (FCD), that there is to be no further movement on the special stage/ closed road. To ensure that spectators stay in the designated areas and spectator zones and ensure a controlled crossing of the special stage (designated crossings) where necessary. To advise members of the public and media appropriately where necessary. To prevent any unauthorised person from encroaching on or entering areas that have been defined as prohibited areas. To not leave their assigned post unattended."
+    },
+    {
+      "id": "muc_phuluc_ISC_V_Suppl1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-V Suppl1",
+      "cap": 2,
+      "tieu_de": "REGULATIONS OF THE FIA ANNUAL AWARDS FOR VOLUNTEERS AND OFFICIALS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_Suppl1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V Suppl1.1",
+      "cap": 3,
+      "text": "Each year, the FIA will award nine Officials around the world who have performed in an outstanding manner that year and /or deserve recognition for their dedicated action throughout the years. These awards are:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_1_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.1.a",
+      "cap": 4,
+      "text": "These awards are: FIA award for the “OUTSTANDING OFFICIAL OF THE YEAR” This award will be presented during the FIA Prize-Giving Ceremony. This award will be presented to an Official who – during the year – has carried out an exceptional or brave action or has been responsible for a singular performance, in any kind of motor sport competition, whether national or international.",
+      "cau_dan": "These awards are:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_1_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.1.b",
+      "cap": 4,
+      "text": "Eight FIA Yearly Volunteer and Official Awards: 1 Senior Official (Steward, Clerk of the Course) 1 Scrutineer, 2 Marshals (2 awards), 2 Other Officials (2 awards) such as: Secretary of the Meeting, Doctors, Paramedics, Fire Marshals, Timekeepers, etc. 1 Team of Officials. This can be all Officials, or a group of Officials of the same kind, on a given competition (e.g. all Officials or a group of scrutineers, track or road marshals, timekeepers, medical team, etc.). 1 Lifetime Achievement. This award will pay tribute to an exceptionally long and dedicated career as an Official in motor sport. Each of these prizes will be awarded during the Prize-Giving Ceremony of the ASN of the winning Official(s) concerned. These awards will be presented to Officials who – during the year – have been outstanding in performing their specific duties whilst officiating in any kind of motor sport competition, whether national or international, and whether or not these competitions are part of an FIA Championship or FIA International Series. These eight awards will be provided by the FIA and sent to the relevant ASNs before the dates of their respective Prize-Giving ceremonies."
+    },
+    {
+      "id": "khoan_phuluc_ISC_V_Suppl1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-V Suppl1.2",
+      "cap": 3,
+      "tieu_de": "Method of nominating the winners",
+      "text": "Each year, each ASN has the right to nominate one candidate for any or all of the eight awards for the “Best (…) of the Year”. The nomination of each candidate/team must be submitted, via the dedicated online platform, by the ASN to the FIA Volunteers and Officials Commission, with a full description and merits of the candidate. The nomination form must reach the FIA within the required deadline. There will be an Awards Committee, composed of:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_2_a",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.2.a",
+      "cap": 4,
+      "text": "There will be an Awards Committee, composed of: the President of the Volunteers and Officials Commission,",
+      "cau_dan": "There will be an Awards Committee, composed of:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_2_b",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.2.b",
+      "cap": 4,
+      "text": "There will be an Awards Committee, composed of: the Vice-President of the Volunteers and Officials Commission (if any),",
+      "cau_dan": "There will be an Awards Committee, composed of:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_2_c",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.2.c",
+      "cap": 4,
+      "text": "There will be an Awards Committee, composed of: a Representative of the FIA Officials Department",
+      "cau_dan": "There will be an Awards Committee, composed of:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_2_d",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.2.d",
+      "cap": 4,
+      "text": "There will be an Awards Committee, composed of: the FIA Marshals Ambassador, and",
+      "cau_dan": "There will be an Awards Committee, composed of:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_V_Suppl1_2_e",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-V Suppl1.2.e",
+      "cap": 4,
+      "text": "There will be an Awards Committee, composed of: the Secretary of the Volunteers and Officials Commission. The Awards Committee will decide the winners of each of the awards before the end of November of each year. The winner of the “Outstanding Official of the Year” will be invited to the FIA Prize-Giving Ceremony. The eight awards for the winners of “Best (…) of the Year” will be sent to their respective ASNs for presentation.",
+      "cau_dan": "There will be an Awards Committee, composed of:"
+    }
+  ]
+}

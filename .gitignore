@@ -1,0 +1,21 @@
+@"
+# Bảo mật
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Backup & scratch files
+backup_old_dataset/
+backup_v1_working/
+scratch_*.py
+
+# Optional: bỏ comment nếu không muốn đẩy các file dữ liệu nặng lên Git
+# embeddings_bgem3.npy
+# embeddings_multilingual.npy
+# enriched_chunks_for_embedding.json
+# enriched_chunks_for_embedding.jsonl
+# dataset/neo4j_networkx_snapshot.pkl
+"@ | Out-File -FilePath .gitignore -Encoding utf8

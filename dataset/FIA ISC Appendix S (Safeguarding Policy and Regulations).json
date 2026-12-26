@@ -1,0 +1,321 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_S",
+      "loai": "PhuLuc",
+      "ma": "ISC App.S",
+      "cap": 1,
+      "tieu_de": "Safeguarding Policy and Regulations",
+      "text": "APPENDIX S TO THE INTERNATIONAL SPORTING CODE Safeguarding Policy and Regulations"
+    },
+    {
+      "id": "muc_phuluc_ISC_S_Intro",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-S Intro",
+      "cap": 2,
+      "tieu_de": "Preamble",
+      "text": "In the world of sport, the safety and well-being of all participants is of paramount importance. As the world governing body of motorsport, the Fédération Internationale de l'Automobile (FIA), recognises the fundamental right of every individual to compete, work, and thrive in an environment free from abuse and harassment. By establishing clear guidelines, procedures, and support mechanisms, this policy (hereinafter referred to as the “Safeguarding Policy”) endeavours to create an environment where individuals are empowered to speak up, seek assistance, and act against any instances of abuse, harassment, or exploitation. Safeguarding aims to promote the well-being and safety of all individuals involved in sports activities, especially children and vulnerable adults, fostering an environment in which everyone can engage with confidence and peace of mind. For the avoidance of doubt, the Safeguarding Policy shall not replace, affect or alter the FIA’s ability to pursue appropriate disciplinary action against an individual under the terms of any employment, consultancy contract or under the provisions of the FIA Code of Ethics or any other enforceable FIA regulations. The FIA shall be entitled, at its absolute discretion, to elect to pursue contractual and/or disciplinary action against such individual pursuant to the applicable contract or regulations. The meaning of all Capitalised terms used in this Safeguarding Policy are set out in Section 3."
+    },
+    {
+      "id": "muc_phuluc_ISC_S_Sec1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-S Sec1",
+      "cap": 2,
+      "tieu_de": "SAFEGUARDING POLICY"
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec1.1",
+      "cap": 3,
+      "tieu_de": "PRINCIPLES",
+      "text": "The Safeguarding Policy is founded on the following key principles already enshrined in the FIA regulations as published on the FIA website: - Welfare of the individual: The safety and well-being of all individuals, especially children and vulnerable adults, is the primary concern. - Equality and Inclusion: Every person, regardless of age, gender, race, disability, sexual orientation, religion, or socioeconomic status, has the right to participate in motorsport activities in a safe and supportive environment. - Accountability: All participants in motorsport have a responsibility to act in the best interest of those at risk. - Confidentiality: Information concerning safeguarding issues will be treated with the utmost confidentiality and shared only with those who need to know to protect the individual."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec1.2",
+      "cap": 3,
+      "tieu_de": "SCOPE",
+      "text": "This Safeguarding Policy shall apply to all Covered Persons during Covered Events. Each Covered Person shall be aware of the Safeguarding Policy and is deemed to have agreed to be bound by the Safeguarding Policy, as a condition of their participation in the Covered Events. Prohibited Conducts under this Safeguarding Policy may also constitute a criminal offence and/or a breach of other applicable laws and regulations, including other FIA regulations. Covered Persons must always comply with all applicable laws and regulations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec1_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec1.3",
+      "cap": 3,
+      "tieu_de": "ASNS",
+      "text": "All ASNs are encouraged to introduce their own accessible and understanding safeguarding policy in accordance with: a) Their applicable laws; b) this Safeguarding Policy; c) The ASNs Safeguarding Hub. The ASNs’ safeguarding policies shall cover (i) all the Competitions which do not qualify as Covered Events and which take place within their jurisdiction, such as International Competitions and National Competitions and (ii) any incident occurring within the framework of motorsport in their country. ASNs shall inform the FIA of any allegations and sanctions relating to safeguarding under their jurisdiction as soon as practicable."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec1_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec1.4",
+      "cap": 3,
+      "tieu_de": "IMPLEMENTATION",
+      "text": "To effectively implement this Safeguarding Policy, the FIA will ensure that all Covered Persons are informed about the Safeguarding Policy, reporting means and investigation procedures through training sessions, informational materials, and regular communication."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec1_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec1.5",
+      "cap": 3,
+      "tieu_de": "ENTRY INTO FORCE",
+      "text": "With respect to the Covered Events, the Safeguarding Policy will take effect immediately upon its adoption and publication on the FIA Website. For the other events referred to in Article 3 of the Safeguarding Policy, the entry into effect is on 1st January 2026."
+    },
+    {
+      "id": "muc_phuluc_ISC_S_Sec2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-S Sec2",
+      "cap": 2,
+      "tieu_de": "SAFEGUARDING RULES"
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.1",
+      "cap": 3,
+      "tieu_de": "BREACH OF THE SAFEGUARDING POLICY",
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.1",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Psychological abuse;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.2",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Physical abuse;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.3",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Sexual harassment;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.4",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Sexual abuse;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.5",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Neglect;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.6",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Engaging, or attempting or threatening to engage, in conduct that directly harms the physical and/or mental welfare and/or safety of a Covered Person;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.7",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Posing a risk of harm to the physical and/or mental welfare and/or safety of a Covered Person;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.8",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Complicity by assisting, encouraging, aiding, abetting, conspiring to engage in or concealing any violation of the Safeguarding Policy;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.9",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Retaliation in relation to actions, investigations or proceedings pursuant to the Safeguarding Policy;",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_1_10",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.1.10",
+      "cap": 4,
+      "text": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy: Failure to cooperate in relation to actions, investigation, or proceedings pursuant to the Safeguarding Policy.",
+      "cau_dan": "The following Prohibited Conducts constitute a breach of the Safeguarding Policy:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.2",
+      "cap": 3,
+      "tieu_de": "REPORTING"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.2.1",
+      "cap": 4,
+      "tieu_de": "Content of the report",
+      "text": "Any alleged safeguarding incident involving a Covered Person should be reported as soon as reasonably possible. Reports may be made through the FIA Ethics and Compliance Hotline or any available FIA Safeguarding Emergency Channels. All reports should include the following information: - The name, title, address and contact details of the claimant; - The name and surname of the Covered Person alleged to have committed Prohibited Conduct; - The name and surname of the alleged victim/s; - The type(s) of alleged Prohibited Conduct; - A complete factual description of the alleged Prohibited Conduct, including date(s) and location(s) of the Prohibited Conduct; - Any evidence in the claimant’s possession supporting the allegation that Prohibited Conduct occurred."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_S_Sec2_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-S Sec2.2.2",
+      "cap": 4,
+      "tieu_de": "Anonymous reporting",
+      "text": "Reporting under the Safeguarding Policy may be anonymous, meaning that the FIA will not know the identity of the individual submitting the report. However, an anonymous report may limit the FIA’s ability to investigate and address the allegations made in a report."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.3",
+      "cap": 3,
+      "tieu_de": "INVESTIGATION",
+      "text": "Upon receiving a report, the FIA will conduct a preliminary assessment to determine if the allegation(s) falls within the scope of the Safeguarding Policy. If it does, the allegation(s) will be investigated by the FIA Legal Office in conjunction with the FIA Compliance Officer. The FIA may also choose to refer the matter to appropriate authorities, such as local agencies or authorities. In this situation, the FIA will determine whether to suspend the FIA investigation or to proceed. The victim, as well as relevant persons/law enforcement authorities (if appropriate and/or when required by law), may be notified that the FIA is investigating. All parties involved (claimant, victim, accused Covered Person, and witness(es)) will have an opportunity to submit any relevant information and evidence, unless prohibited by any ongoing police or other agency’s investigation. The FIA may also reach out to other Covered Persons (or their legal guardians if they are minors) with whom the accused Covered Person may have had contact."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.4",
+      "cap": 3,
+      "tieu_de": "METHODS OF RESOLUTION",
+      "text": "After the investigation, based on the information gathered, the FIA will determine whether: - The case shall be closed, due to a false report, insufficient evidence, or other factors. - The case shall be passed to other relevant authorities, such as local agency or authorities. - The case shall be brought before the FIA International Tribunal. Any case referred to the FIA International Tribunal (IT) pursuant to the Safeguarding Policy will be dealt with according to the provisions of the JDR. Any decision of the IT may be appealed pursuant to Article 6.8 of the Judicial and Disciplinary Rules."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.5",
+      "cap": 3,
+      "tieu_de": "PROVISIONAL MEASURES",
+      "text": "Provisional measures may be imposed pursuant to Article 7 of the JDR."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.6",
+      "cap": 3,
+      "tieu_de": "CONFIDENTIALITY",
+      "text": "All information shared within the scope of the Safeguarding Policy is considered highly sensitive and will be treated with the utmost care and discretion. However, confidentiality may be breached under certain circumstances, including but not limited to: - Legal Obligations: When the FIA is required by law to disclose certain information, particularly in cases involving significant risk of harm to individuals. - Need-to-Know Basis: Information may be shared with designated persons or authorities solely on a need-to-know basis to ensure the safety and wellbeing of individuals involved."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.7",
+      "cap": 3,
+      "tieu_de": "SANCTIONS",
+      "text": "The IT shall impose any sanction as provided under the ISC and the JDR (Article 5.2.2). When imposing sanctions, the IT shall consider the principle of proportionality, as mentioned under article 5.2.2 of the JDR. All sanctions rendered by the IT in relation to the Safeguarding Policy shall be recognised and enforced by ASNs."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.8",
+      "cap": 3,
+      "tieu_de": "STATUTE OF LIMITATIONS",
+      "text": "Any individual who has experienced or witnessed safeguarding concerns is encouraged to report such incidents promptly. The reporting period for initiating an investigation into alleged safeguarding violations shall be the one provided under Article 12.1.2 of the ISC."
+    },
+    {
+      "id": "khoan_phuluc_ISC_S_Sec2_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-S Sec2.9",
+      "cap": 3,
+      "tieu_de": "INTERPRETATION",
+      "text": "The Safeguarding Policy is published in French and in English. In case of a difference of interpretation between the two texts, the English text takes precedence."
+    },
+    {
+      "id": "muc_phuluc_ISC_S_Sec3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-S Sec3",
+      "cap": 2,
+      "tieu_de": "DEFINITIONS",
+      "text": "Terms not defined in this document should be interpreted according to their meaning in the ISC."
+    },
+    {
+      "id": "dinhnghia_ISC_S_ASNsSafeguardingHub",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.ASNsSafeguardingHub",
+      "cap": 3,
+      "tieu_de": "ASNs Safeguarding Hub",
+      "text": "ASNs Safeguarding Hub: Virtual hub, hosted on the FIA website, providing ASNs with templates and guidelines to implement their own safeguarding policies."
+    },
+    {
+      "id": "dinhnghia_ISC_S_CoveredEvent",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.CoveredEvent",
+      "cap": 3,
+      "tieu_de": "Covered Event",
+      "text": "Covered Event: FIA World Championships, the FIA Motorsport Games, and any FIA-sanctioned or organised meetings (i.e., FIA Conference Week, FIA Congress, FIA Prize-giving Ceremony, etc.)."
+    },
+    {
+      "id": "dinhnghia_ISC_S_CoveredPerson",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.CoveredPerson",
+      "cap": 3,
+      "tieu_de": "Covered Person",
+      "text": "Covered Person: Any natural person(s) who participates in, assists in, is involved in a Covered Event, which includes any natural person(s) belonging to one of the following categories: a) Driver, meaning any driver or passenger (including navigator and co-driver), as defined in Article ‘Definitions’ of the ISC, who participates in Competitions; b) Driver Support personnel, meaning any coach, trainer, manager, agent, engineer, mechanics, team staff, official, medical, paramedical personnel, parent or any other person working with, treating or assisting a driver participating in or preparing for a Competition; c) Official, as defined under Appendix V of the ISC; d) Staff member of the FIA or of any ASN, or of any member or affiliate organisation of any ASN (including any clubs, teams, associations or leagues); e) Member officials, meaning all members of the councils and/or executive bodies, committees and commissions who act, or are entitled to act, for or on behalf of the FIA or any ASN, or of any member or affiliate organisation of any ASN (including any clubs, teams, associations or leagues), including without limitation, staff, consultants, agents and advisors; f) Volunteers of the FIA or of any ASN, or of any member or affiliate organisation of any ASN (including any clubs, teams, associations or leagues); g) Any other person who is or has been accredited to attend or participate in Competitions."
+    },
+    {
+      "id": "dinhnghia_ISC_S_FIAEthicsAndComplianceHotline",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.FIAEthicsAndComplianceHotline",
+      "cap": 3,
+      "tieu_de": "FIA Ethics and Compliance Hotline",
+      "text": "FIA Ethics and Compliance Hotline: an online portal that is accessible to anybody wanting to report in a confidential manner concerns of misconduct raised in good faith."
+    },
+    {
+      "id": "dinhnghia_ISC_S_HarassmentAndAbuse",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.HarassmentAndAbuse",
+      "cap": 3,
+      "tieu_de": "Harassment and Abuse",
+      "text": "Harassment and Abuse: they can be expressed in five forms which may occur in combination or in isolation. These include i) psychological abuse, ii) physical abuse, iii) sexual harassment, iv) sexual abuse, and v) neglect. These forms of abuse are defined here as: i) Psychological abuse: means any unwelcome act including confinement, isolation, verbal assault, humiliation, intimidation, infantilisation, or any other treatment which may diminish the sense of identity, dignity, and selfworth. Hazing is a form of psychological abuse and refers to any activity expected of someone joining a group that humiliates, degrades, abuses, or endangers them, regardless of that person’s willingness to participate. ii) Physical abuse: means any deliberate and unwelcome act that causes physical trauma or injury. Such act can also consist of forced or inappropriate physical activity (e.g., age-, or physique inappropriate training loads; when injured or in pain), forced alcohol consumption, or forced doping practices. iii) Sexual harassment: means any unwanted and unwelcome conduct of a sexual nature, whether verbal, nonverbal or physical. Sexual harassment can take the form of sexual abuse. iv) Sexual abuse: means any conduct of a sexual nature, whether non-contact, contact or penetrative, where consent is coerced/manipulated or is not or cannot be given. v) Neglect: means the failure of a coach or another person with a duty of care towards the Covered Person to provide a minimum level of care to the Covered Person, which is causing harm, allowing harm to be caused, or creating an imminent danger of harm. Harassment and abuse can be based on any grounds including race, religion, colour, creed, ethnic origin, physical attributes, gender, sexual orientation, age disability, socio-economic status and athletic ability. It can include a one-off incident or a series of incidents. It may be in person or online. Bullying, hazing, grooming are other aspects of harassment or abuse and should be treated in the same way under the terms of this Policy. Harassment and abuse often result from an abuse of authority, meaning the improper use of a position of influence, power or authority by an individual against another person."
+    },
+    {
+      "id": "dinhnghia_ISC_S_ISC",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.ISC",
+      "cap": 3,
+      "tieu_de": "ISC",
+      "text": "ISC: means the International Sporting Code of the FIA."
+    },
+    {
+      "id": "dinhnghia_ISC_S_JDR",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.JDR",
+      "cap": 3,
+      "tieu_de": "JDR",
+      "text": "JDR: the FIA Judicial and Disciplinary Rules."
+    },
+    {
+      "id": "dinhnghia_ISC_S_ProhibitedConducts",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.ProhibitedConducts",
+      "cap": 3,
+      "tieu_de": "Prohibited Conducts",
+      "text": "Prohibited Conducts: conducts defined under Section 2 Article 1 of the Safeguarding Policy."
+    },
+    {
+      "id": "dinhnghia_ISC_S_FIASafeguardingEmergencyChannels",
+      "loai": "DinhNghia",
+      "ma": "ISC-S Def.FIASafeguardingEmergencyChannels",
+      "cap": 3,
+      "tieu_de": "FIA Safeguarding Emergency Channels",
+      "text": "FIA Safeguarding Emergency Channels: consist in different channels which are or will be implemented by the FIA such as phone line/s, email-address/es and/or report form/s, that any individual can use to make a report relating to a safeguarding concern. These channels may be changed from time to time."
+    }
+  ]
+}

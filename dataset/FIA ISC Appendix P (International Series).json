@@ -1,0 +1,293 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_P",
+      "loai": "PhuLuc",
+      "ma": "ISC App.P",
+      "cap": 1,
+      "tieu_de": "General Prescriptions Applicable to International Series",
+      "text": "APPENDIX P TO THE FIA INTERNATIONAL SPORTING CODE FIA General Prescriptions applicable to International Series New text = thus. Deleted text ="
+    },
+    {
+      "id": "muc_phuluc_ISC_P_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 1",
+      "cap": 2,
+      "tieu_de": "Application of the General Prescriptions",
+      "text": "All competitions of an International Series (the Series) shall comply with:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 1.1",
+      "cap": 3,
+      "text": "All competitions of an International Series (the Series) shall comply with: the International Sporting Code (the Code) and its Appendices, including the present General Prescriptions (the Prescriptions);",
+      "cau_dan": "All competitions of an International Series (the Series) shall comply with:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 1.2",
+      "cap": 3,
+      "text": "All competitions of an International Series (the Series) shall comply with: the sporting and technical regulations of the Series;",
+      "cau_dan": "All competitions of an International Series (the Series) shall comply with:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_1_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 1.3",
+      "cap": 3,
+      "text": "All competitions of an International Series (the Series) shall comply with: the relevant Sporting and Technical national regulations in effect in the country organizing the competition forming part of the Series concerned. In the event of differences between these various texts, the Code and its Appendices will take precedence. Only the FIA may grant waivers to the present Prescriptions and to the regulations mentioned above, other than the relevant Sporting and Technical national regulations, which may be modified by the ASN that requested approval of the Series (hereinafter “the Parent ASN”).",
+      "cau_dan": "All competitions of an International Series (the Series) shall comply with:"
+    },
+    {
+      "id": "muc_phuluc_ISC_P_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 2",
+      "cap": 2,
+      "tieu_de": "General considerations",
+      "text": "The FIA is the sole competent sporting authority for all questions related to the approval of Series or any other International Competition as defined in Article 2.2 of the Code. Only the Parent ASN of the Series can register the said Series on the International Sporting Calendar. Series may be approved by the FIA, after evaluation of an application from the Parent ASN. All applications must comply with the requirements defined by the FIA. No Series may be organized unless the Parent ASN of the Series has obtained the prior written approval of the FIA and prior authorization from all ASNs (with the proposed dates) of the territory on which one or more of the Competitions counting towards the Series is/are organized (hereinafter “the Host ASN”). The approval and recognition of the competitions concerned must follow a process of presentation, evaluation and approval from the FIA following the application from the Parent ASN of the Series. Only International Competitions may form an International Series. The sporting and technical regulations must be checked beforehand for conformity with the Code and its Appendices, and be approved by the Parent ASN of the Series. The sending of the application for the registration of a Series, accompanied by the sporting and technical regulations, constitutes an implicit declaration that these regulations have been checked and approved by the ASN. With this application, the ASN and Organiser assume the responsibility to respect all principles of the Code and its Appendices."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 3",
+      "cap": 2,
+      "tieu_de": "Definitions",
+      "text": "An International Series may comprise several International Competitions, governed by the same regulations, or a single International Competition (see Articles 2.4.2 and 2.2 of the FIA International Sporting Code, respectively). Competitions are defined in Article 20 of the FIA International Sporting Code. “Parent ASN” is defined under Article 20 of the Code."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 4",
+      "cap": 2,
+      "tieu_de": "Types of Series",
+      "text": "Series of one category of cars • Series for cars with the same level of performance (weight to power) (W/P) ratio. Series with multiple categories of cars • Series for cars with different levels of performance (W/P) ratio. Series with current and Historic cars – App. K • Series for cars of different ages, including Historic and non-Historic. Series with Historic cars - App. K • Series for Historic cars within Appendix K up to 2000 Series with Club members • Series for cars from a Club with exclusive participation of its members."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 5",
+      "cap": 2,
+      "tieu_de": "Classification",
+      "text": "The process for the classification of the Series will be as follows: • Determination of the discipline of the Series; • Definition of the category of cars; • Definition of the type of Series. • Series are classified according to the W/P ratio of the cars eligible in the Series, Weight/power ratio Weight = weight of vehicle in kg in running condition including driver at zero fuel as described in the relevant technical regulations. Power = maximum power output of vehicle in hp as measured at the crankshaft. • Series with mixed levels of car/ratios would be classified by the smallest value of W/P ratio. As general criteria, Series are divided into two main groups, Circuit and Closed Road competitions. In each case, cars are grouped at various levels as follows. CIRCUIT CHART Single-seater – Endurance – GT – Touring Car – Autocross – Rallycross Supplementary 1 chart CLOSED ROAD CHART Rally – Hill Climb – Cross Country Supplementary 2 chart A supplementary classification to determine the final cost structure will be drawn up with the criteria of Art. 6 Costing structure. In the event that an application cannot be classified by the established criteria, the FIA Working Group for International Series will determine the classification of the Series."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 6",
+      "cap": 2,
+      "tieu_de": "Costing structure",
+      "text": "According to the classification of the Series established in Art. 5, the cost structure per competition will be determined as described hereto and in compliance with the fees list annually approved by the FIA General Assembly and published by the FIA establishing the fees charged to the Parent ASN of the Series and the fees charged to the Host ASN, for each competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 6.1",
+      "cap": 3,
+      "text": "Registration fee A registration fee will be charged to both the Parent ASN and the Host ASN for each competition registered on the International Sporting Calendar."
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 6.2",
+      "cap": 3,
+      "text": "Recognition fee"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_P_6_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-P 6.2.1",
+      "cap": 4,
+      "text": "A recognition fee will be charged to the Parent ASN for each competition counting towards the Series, in addition to the registration fee (see above)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_P_6_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-P 6.2.2",
+      "cap": 4,
+      "text": "The recognition fee can be subject to correction and cumulative mark-up factors for each competition. These factors are applied on the basis of four criteria: • Involvement of a manufacturer in the Series o A Series that draws up a classification in which the name of one or more manufacturers appears or a Series that includes in its title the name of a manufacturer or a model of a car of a manufacturer. o A mark-up of 30 % is applied to the amount of the recognition fee. • Mono brand or mono type series o A series in which only cars of a single manufacturer, cars equipped with a single brand of engine or a single model of a manufacturer are admitted. o A mark-up of 20 % is applied to the amount of the recognition fee. • Inter-Continental Geographic span o (Asia Pacific, the Americas, Europe, Africa and the Middle East). The calendar of the Series comprises competitions taking place on at least three continents. o A mark-up of 30 % is applied to the amount of the recognition fee. • Intra-Continental Geographic span o The calendar of the Series comprises competitions taking place in at least 4 countries. o A mark-up of 20 % is applied to the amount of the recognition fee."
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_6_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 6.3",
+      "cap": 3,
+      "text": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_P_6_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-P 6.3.1",
+      "cap": 4,
+      "text": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list: Specific technical and safety dossiers evaluation fees",
+      "cau_dan": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_P_6_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-P 6.3.2",
+      "cap": 4,
+      "text": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list: Car inspection fees (if undertaken, and per unit)",
+      "cau_dan": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_P_6_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-P 6.3.3",
+      "cap": 4,
+      "text": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list: Technical and knowledge transfer fees (per unit) Applicable to Series that, due to their complexity, require additional technical expertise support.",
+      "cau_dan": "First time applications for Series intended for cars considered as new technologies (as defined under Art. 16) These applications will be additionally subject to technical fees as per the annual FIA fees list:"
+    },
+    {
+      "id": "muc_phuluc_ISC_P_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 7",
+      "cap": 2,
+      "tieu_de": "Series registration and deadlines",
+      "text": "Applications for the registration of a Series must be sent by the Parent ASN of the Series, using the system and forms drawn up for this purpose hereto. Applications and all related documents must be presented in either English or French. Any application must reach the FIA Administration at least 90 days before the date of the World Motor Sport Council (the World Council) meeting during which the application will be examined, and at least 90 days before the first scheduled competition of the Series. Applications received outside these deadlines may be refused. Any application submitted to the FIA later than 90 days prior to the first scheduled competition of the Series may be considered by the FIA at its absolute discretion upon payment of an additional late fee as specified below: o Submission between 60 days and 89 days prior to first scheduled competition of the Series: standard fees plus 25%. o Submission between 30 days and 59 days prior to the first scheduled competition of the Series: standard fees plus 50%. o Submission less than 30 days prior to the first scheduled competition of the Series: standard fees plus 100%."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 8",
+      "cap": 2,
+      "tieu_de": "Application dossier",
+      "text": "The Parent ASN of the series must submit the application to the FIA Administration, through the International Series application form (http://private.fia.com - Private area – International Series, which will forward the dossier to the competent FIA Sporting Commission with a description of the types of Series proposed. The application dossier must be sent to the FIA Administration and must include the following information: • • Denomination proposal of the series. Exact name of the Series. • • Contact details: Person in charge, address, telephone, email, website, etc. • • Weight and power of the eligible cars. • • Proposed type of the Series. • • Proposed calendar of competitions, including Country, circuit with licence grade and date of validity. • • Authorizations of the ASN on whose territory the competitions will take place. • • Application for the approval of the Sporting Regulations. FIA form • • Application for the approval of the Technical Regulations. FIA form First time applications for Series intended for cars considered as new technologies (as defined under Art. 16). These applications will be additionally subject to: • • Specific technical dossier and car inspection, as described under Article 16. l’Article 16. • • The dossier must be submitted to the FIA within 3 months in advance of the application time to the FIA, as specified in Art. 7. l’Article 7. FIA application forms for approval of the Sporting and Technical regulations The application forms for the approval of the Sporting and Technical Regulations include the main points that the organisers/promoters must satisfy for both the Sporting and Technical Regulations; they must be filled in by the organisers/promoters of the Series under the supervision of their parent ASN, which will forward them to the FIA within the prescribed timeframe. Except for Series for Historic Cars these two checklists will be the only documents verified by the FIA Administration and are supplementary to the Sporting and Technical Regulations of the Series, which will also have to be sent to the FIA. Series for Historic Cars do not require the form for the approval of the Technical Regulations, but the application dossier must formally state that the series will comply with Appendix K (notably with its Articles 1.3 and 4.1.1)."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 9",
+      "cap": 2,
+      "tieu_de": "Approval procedure",
+      "text": "All the submissions must be presented together with the official documents required and with a full descriptive dossier. Prior to any submission to the World Council, each application dossier will be evaluated by the relevant FIA Sporting Commission with a description of the applicable fee corresponding to the type and the characteristics of the Series. The relevant Commission will send its recommendations to an FIA Working Group, who will ensure the management and follow-up of applications for the registration of a Series and its presentation to the World Council. Once the approval or authorization of the Series and regulations is granted, any modification will require the written approval of the FIA. Approval by the relevant FIA Sporting Commission will be noted in its report to the next meeting of the World Council. The FIA reserves the right to refuse an incomplete or inaccurate application."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 10",
+      "cap": 2,
+      "tieu_de": "Calendar",
+      "text": "The calendar of competitions counting for an International Series must be approved by the FIA and properly registered on the International Sporting Calendar, prior to its conduct. Series must have all national and international permits applicable."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_11",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 11",
+      "cap": 2,
+      "tieu_de": "Denomination",
+      "text": "Series titles must be consistent with the geographic scope in which they are developed. Also, they must be consistent with admitted disciplines and categories of cars, based on the Sporting and Technical Regulations of the FIA. Series may not include in their title the term “World” (or any symbol, word or initial with a similar meaning to or derived from “World” in any language) without the authorization of the FIA, as established under Art. 2.4.3. b of the Code."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_12",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 12",
+      "cap": 2,
+      "tieu_de": "Commercial denomination",
+      "text": "When the submitted name of a Series includes a registered commercial brand, the request must be accompanied by written authorization from the rights owner of the brand authorizing its use. All documents, publications, telematics information, web, etc., related to the competitions must use the approved FIA Logo and the Logo of the Parent ASN of the Series where required."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_13",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 13",
+      "cap": 2,
+      "tieu_de": "Sporting",
+      "text": "All sporting regulations for Series must, where applicable, be based on those published by the FIA for the disciplines and categories admitted to the competitions concerned. Sporting regulations must be in accordance with the FIA established regulations related to safety. Failing this, no competition will be approved. Only the FIA can approve the applicable sporting regulations for any competition. After FIA approval, the sporting regulations cannot be modified without the prior written authorization of the FIA or as otherwise provided for in the Series Regulations."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_14",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 14",
+      "cap": 2,
+      "tieu_de": "Licence and entry conditions",
+      "text": "All drivers and competitors must hold International Licences in accordance with Appendix L and consistent with the level of the Series and its regulations. In the context of international historic series other than those referred to in Article 8.1 a, 9.1 b and 10.1 a of Appendix L, when explicitly authorised by the applicable sporting regulations, Drivers holding a national Licence the grade of which corresponds to the highest grade of national Licence may take part with this Licence in Competitions running on the territory of their Parent ASN. However, they are not permitted to score points in the classification of the historic international series concerned and the allocation of points in the classification must be done without taking such points into consideration. This exception would not be valid for Historic Cars, refered in Articles 8.1 a, 9.1 b and 10.1 a of Appendix L For these cars, an International Licence is required in all circumstances."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_15",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 15",
+      "cap": 2,
+      "tieu_de": "Drivers’ equipment",
+      "text": "All drivers must use drivers’ equipment in accordance with Articles 1, 2 and 3 of Chapter III of Appendix L."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_16",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 16",
+      "cap": 2,
+      "tieu_de": "Technical",
+      "text": "All technical regulations for Series must, where applicable, be based on those published by the FIA for the relevant categories admitted to the competitions concerned. The technical regulations must include and respect the safety requirements in conformity with Appendix J (or Appendix K in the case of series for historic cars), and in particular with regard to the following points: • Total conformity with one of the categories defined in Appendix J. • Total conformity with Article 277 of Appendix J (minimum safety requirements). Not applicable when the car is homologated by the FIA or is in conformity with another FIA Group. • In the event that total conformity with Appendix J is not possible, the application for the approval of the series must explicitly mention the elements that do not respect Appendix J. • According to the information received, the FIA Administration, after consultation with the requesting ASN, will decide whether or not partial conformity is acceptable for safety reasons and will make a recommendation to the World Council to accept or reject the International Series. First time applications for Series intended for cars with new technologies At the FIA’s discretion, if a Series application is considered as not covered (either partially or fully) by the technical and/or safety regulations of the FIA, these applications will additionally be subject to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_16_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 16.1",
+      "cap": 3,
+      "text": "First time applications for Series intended for cars with new technologies At the FIA’s discretion, if a Series application is considered as not covered (either partially or fully) by the technical and/or safety regulations of the FIA, these applications will additionally be subject to: Specific FIA Dossier with technical descriptions and safety characteristics of the cars accepted (drawings, photos, reports, tests, etc.). The applicable dossier template will be provided by the FIA on request from the Parent ASN of the Series.",
+      "cau_dan": "First time applications for Series intended for cars with new technologies At the FIA’s discretion, if a Series application is considered as not covered (either partially or fully) by the technical and/or safety regulations of the FIA, these applications will additionally be subject to:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_16_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 16.2",
+      "cap": 3,
+      "text": "First time applications for Series intended for cars with new technologies At the FIA’s discretion, if a Series application is considered as not covered (either partially or fully) by the technical and/or safety regulations of the FIA, these applications will additionally be subject to: Car inspection. If deemed appropriate and/or necessary by the FIA Technical Department, cars will be inspected for evaluation of technical and safety requirements accomplishment. After FIA approval, technical regulations cannot be modified without the prior written authorization of the FIA or as otherwise provided for in the Series Regulations.",
+      "cau_dan": "First time applications for Series intended for cars with new technologies At the FIA’s discretion, if a Series application is considered as not covered (either partially or fully) by the technical and/or safety regulations of the FIA, these applications will additionally be subject to:"
+    },
+    {
+      "id": "muc_phuluc_ISC_P_17",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 17",
+      "cap": 2,
+      "tieu_de": "Safety regulations for Electric or Hybrid Electric Vehicles",
+      "text": "This article defines the minimum safety requirements for International Series involving electric vehicles (EV) or hybrid electric vehicles (HEV)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_17_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 17.1",
+      "cap": 3,
+      "text": "List of requirements Full compliance with the following list is compulsory: • Article 277 of Appendix J to the International Sporting Code; • Installation of FIA 8872-2018 approved ADR (Accident Data Recorder);"
+    },
+    {
+      "id": "khoan_phuluc_ISC_P_17_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-P 17.2",
+      "cap": 3,
+      "text": "Operational Safety Regulations Supplement 10 of Appendix H of the ISC applies in full, with the below exceptions: - Competitor (Art. 3.3, Suppl. 10 of App. H) For monotype series where all vehicles are identical (or have a majority of common parts, including HV powertrain), the Promoter must support all competitors to be compliant with Article 3.3 of Supplement 10 of Appendix H. - e-Safety Delegate (Art. 3.4, Suppl. 10 of App. H) The FIA will not nominate an e-Safety Delegate. The ASN or Promoter must designate a suitable candidate to carry out this role. - e-Safety Coordinator (Art. 3.5, Suppl. 10 of App. H) For monotype series (identical cars and/or identical HV system), this role can be combined with the HV system expert role (Art. 3.6, Suppl. 10 of App. H). - e-Safety Briefing (Art. 4, Suppl. 10 of App. H) The ASN/Promoter must create its own set of briefings. FIA e-safety briefings are available by request from the FIA Safety Department (HVsafety@fia.com)."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_18",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 18",
+      "cap": 2,
+      "tieu_de": "Circuits",
+      "text": "Circuits hosting competitions for a Series must have the appropriate international homologation for the categories of vehicle admitted, as specified in Appendix O, and respect all FIA regulations on safety and medical assistance, except where specific exemption is provided by the FIA."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_19",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P 19",
+      "cap": 2,
+      "tieu_de": "Jurisdiction",
+      "text": "Article 15.1.4 of the ISC will apply. The competent sporting tribunal for an appeal formulated within the framework of a Competition that is part of an International Series shall be that of the Parent ASN, save the right to appeal the decision directly before the International Court of Appeal in accordance with the FIA Judicial and Disciplinary Rules."
+    },
+    {
+      "id": "muc_phuluc_ISC_P_Suppl1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P Suppl1",
+      "cap": 2,
+      "tieu_de": "Classification chart – Circuit",
+      "text": "Single-seater – Endurance – GT – Touring Car – Autocross – Rallycross Level Series | Weight / Power | Description All FIA Championships 1 Platinum | 0 – 1 Kg/Hp | or Cars = 1 Kg/Hp or by negotiation Cars from 1 to 2 Kg/Hp 2 | Gold | 1 – 2 Kg/Hp High level competition Cars from 2 to 3 Kg/Hp 3 | Silver | 2 – 3 Kg/Hp Medium level competition Cars from > 3 Kg/Hp 4 | Bronze | > 3 Kg/Hp Grassroots level competition. Training 5 | Historic | Appendix K | Cars in conformity with App. K 6 | Club | All | Cars reserved for a Club Supplément 1 – Tableau de classification – Circuits Monoplaces – Endurance – GT – Voitures de Tourisme – Autocross – Rallycross [Table: Nivea u | Poids / Puissance | Description] 1 — Poids / Puissance: Platine; Description: 0 - 1 kg/ch. Voitures = 1 kg/ch. — Poids / Puissance: Platine; Description: 0 - 1 kg/ch. 2 — Poids / Puissance: Or; Description: 1 - 2 kg / ch. 3 — Poids / Puissance: Argent; Description: 2 - 3 kg / ch. 4 — Poids / Puissance: Bronze; Description: > 3 kg / ch. 5 | Historique | Annexe K | Voitures conformes Annexe K 6 | Club"
+    },
+    {
+      "id": "muc_phuluc_ISC_P_Suppl2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-P Suppl2",
+      "cap": 2,
+      "tieu_de": "Classification chart – Closed Roads",
+      "text": "Rally – Hill Climb – Cross Country Level Series Weight / Power | Description All FIA Championships 1 Platinum | 1 - 2 Kg/Hp or Cars = 2 Kg/Hp or by negotiation Cars from 2 to 3 Kg/Hp 2 | Gold | 2 - 3 Kg/Hp High level competition Cars from 3 to 4 Kg/Hp 3 | Silver | 3 – 4 Kg/Hp Medium level competition Cars from > 4 Kg/Hp 4 | Bronze | > 4 Kg/Hp Grassroots level competition. Training 5 | Historic | Appendix K Cars in conformity with App. K 6 | Club | All | Cars reserved for a Club Supplément 2 – Tableau de classification – Routes fermées Rallyes – Courses de côte – Tout-Terrain [Table: Niveau | Poids / Puissance | Description] 1 — Poids / Puissance: Platine; Description: 1 - 2 kg / ch. Voitures = 2 kg/ch. — Poids / Puissance: Platine; Description: 1 - 2 kg / ch. 2 — Poids / Puissance: Or; Description: 2 - 3 kg / ch. 3 — Poids / Puissance: Argent; Description: 3 - 4 kg / ch. 4 — Poids / Puissance: Bronze; Description: > 4 kg / ch. 5 | Historique | Annexe K | Voitures conformes Annexe K 6 | Club"
+    }
+  ]
+}

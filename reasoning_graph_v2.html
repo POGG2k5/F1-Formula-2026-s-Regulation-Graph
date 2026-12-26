@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>V2 TRỰC QUAN HÓA SUY LUẬN ĐỒ THỊ - DBSCAN & MULTI-HOP (FIA F1)</title>
+  <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0b1329;
+      color: #e2e8f0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      background: #111d3d;
+      border-bottom: 1px solid #1e293b;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #38bdf8;
+    }
+    .badges {
+      display: flex;
+      gap: 10px;
+    }
+    .badge {
+      background: #1e293b;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #94a3b8;
+      border: 1px solid #334155;
+    }
+    .badge b { color: #f1f5f9; }
+    .badge.active-badge {
+      background: #0284c7;
+      color: #ffffff;
+      border-color: #38bdf8;
+    }
+    .container {
+      flex: 1;
+      display: flex;
+      position: relative;
+      overflow: hidden;
+    }
+    #sidebar {
+      width: 420px;
+      background: #0f172a;
+      border-right: 1px solid #1e293b;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    #network {
+      flex: 1;
+      height: 100%;
+      background: radial-gradient(circle at center, #131d3b 0%, #080d1d 100%);
+    }
+    .panel-box {
+      background: #17233f;
+      border-radius: 8px;
+      padding: 14px;
+      border: 1px solid #233358;
+    }
+    .panel-box h3 {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #94a3b8;
+      margin-bottom: 8px;
+    }
+    .query-text {
+      font-size: 13px;
+      font-style: italic;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .summary-list {
+      list-style-type: disc;
+      padding-left: 18px;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    .color-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    #node-details {
+      background: #151f38;
+      border-left: 3px solid #38bdf8;
+      padding: 12px;
+      border-radius: 4px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    #node-details h4 {
+      font-size: 14px;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>V2: DBSCAN CLUSTER-GUIDED MULTI-HOP REASONING</h1>
+    <div class="badges">
+      <div class="badge">Thời gian: <b>24.298s</b></div>
+      <div class="badge active-badge">Cụm DBSCAN: <b>5</b></div>
+      <div class="badge">Nhiễu lọc: <b>3</b></div>
+      <div class="badge">Cầu nối Multi-Hop: <b>10</b></div>
+      <div class="badge">Ngoại lệ: <b>0</b></div>
+      <div class="badge">Nút hiển thị: <b>10</b></div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div id="sidebar">
+      <div class="panel-box">
+        <h3>Câu hỏi tra cứu</h3>
+        <div class="query-text">"What counts as a Procedural Breach when a Power Unit Manufacturer fails to submit the Power Unit Used Inventory Incremental List correctly?"</div>
+      </div>
+
+      <div class="panel-box">
+        <h3>Phân tích suy luận đa tầng V2</h3>
+        <ul class="summary-list">
+          <li style='margin-bottom:8px;'>DBSCAN tự động phân tách câu hỏi thành <b>5 cụm chủ đề ngữ nghĩa độc lập</b> và lọc bỏ <b>3 điểm nhiễu/ngoại lai</b>.</li><li style='margin-bottom:8px;'><b>Cụm 0:</b> Hạt nhân là <code>dieunho_E8_1_2_i</code> (11 điều khoản liên quan, độ tương đồng 0.7750).</li><li style='margin-bottom:8px;'><b>Cụm 1:</b> Hạt nhân là <code>dieunho_E8_4_1_a</code> (5 điều khoản liên quan, độ tương đồng 0.6705).</li><li style='margin-bottom:8px;'><b>Cụm 2:</b> Hạt nhân là <code>khoan_E6_7_3</code> (2 điều khoản liên quan, độ tương đồng 0.6252).</li><li style='margin-bottom:8px;'><b>Cụm 3:</b> Hạt nhân là <code>dieunho_E8_1_3_a</code> (2 điều khoản liên quan, độ tương đồng 0.6207).</li><li style='margin-bottom:8px;'><b>Cụm 4:</b> Hạt nhân là <code>khoan_E8_4_2</code> (2 điều khoản liên quan, độ tương đồng 0.6122).</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 0 (<code>dieunho_E8_1_2_i</code>) &harr; Cụm 1 (<code>dieunho_E8_4_1_a</code>) qua 3 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 0 (<code>dieunho_E8_1_2_i</code>) &harr; Cụm 2 (<code>khoan_E6_7_3</code>) qua 2 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 0 (<code>dieunho_E8_1_2_i</code>) &harr; Cụm 3 (<code>dieunho_E8_1_3_a</code>) qua 4 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 0 (<code>dieunho_E8_1_2_i</code>) &harr; Cụm 4 (<code>khoan_E8_4_2</code>) qua 3 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 1 (<code>dieunho_E8_4_1_a</code>) &harr; Cụm 2 (<code>khoan_E6_7_3</code>) qua 2 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 1 (<code>dieunho_E8_4_1_a</code>) &harr; Cụm 3 (<code>dieunho_E8_1_3_a</code>) qua 4 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 1 (<code>dieunho_E8_4_1_a</code>) &harr; Cụm 4 (<code>khoan_E8_4_2</code>) qua 2 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 2 (<code>khoan_E6_7_3</code>) &harr; Cụm 3 (<code>dieunho_E8_1_3_a</code>) qua 2 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 2 (<code>khoan_E6_7_3</code>) &harr; Cụm 4 (<code>khoan_E8_4_2</code>) qua 2 bước nhảy.</li><li style='margin-bottom:8px;'><b>Bắc cầu đa bước nhảy (Multi-Hop Bridge):</b> Tìm thấy chuỗi suy luận nối Cụm 3 (<code>dieunho_E8_1_3_a</code>) &harr; Cụm 4 (<code>khoan_E8_4_2</code>) qua 2 bước nhảy.</li><li style='margin-bottom:8px;'>Không ghi nhận điều khoản ngoại lệ loại trừ trực tiếp.</li>
+        </ul>
+      </div>
+
+      <div class="panel-box">
+        <h3>Chú giải màu sắc</h3>
+        <div class="legend-row">
+          <div class="color-dot" style="background:#e53e3e;"></div>
+          <span>[NGOẠI LỆ] Điều khoản ngoại lệ / Bất chấp</span>
+        </div>
+        <div class="legend-row">
+          <div class="color-dot" style="background:#d69e2e;"></div>
+          <span>[CẦU NỐI MULTI-HOP] Nút bắc cầu logic giữa các cụm</span>
+        </div>
+        <div class="legend-row">
+          <div class="color-dot" style="background:#2b6cb0;"></div>
+          <span>[CỤM 0] Hạt giống chủ đề 0 (DBSCAN)</span>
+        </div>
+        <div class="legend-row">
+          <div class="color-dot" style="background:#805ad5;"></div>
+          <span>[CỤM 1] Hạt giống chủ đề 1 (DBSCAN)</span>
+        </div>
+        <div class="legend-row">
+          <div class="color-dot" style="background:#38a169;"></div>
+          <span>[LIÊN KẾT LOGIC] Mở rộng 1-3 bước nhảy</span>
+        </div>
+      </div>
+
+      <div class="panel-box">
+        <h3>Chi tiết điều khoản</h3>
+        <div id="node-details">
+          <i>Nhấp vào một nút trên đồ thị để xem chi tiết điều khoản và vị trí phân cấp...</i>
+        </div>
+      </div>
+    </div>
+
+    <div id="network"></div>
+  </div>
+
+  <script type="text/javascript">
+    const nodes = new vis.DataSet([{"id": "dieunho_E8_1_2_i", "label": "E8.1.2.i\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E8.1.2.i", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E8.1.2.i", "loai": "DieuNho", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.1 (Procedural Breach) > Khoan E8.1.2 > DieuNho E8.1.2.i", "text": "Article: E8.1.2.i | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.1 (Procedural Breach) > Khoan E8.1.2 > DieuNho E8.1.2.i Content: Examples of Procedural Breaches include: failing to submit a Power Unit Used Inventory Incremental List in the format prescribed and by the applicable deadline set by the Cost Cap Administration from time to time via a Determination.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Cụm 0", "score": "0.8187"}}, {"id": "dieunho_E8_4_1_a", "label": "E8.4.1.a\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E8.4.1.a", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E8.4.1.a", "loai": "DieuNho", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.4 (Material Overspend Breach) > Khoan E8.4.1 > DieuNho E8.4.1.a", "text": "Article: E8.4.1.a | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.4 (Material Overspend Breach) > Khoan E8.4.1 > DieuNho E8.4.1.a Content: A \"Material Overspend Breach\" arises when: a Power Unit Manufacturer submits its Full Year Reporting Documentation and Relevant Costs reported therein exceed the Power Unit Cost Cap by 5% or more; or", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Cụm 1", "score": "0.7404"}}, {"id": "khoan_E6_7_3", "label": "E6.7.3\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E6.7.3", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E6.7.3", "loai": "Khoan", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E6 (Cost Cap Administration) > Muc E6.7 (Accepted Breach Agreement) > Khoan E6.7.3", "text": "Article: E6.7.3 | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E6 (Cost Cap Administration) > Muc E6.7 (Accepted Breach Agreement) > Khoan E6.7.3 Content: The Cost Cap Administration shall oversee the implementation of, and monitor compliance with, the terms of any ABA. If the relevant Power Unit Manufacturer fails to comply with any of the terms of the ABA, the Cost Cap Administration shall refer that Power Unit Manufacturer to the Cost Cap Adjudication Panel. Such non-compliance shall be treated as a Procedural Breach.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Cụm 2", "score": "0.7064"}}, {"id": "dieunho_E8_1_3_a", "label": "E8.1.3.a\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E8.1.3.a", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E8.1.3.a", "loai": "DieuNho", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.1 (Procedural Breach) > Khoan E8.1.3 > DieuNho E8.1.3.a", "text": "Article: E8.1.3.a | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.1 (Procedural Breach) > Khoan E8.1.3 > DieuNho E8.1.3.a Content: In the event the Cost Cap Adjudication Panel determines that a Power Unit Manufacturer has committed a Procedural Breach, the Cost Cap Adjudication Panel shall impose a Financial Penalty, unless: the Cost Cap Adjudication Panel determines that sufficient mitigating factors exist to justify taking no further action; or", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Cụm 3", "score": "0.7030"}}, {"id": "khoan_E8_4_2", "label": "E8.4.2\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E8.4.2", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E8.4.2", "loai": "Khoan", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.4 (Material Overspend Breach) > Khoan E8.4.2", "text": "Article: E8.4.2 | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E8 (Categories of Breach) > Muc E8.4 (Material Overspend Breach) > Khoan E8.4.2 Cross-references: Cross-reference to Article E9.1.1.c.i: Article E8.4.2 is to be applied in accordance with Article E9.1.1.c.i. (legal phrase: \"in accordance with\") Content: In the event the Cost Cap Adjudication Panel determines that a Power Unit Manufacturer has committed a Material Overspend Breach, the Cost Cap Adjudication Panel shall impose a Constructors’ Championship points deduction in accordance with Article E9.1.1.c.i. and additionally may impose a Financial Penalty and/or any other Material Sporting Penalties.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Cụm 4", "score": "0.8092"}}, {"id": "dinhnghia_AppE1_PowerUnitUsedInventoryIncrementalList", "label": "AppE1.PowerUnitUsedInventoryIncrementalList\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: AppE1.PowerUnitUsedInventoryIncrementalList", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "AppE1.PowerUnitUsedInventoryIncrementalList", "loai": "DinhNghia", "tieu_de": "Power Unit Used Inventory Incremental List", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > PhuLuc AppE1 (Definitions and Interpretation) > DinhNghia AppE1.PowerUnitUsedInventoryIncrementalList (Power Unit Used Inventory Incremental List)", "text": "Article: AppE1.PowerUnitUsedInventoryIncrementalList | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > PhuLuc AppE1 (Definitions and Interpretation) > DinhNghia AppE1.PowerUnitUsedInventoryIncrementalList (Power Unit Used Inventory Incremental List) Title: Power Unit Used Inventory Incremental List Context: In these Financial Regulations (Power Unit Manufacturers), the following words and expressions have the meanings set out opposite them: Content: \"Power Unit Used Inventory Incremental List\" means a list maintained by a Power Unit Manufacturer to trace and record used Power Unit components, in accordance with the format prescribed by the Cost Cap Administration from time to time via a Determination.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Ngoại lai / Logic", "score": "0.7282"}}, {"id": "dinhnghia_AppE1_PowerUnitManufacturer", "label": "AppE1.PowerUnitManufacturer\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: AppE1.PowerUnitManufacturer", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "AppE1.PowerUnitManufacturer", "loai": "DinhNghia", "tieu_de": "Power Unit Manufacturer", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > PhuLuc AppE1 (Definitions and Interpretation) > DinhNghia AppE1.PowerUnitManufacturer (Power Unit Manufacturer)", "text": "Article: AppE1.PowerUnitManufacturer | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > PhuLuc AppE1 (Definitions and Interpretation) > DinhNghia AppE1.PowerUnitManufacturer (Power Unit Manufacturer) Title: Power Unit Manufacturer Context: In these Financial Regulations (Power Unit Manufacturers), the following words and expressions have the meanings set out opposite them: Content: \"Power Unit Manufacturer\" means a legal entity that submits a Registration Form to the FIA in order to be eligible to homologate Power Units for supply to F1 Teams in respect of the 2026 Championship season onwards.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Ngoại lai / Logic", "score": "0.6363"}}, {"id": "khoan_E1_2_3", "label": "E1.2.3\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E1.2.3", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E1.2.3", "loai": "Khoan", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E1 (General Principles) > Muc E1.2 (Objectives) > Khoan E1.2.3", "text": "Article: E1.2.3 | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E1 (General Principles) > Muc E1.2 (Objectives) > Khoan E1.2.3 Content: These Financial Regulations (Power Unit Manufacturers) will be interpreted and applied by the Cost Cap Administration, the Cost Cap Adjudication Panel and the ICA in a consistent manner that treats all Power Unit Manufacturers equally and that advances the Objectives.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Ngoại lai / Logic", "score": "0.5911"}}, {"id": "khoan_E6_1_4", "label": "E6.1.4\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: E6.1.4", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "E6.1.4", "loai": "Khoan", "tieu_de": "", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E6 (Cost Cap Administration) > Muc E6.1 (General) > Khoan E6.1.4", "text": "Article: E6.1.4 | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > Dieu E6 (Cost Cap Administration) > Muc E6.1 (General) > Khoan E6.1.4 Content: All correspondence between the Power Unit Manufacturers and the Cost Cap Administration, the Independent Audit Firm appointed by the Cost Cap Administration, the Cost Cap Adjudication Panel and/or the ICA shall be in one of the two FIA official languages (English and French). The Power Unit Manufacturer may be required to provide a certified translation of any Reporting Documentation into English at its own expense.", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Ngoại lai / Logic", "score": "0.5812"}}, {"id": "dinhnghia_AppE1_CostCapAdministration", "label": "AppE1.CostCapAdministration\n[CẦU NỐI MULTI-HOP]", "title": "Click xem chi tiết: AppE1.CostCapAdministration", "color": {"background": "#d69e2e", "border": "#b7791f", "highlight": {"background": "#ecc94b", "border": "#d69e2e"}}, "font": {"color": "#1a202c", "size": 13, "face": "Segoe UI, sans-serif"}, "shape": "box", "margin": 10, "custom_data": {"ma": "AppE1.CostCapAdministration", "loai": "DinhNghia", "tieu_de": "Cost Cap Administration", "breadcrumb": "Section E (Financial Regulations (Power Unit Manufacturers)) > PhuLuc AppE1 (Definitions and Interpretation) > DinhNghia AppE1.CostCapAdministration (Cost Cap Administration)", "text": "Article: AppE1.CostCapAdministration | Section: E Location: Section E (Financial Regulations (Power Unit Manufacturers)) > PhuLuc AppE1 (Definitions and Interpretation) > DinhNghia AppE1.CostCapAdministration (Cost Cap Administration) Title: Cost Cap Administration Context: In these Financial Regulations (Power Unit Manufacturers), the following words and expressions have the meanings set out opposite them: Content: \"Cost Cap Administration\" means the staff designated by the FIA from time to time to administer and monitor the operation of these Financial Regulations (Power Unit Manufacturers).", "tag": "[CẦU NỐI MULTI-HOP]", "cluster": "Ngoại lai / Logic", "score": "0.5776"}}]);
+    const edges = new vis.DataSet([{"from": "dieunho_E8_1_2_i", "to": "dinhnghia_AppE1_PowerUnitUsedInventoryIncrementalList", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "dieunho_E8_1_2_i", "to": "dinhnghia_AppE1_CostCapAdministration", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "dinhnghia_AppE1_PowerUnitUsedInventoryIncrementalList", "to": "dinhnghia_AppE1_PowerUnitManufacturer", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "dinhnghia_AppE1_PowerUnitUsedInventoryIncrementalList", "to": "dinhnghia_AppE1_CostCapAdministration", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "khoan_E1_2_3", "to": "dinhnghia_AppE1_CostCapAdministration", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "khoan_E6_1_4", "to": "dinhnghia_AppE1_CostCapAdministration", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "khoan_E6_7_3", "to": "dinhnghia_AppE1_CostCapAdministration", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "dieunho_E8_4_1_a", "to": "dinhnghia_AppE1_PowerUnitManufacturer", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "khoan_E6_7_3", "to": "dinhnghia_AppE1_PowerUnitManufacturer", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "khoan_E8_4_2", "to": "dinhnghia_AppE1_PowerUnitManufacturer", "label": "DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#718096", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 1.5, "dashes": false}, {"from": "dinhnghia_AppE1_PowerUnitManufacturer", "to": "dieunho_E8_4_1_a", "label": "BRIDGE: DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#d69e2e", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 3.0, "dashes": [5, 5]}, {"from": "dinhnghia_AppE1_CostCapAdministration", "to": "khoan_E6_7_3", "label": "BRIDGE: DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#d69e2e", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 3.0, "dashes": [5, 5]}, {"from": "dinhnghia_AppE1_CostCapAdministration", "to": "khoan_E1_2_3", "label": "BRIDGE: DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#d69e2e", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 3.0, "dashes": [5, 5]}, {"from": "dinhnghia_AppE1_PowerUnitManufacturer", "to": "khoan_E8_4_2", "label": "BRIDGE: DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#d69e2e", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 3.0, "dashes": [5, 5]}, {"from": "dinhnghia_AppE1_PowerUnitManufacturer", "to": "khoan_E6_7_3", "label": "BRIDGE: DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#d69e2e", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 3.0, "dashes": [5, 5]}, {"from": "dinhnghia_AppE1_PowerUnitManufacturer", "to": "khoan_E6_1_4", "label": "BRIDGE: DINH_NGHIA_TAI", "arrows": "to", "color": {"color": "#d69e2e", "highlight": "#ecc94b"}, "font": {"size": 11, "align": "horizontal", "color": "#cbd5e1"}, "width": 3.0, "dashes": [5, 5]}]);
+
+    const container = document.getElementById('network');
+    const data = { nodes: nodes, edges: edges };
+    const options = {
+      physics: {
+        solver: 'forceAtlas2Based',
+        forceAtlas2Based: {
+          gravitationalConstant: -70,
+          centralGravity: 0.015,
+          springLength: 130,
+          springConstant: 0.08,
+          damping: 0.8
+        },
+        maxVelocity: 50,
+        minVelocity: 0.1,
+        stabilization: { iterations: 150 }
+      },
+      interaction: { hover: true, tooltipDelay: 100 }
+    };
+
+    const network = new vis.Network(container, data, options);
+
+    network.on("click", function(params) {
+      if (params.nodes.length > 0) {
+        const nodeId = params.nodes[0];
+        const nodeObj = nodes.get(nodeId);
+        if (nodeObj && nodeObj.custom_data) {
+          const cd = nodeObj.custom_data;
+          document.getElementById('node-details').innerHTML = `
+            <h4>${cd.ma}</h4>
+            <p><b>Phân loại:</b> ${cd.tag} | <b>Cụm:</b> ${cd.cluster}</p>
+            <p><b>Điểm:</b> ${cd.score}</p>
+            <p><b>Phân cấp:</b> ${cd.breadcrumb || 'N/A'}</p>
+            <hr style="border:0; border-top:1px solid #2d3748; margin:8px 0;">
+            <p style="font-size:11.5px; color:#e2e8f0;">${cd.text || 'Không có nội dung chi tiết'}</p>
+          `;
+        }
+      }
+    });
+  </script>
+</body>
+</html>

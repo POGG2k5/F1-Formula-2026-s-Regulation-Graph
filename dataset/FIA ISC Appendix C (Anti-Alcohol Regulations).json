@@ -1,0 +1,483 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_C",
+      "loai": "PhuLuc",
+      "ma": "ISC App.C",
+      "cap": 1,
+      "tieu_de": "FIA Anti-Alcohol Regulations"
+    },
+    {
+      "id": "muc_phuluc_ISC_C_Intro",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C Intro",
+      "cap": 2,
+      "tieu_de": "Preamble",
+      "text": "The FIA is dedicated to improving safety in motor sport, notably by prohibiting substances that affect human behaviour and judgment and may impair driving ability, such as alcohol. The FIA has implemented the following alcohol regulations (hereafter the “Regulations”) in order to detail the testing process and the sanctions in case of a positive test."
+    },
+    {
+      "id": "muc_phuluc_ISC_C_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C 1",
+      "cap": 2,
+      "tieu_de": "SCOPE"
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 1.1",
+      "cap": 3,
+      "text": "The Regulations apply to all Drivers and Officials taking part in International Competitions registered on the FIA International Sporting Calendar."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 1.2",
+      "cap": 3,
+      "text": "The presence of alcohol in a Driver’s body during an International Competition is prohibited."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_1_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 1.3",
+      "cap": 3,
+      "text": "The presence of alcohol in an Official’s body while they are on duty during an International Competition is prohibited, notwithstanding Article 11.3.5 of the International Sporting Code (the “Code”). Officials shall be deemed to be on duty only when they are reasonably considered to be in a position to take any decision and/or perform any action in relation to an International Competition at any point between the start and end of such International Competition, as defined under Article 2.1.7 of the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_1_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 1.4",
+      "cap": 3,
+      "text": "Drivers and Officials taking part in an International Competition are bound by the Regulations, shall comply with the Regulations and can be subject to Testing during the International Competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_1_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 1.5",
+      "cap": 3,
+      "text": "The FIA and/or the Stewards on site may request that Testing be carried out during an International Competition. The selection (randomly and/or targeted) and the number of Drivers or Officials to be tested shall be at the discretion of the FIA and/or the Stewards on site."
+    },
+    {
+      "id": "muc_phuluc_ISC_C_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C 2",
+      "cap": 2,
+      "tieu_de": "TESTING PERIOD"
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 2.1",
+      "cap": 3,
+      "text": "Testing for Drivers in relation to an International Competition can occur during the following period: – three hours before the Driving Activity; – up until thirty minutes after the end of the Driving Activity."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 2.2",
+      "cap": 3,
+      "text": "If a Driver selected for Testing is due to participate in a podium ceremony, the Breath Alcohol Technician (hereinafter the “BAT”) will proceed with the Testing before the start of that ceremony, except in circumstances where the Stewards consider that Testing would be impossible to organise before the start of that ceremony."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_2_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 2.3",
+      "cap": 3,
+      "text": "Testing for Officials in relation to an International Competition can occur at any time while they are on duty, as defined at Article 1.3 of these Regulations."
+    },
+    {
+      "id": "muc_phuluc_ISC_C_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C 3",
+      "cap": 2,
+      "tieu_de": "TESTING PROCESS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 3.1",
+      "cap": 3,
+      "text": "Notification"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.1.1",
+      "cap": 4,
+      "text": "The BAT shall identify himself to the Driver(s) and Official(s) selected for Testing by showing the appropriate credentials provided by the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.1.2",
+      "cap": 4,
+      "text": "Once a Driver or Official is notified that he has been selected for Testing, he shall immediately go to the designated location for the Screening Test. The Driver or Official is not allowed to eat, drink or masticate anything (e.g. chewing gum) until such time as the BAT has informed him that the Testing is over."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.1.3",
+      "cap": 4,
+      "text": "Any refusal from a Driver or Official to submit himself to Testing shall be considered a breach of the Regulations and the BAT shall immediately refer the matter to the Stewards."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_3_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 3.2",
+      "cap": 3,
+      "text": "Screening Test"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.2.1",
+      "cap": 4,
+      "text": "The Driver or Official shall select a sealed mouthpiece from the selection of mouthpieces that is offered by the BAT. The Driver or Official, or the BAT, shall insert it into the Breathalyser."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.2.2",
+      "cap": 4,
+      "text": "The BAT shall then instruct the Driver or Official to blow steadily and forcefully into the mouthpiece until an adequate amount of breath has been obtained. Any deliberate failure to follow the instructions given by the BAT shall be considered a breach of the Regulations. If the BAT considers that a Driver or Official has deliberately failed to follow such instructions, the BAT shall immediately refer the matter to the Stewards."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.2.3",
+      "cap": 4,
+      "text": "The BAT shall show the Driver or Official the test result displayed."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.2.4",
+      "cap": 4,
+      "text": "If the Screening Test shows a Negative Reading, the BAT shall inform the Driver or Official that the Testing is over."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_2_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.2.5",
+      "cap": 4,
+      "text": "If the Screening Test shows a Positive Reading, the BAT shall print the result and record it on the Testing Form, and inform the Driver or Official that a Confirmation Test shall be carried out. The Driver or Official shall sign the Testing Form and is allowed to provide any comments in writing that he may wish to make in connection with the Testing. Any refusal of by a Driver or Official to sign the Testing Form will be mentioned on the Testing Form by the BAT, but will not invalidate the Testing."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_3_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 3.3",
+      "cap": 3,
+      "text": "Confirmation Test"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.1",
+      "cap": 4,
+      "text": "The Confirmation Test shall be performed no sooner than 15 minutes after the completion of the Screening Test. During this waiting period, the Driver or Official is not allowed to eat, drink or masticate anything (e.g. chewing gum) and must be under the constant supervision of a Chaperone and/or of the BAT."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.2",
+      "cap": 4,
+      "text": "The Confirmation Test shall take place at the Control Station with a different Breathalyser than the one used for the Screening Test."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.3",
+      "cap": 4,
+      "text": "The Driver or Official shall select a sealed mouthpiece among the selection of mouthpieces that is offered by the BAT. The Driver or Official, or the BAT shall insert it into the Breathalyser."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.4",
+      "cap": 4,
+      "text": "The BAT shall then instruct the Driver or Official to blow steadily and forcefully into the mouthpiece until an adequate amount of breath has been obtained. Any deliberate failure to follow the instructions given by the BAT shall be considered a breach of the Regulations. If the BAT considers that a Driver or Official has deliberately failed to follow such instructions, the BAT shall immediately refer the matter to the Stewards."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.5",
+      "cap": 4,
+      "text": "The BAT shall show the Driver or Official the test result displayed, print it and record it on the Testing Form."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.6",
+      "cap": 4,
+      "text": "The Driver or Official shall sign the Testing Form and shall be permitted to provide any comments in writing that he may wish to make in connection with the Testing. Any refusal by a Driver or Official to sign the Testing Form will be mentioned on the Testing Form by the BAT, but will not invalidate the Testing."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.7",
+      "cap": 4,
+      "text": "If the Confirmation Test shows a Negative Reading, the BAT shall inform the Driver or Official that the Testing is over."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.8",
+      "cap": 4,
+      "text": "If the Confirmation Test shows a Positive Reading, the BAT shall inform the Driver or Official that the Testing is over and immediately refer the matter to the Stewards."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_3_3_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 3.3.9",
+      "cap": 4,
+      "text": "The Testing Form must be promptly emailed by the BAT to the FIA: testing@fia.com."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_3_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 3.4",
+      "cap": 3,
+      "text": "Endogenous ethanol production Drivers or Officials with health conditions involving endogenous ethanol production shall ensure that they follow an appropriate diet/treatment before and during the International Competition in order to ensure a Negative Reading in case of Testing. If this result cannot be ensured, the Driver or Official may submit by email to the FIA (testing@fia.com) a written request for a waiver. The waiver request must be received by the FIA at least 30 days before the start of the next International Competition in which the Driver or Official plans to participate and shall include a full medical dossier. The medical dossier will be submitted by the FIA to the FIA Medical Commission which shall decide, in its sole discretion, on whether or not to approve the waiver request. Such decision shall not be subject to appeal."
+    },
+    {
+      "id": "muc_phuluc_ISC_C_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C 4",
+      "cap": 2,
+      "tieu_de": "CONSEQUENCES OF A BREACH OF THE REGULATIONS BY A DRIVER"
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 4.1",
+      "cap": 3,
+      "text": "Automatic Disqualification A violation of the Regulations (i.e. a Confirmation Test showing a Positive Reading; a refusal to submit to Testing; and/or a deliberate failure to follow the instructions of the BAT) shall result in the automatic and immediate Disqualification of the Driver from all the Competitions of the Event."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 4.2",
+      "cap": 3,
+      "text": "Sanctions for Drivers"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_4_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 4.2.1",
+      "cap": 4,
+      "text": "In addition to the automatic Disqualification of the Driver from all the Competitions of the Event, the Stewards of the International Competition shall strictly apply the following sanctions: 1re infraction 1st breach | 2e infraction 2nd breach | 3e infraction 3rd breach | 4e infraction 4th breach Result of the Confirmation Test | inclus Up to and including 0.10 mg/L | No suspension | Suspension Suspension of one month | Suspension Suspension of three months | Suspension Suspension of four years inclus Above 0.10 mg/L up to and including 0.25 mg/L | Suspension Suspension of one month | Suspension of two months Fine of €1,000 | 5000 € Suspension of six months Fine of €5,000 inclus Above 0.25 mg/L up to and including 0.40 mg/L | Suspension of two months Fine of €1,000 | Suspension 2 000 € Suspension of four months Fine of €2,000 | Suspension 10 000 € Suspension of one year Fine of €10,000 Above 0.4 mg/L | Suspension of three months Fine of €2,000 | Suspension of six months Fine of €3,000 | deux ans 15 000 € Suspension of two years Fine of €15,000 Refusal to submit to Testing Deliberate failure to follow the instructions of the Breath Alcohol Technician"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_4_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 4.2.2",
+      "cap": 4,
+      "text": "The sanctions for the second, third and fourth breaches must be imposed regardless of the sanction(s) imposed for the previous breach(es)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_4_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 4.2.3",
+      "cap": 4,
+      "text": "For the purposes of imposing sanctions under Article 4.2, only breach(es) of the Regulations committed during the three years immediately preceding the date of the new Positive Reading of the Confirmation Test shall be considered."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_4_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 4.3",
+      "cap": 3,
+      "text": "Decisions made under the Regulations: – shall become immediately binding notwithstanding an appeal, pursuant to Article 12.3.3 b of the Code; and – may be appealed in accordance with Article 15.1 of the Code (with the exception of decisions made under Article 3.4 of these regulations, which shall not be subject to appeal)."
+    },
+    {
+      "id": "muc_phuluc_ISC_C_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C 5",
+      "cap": 2,
+      "tieu_de": "CONSEQUENCES OF A BREACH OF THE REGULATIONS BY AN OFFICIAL"
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 5.1",
+      "cap": 3,
+      "text": "Removal from Duties A violation of the Regulations (i.e. a Confirmation Test showing a Positive Reading; a refusal to submit to Testing; and/or a deliberate failure to follow the instructions of the BAT) leads to the automatic and immediate removal from duties of the Official from all the Competitions of the Event, by the Stewards."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 5.2",
+      "cap": 3,
+      "text": "Sanctions for Officials"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_5_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 5.2.1",
+      "cap": 4,
+      "text": "In addition to the automatic removal from duties of the Official from all the Competitions of the Event, the Stewards of the International Competition shall strictly apply the following sanctions: 1re infraction 1st breach | 2e infraction 2nd breach | 3e infraction 3rd breach | 4e infraction 4th breach Result of the Confirmation Test | inclus Up to and including 0.10 mg/L | No suspension | Suspension d'un mois Suspension of one month | Suspension Suspension of three months | Suspension Suspension of four years inclus Above 0.10 mg/L up to and including 0.25 mg/L | Suspension Suspension of one month | Suspension Suspension of two months | Suspension Suspension of six months inclus Above 0.25 mg/L up to and including 0.40 mg/L | Suspension Suspension of two months | Suspension Suspension of four months | Suspension Suspension of one year Above 0.4 mg/L | Suspension Suspension of three months | Suspension Suspension of six months | deux ans Suspension of two years Refusal to submit to Testing Deliberate failure to follow the instructions of the Breath Alcohol Technician"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_5_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 5.2.2",
+      "cap": 4,
+      "text": "The sanctions for the second, third and fourth breaches must be imposed regardless of the sanction(s) imposed for the previous breach(es)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_5_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 5.2.3",
+      "cap": 4,
+      "text": "For the purposes of imposing sanctions under Article 5.2, only breach(es) of the Regulations committed during the three years immediately preceding the date of the new Positive Reading of the Confirmation Test shall be considered."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_C_5_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-C 5.2.4",
+      "cap": 4,
+      "text": "A report detailing the breach shall be sent by the Stewards to the entity which appointed the Official (i.e. the FIA or the ASN of the country where the International Competition is being run)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_C_5_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-C 5.3",
+      "cap": 3,
+      "text": "Decisions made under the Regulations: – shall become immediately binding notwithstanding an appeal, pursuant to Article 12.3.3 b of the Code; and – may be appealed in accordance with Article 15.1 of the Code (with the exception of decisions made under Article 3.4 of these regulations, which shall not be subject to appeal)."
+    },
+    {
+      "id": "muc_phuluc_ISC_C_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-C 6",
+      "cap": 2,
+      "tieu_de": "DEFINITIONS"
+    },
+    {
+      "id": "dinhnghia_ISC_C_AlcoholConcentration",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.AlcoholConcentration",
+      "cap": 3,
+      "tieu_de": "Alcohol Concentration",
+      "text": "Alcohol Concentration: the alcohol in a volume of breath, expressed in milligrams per litre (mg/L)."
+    },
+    {
+      "id": "dinhnghia_ISC_C_BreathAlcoholTechnician",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.BreathAlcoholTechnician",
+      "cap": 3,
+      "tieu_de": "Breath Alcohol Technician",
+      "text": "Breath Alcohol Technician: the trained person that has been authorised by the FIA to conduct Testing. The BAT may be the Chief Medical Officer of the International Competition or any person under his responsibility and supervision to whom the Chief Medical Officer has delegated this duty."
+    },
+    {
+      "id": "dinhnghia_ISC_C_Breathalyser",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.Breathalyser",
+      "cap": 3,
+      "tieu_de": "Breathalyser",
+      "text": "Breathalyser: a device provided, maintained and calibrated by the FIA that has the ability to provide a quantitative measurement of alcohol concentration by means of a breath sample."
+    },
+    {
+      "id": "dinhnghia_ISC_C_Chaperone",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.Chaperone",
+      "cap": 3,
+      "tieu_de": "Chaperone",
+      "text": "Chaperone: any person who is trained and authorised by the FIA to carry out certain duties during Testing. Examples of such duties include the accompanying and observing of the Driver or Official between the Screening Test and the Confirmation Test."
+    },
+    {
+      "id": "dinhnghia_ISC_C_ConfirmationTest",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.ConfirmationTest",
+      "cap": 3,
+      "tieu_de": "Confirmation Test",
+      "text": "Confirmation Test: a second test using a Breathalyser, performed following a positive Screening Test."
+    },
+    {
+      "id": "dinhnghia_ISC_C_ControlStation",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.ControlStation",
+      "cap": 3,
+      "tieu_de": "Control Station",
+      "text": "Control Station: the secured location where the Confirmation Test is carried out, with restricted access and guaranteed confidentiality."
+    },
+    {
+      "id": "dinhnghia_ISC_C_Driver",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.Driver",
+      "cap": 3,
+      "tieu_de": "Driver",
+      "text": "Driver: any driver (as defined under Article 20 of the Code), co-driver or navigator participating in the International Competition."
+    },
+    {
+      "id": "dinhnghia_ISC_C_DrivingActivity",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.DrivingActivity",
+      "cap": 3,
+      "tieu_de": "Driving Activity",
+      "text": "Driving Activity: the period of time when a Driver may drive his automobile during a Competition."
+    },
+    {
+      "id": "dinhnghia_ISC_C_Event",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.Event",
+      "cap": 3,
+      "tieu_de": "Event",
+      "text": "Event: as defined under Article 20 of the Code."
+    },
+    {
+      "id": "dinhnghia_ISC_C_InternationalCompetition",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.InternationalCompetition",
+      "cap": 3,
+      "tieu_de": "International Competition",
+      "text": "International Competition: as defined under Article 20 of the Code."
+    },
+    {
+      "id": "dinhnghia_ISC_C_NegativeReading",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.NegativeReading",
+      "cap": 3,
+      "tieu_de": "Negative Reading",
+      "text": "Negative Reading: a reading that is equal to 0.0 mg/L after deduction of the amount of tolerance of 0.02 mg/L."
+    },
+    {
+      "id": "dinhnghia_ISC_C_Official",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.Official",
+      "cap": 3,
+      "tieu_de": "Official",
+      "text": "Official: Any person listed in Article 11 and/or Appendix V of the Code."
+    },
+    {
+      "id": "dinhnghia_ISC_C_PositiveReading",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.PositiveReading",
+      "cap": 3,
+      "tieu_de": "Positive Reading",
+      "text": "Positive Reading: a reading that is above 0.0 mg/L after deduction of the amount of tolerance of 0.02 mg/L."
+    },
+    {
+      "id": "dinhnghia_ISC_C_ScreeningTest",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.ScreeningTest",
+      "cap": 3,
+      "tieu_de": "Screening Test",
+      "text": "Screening Test: an initial test using a Breathalyser that provides quantitative data about the Alcohol Concentration."
+    },
+    {
+      "id": "dinhnghia_ISC_C_Testing",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.Testing",
+      "cap": 3,
+      "tieu_de": "Testing",
+      "text": "Testing: the process that is carried out using a Breathalyser to obtain a quantitative measurement of Alcohol Concentration."
+    },
+    {
+      "id": "dinhnghia_ISC_C_TestingForm",
+      "loai": "DinhNghia",
+      "ma": "ISC-C Def.TestingForm",
+      "cap": 3,
+      "tieu_de": "Testing Form",
+      "text": "Testing Form: form provided by the FIA to be supplemented by the BAT and to be used in case the Screening Test shows a Positive Reading. The Testing Form shall indicate the time and place of the test, the name of the Driver or Official, the results of the Screening and Confirmation Tests (including the printed results), as well as the signatures of the Driver or Official, the Breath Alcohol Technician and, if present, the Chaperone, in addition to any comments from any of these persons."
+    }
+  ]
+}

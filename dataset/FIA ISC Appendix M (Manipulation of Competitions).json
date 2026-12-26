@@ -1,0 +1,280 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_M",
+      "loai": "PhuLuc",
+      "ma": "ISC App.M",
+      "cap": 1,
+      "tieu_de": "Manipulation of Competitions",
+      "text": "APPENDIX M TO THE INTERNATIONAL SPORTING CODE MANIPULATION OF COMPETITIONS"
+    },
+    {
+      "id": "muc_phuluc_ISC_M_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 1",
+      "cap": 2,
+      "tieu_de": "COMPETITION SURVEILLANCE MEASURES",
+      "text": "Each Organiser, where applicable in conjunction with the Sports Betting operators or their associations and the public authorities concerned, will carry out an evaluation of the risks linked to the Manipulation of Competitions that it organises, and thereby put in place the most appropriate measures of prevention, detection and surveillance, particularly regarding the methods of appointing the competent officials for the Competition in question."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 2",
+      "cap": 2,
+      "tieu_de": "BETS",
+      "text": "No Competition Stakeholder may be involved, either directly or through an intermediary, in Sports Betting related to a Competition, even if they are not involved in the Competition in question."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 3",
+      "cap": 2,
+      "tieu_de": "PROHIBITING CORRUPTION",
+      "text": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 3.1",
+      "cap": 3,
+      "text": "No Competition Stakeholder may: offer or attempt to offer money or an advantage of any kind for the purposes of Manipulation of Competitions;",
+      "cau_dan": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_3_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 3.2",
+      "cap": 3,
+      "text": "No Competition Stakeholder may: accept money or any kind of advantage for the purposes of Manipulation of Competitions.",
+      "cau_dan": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "muc_phuluc_ISC_M_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 4",
+      "cap": 2,
+      "tieu_de": "INSIDER INFORMATION AND DIVULGING INFORMATION",
+      "text": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 4.1",
+      "cap": 3,
+      "text": "No Competition Stakeholder may: offer or attempt to offer money or an advantage of any kind to obtain any Insider Information on a Competition with a view to committing or permitting to commit Sports Betting on the said Competition;",
+      "cau_dan": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 4.2",
+      "cap": 3,
+      "text": "No Competition Stakeholder may: use any Insider Information with the aim of gaining an advantage for oneself or others in the matter of Sports Betting;",
+      "cau_dan": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_4_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 4.3",
+      "cap": 3,
+      "text": "No Competition Stakeholder may: communicate or circulate to a third party Insider Information on a Competition, obtained in the exercise of their profession or their duties, with a view to committing or permitting to commit Sports Betting on the said Competition.",
+      "cau_dan": "No Competition Stakeholder may:"
+    },
+    {
+      "id": "muc_phuluc_ISC_M_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 5",
+      "cap": 2,
+      "tieu_de": "PREVENTION AND PROHIBITION OF CONFLICTS OF INTERESTS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 5.1",
+      "cap": 3,
+      "text": "Competition Stakeholders and Organisers cannot be controlled directly or indirectly by a Sports Betting operator for a particular Competition. Likewise, Competition Stakeholders and Organisers cannot control directly or indirectly a Sports Betting operator for a particular Competition. For the purposes of this Article, the concept of control means the possibility of exercising a significant or determining influence on the management, administration or any other decisionmaking body of the entity in question and which may have an impact on the sporting organisation and running of the particular Competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 5.2",
+      "cap": 3,
+      "text": "Any partnership or sponsorship contract binding a Sports Betting operator to a Competition Stakeholder or Organiser must exclude any interference of the Sports Betting operator in the sporting organisation and running of the Competition in question. The Competition Stakeholder or Organiser shall send any draft partnership or sponsorship contract with a Sports Betting operator to the FIA before signing, so that the FIA can determine if a conflict of interests exists under Article 5.1, or if there is a risk of interference from the Sports Betting operator in the sporting organisation and running of the particular Competitions. If needed, the FIA may ask the Competition Stakeholder or the Organiser to amend the draft contract."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_5_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 5.3",
+      "cap": 3,
+      "text": "It is prohibited for any Competition Stakeholder or Organiser to participate in the determination of Sports Betting odds for a particular Competition, or to provide services of sports predictions if the Competition Stakeholders or Organisers are bound by a contract to a Sports Betting operator, or if these services are made in the framework of programmes sponsored by such an operator."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 6",
+      "cap": 2,
+      "tieu_de": "REPORTING OBLIGATIONS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 6.1",
+      "cap": 3,
+      "text": "All Competition Stakeholders have an obligation to report to the FIA and ASN of the country concerned without delay any suspicious activity, incident, or any incitation or approach that could be considered a violation of the regulations relating to the Manipulation of Competitions. Reports may be made through the FIA Ethics and Compliance Hotline."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 6.2",
+      "cap": 3,
+      "text": "The apprised ASN shall, if necessary, inform the national public authorities competent in the fight against Manipulation of Competitions."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_6_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 6.3",
+      "cap": 3,
+      "text": "The apprised ASN shall also inform the FIA regarding the follow-up measures taken on the basis of the information."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_6_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 6.4",
+      "cap": 3,
+      "text": "This reporting obligation does not exclude the legal obligation to refer matters to the competent public authority regarding the Manipulation of Competitions."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_6_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 6.5",
+      "cap": 3,
+      "text": "Any breach of the reporting obligations is liable to result in a sanction or penalty."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 7",
+      "cap": 2,
+      "tieu_de": "COOPERATION OBLIGATIONS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_7_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 7.1",
+      "cap": 3,
+      "text": "All Competition Stakeholders have an obligation to cooperate with any investigation carried out by the FIA in relation to a possible breach of the present Appendix, including, without limitation, providing accurately, completely and without undue delay any information and/or documentation and/or access or assistance requested by the FIA as part of such investigation."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_7_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 7.2",
+      "cap": 3,
+      "text": "Competition Stakeholders shall not obstruct or delay any investigation that may be carried out by the FIA in relation to a possible violation of the present Appendix, including, without limitation, concealing, tampering with or destroying any documentation or other information that may be relevant to the investigation."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 8",
+      "cap": 2,
+      "tieu_de": "PROTECTION OF WHISTLE-BLOWERS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_8_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 8.1",
+      "cap": 3,
+      "text": "The FIA and ASNs will implement their own necessary measures to guarantee the protection of whistle-blowers who have taken action in accordance with Article 6.1."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_8_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 8.2",
+      "cap": 3,
+      "text": "Where circumstances warrant, the FIA and ASNs will also implement their own necessary measures to guarantee the anonymity of the whistle-blowers who have taken action in accordance with Article 6.1."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_8_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 8.3",
+      "cap": 3,
+      "text": "Any Competition Stakeholder, ASN or Organiser that directly or indirectly sanctions a whistle-blower who has taken action in accordance with the reporting obligations under Article 6.1 fails to fulfil its obligations under the hereto Appendix."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 9",
+      "cap": 2,
+      "tieu_de": "AWARENESS-RAISING AND TRAINING PLANS",
+      "text": "The ASNs shall implement awareness-raising and training programmes for Competition Stakeholders, especially for young licence-holders, on the risks of the Manipulation of Competitions and disseminate all relevant information. They shall report their actions in this regard to the FIA."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 10",
+      "cap": 2,
+      "tieu_de": "SANCTIONS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_10_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 10.1",
+      "cap": 3,
+      "text": "Any breach or attempted breach of the obligations set out in Appendix M shall be subject to appropriate and proportional sanctions and penalties in line with established judicial and disciplinary procedures."
+    },
+    {
+      "id": "khoan_phuluc_ISC_M_10_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-M 10.2",
+      "cap": 3,
+      "text": "Any sanction or penalty for violation of the obligations set out in Appendix M and exercised by the ASN shall be immediately communicated to the FIA. Suspensions may be extended to the international level as provided for in Article 12.13.2 of the International Sporting Code."
+    },
+    {
+      "id": "muc_phuluc_ISC_M_11",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-M 11",
+      "cap": 2,
+      "tieu_de": "DEFINITIONS",
+      "text": "NB : All italicized terms not defined below shall have the meanings assigned to them in the ISC."
+    },
+    {
+      "id": "dinhnghia_ISC_M_ManipulationOfCompetitions",
+      "loai": "DinhNghia",
+      "ma": "ISC-M Def.ManipulationOfCompetitions",
+      "cap": 3,
+      "tieu_de": "Manipulation of Competitions",
+      "text": "Manipulation of Competitions: an arrangement, act or intentional omission aimed at improperly altering the result or running of a Competition in order to remove all or part of the unpredictable nature of said Competition, aiming to obtain an undue advantage for oneself or others, including sporting advantage."
+    },
+    {
+      "id": "dinhnghia_ISC_M_SportsBetting",
+      "loai": "DinhNghia",
+      "ma": "ISC-M Def.SportsBetting",
+      "cap": 3,
+      "tieu_de": "Sports Betting",
+      "text": "Sports Betting: wagering a stake in the hope of winning a sum of money by predicting the outcome of an unpredictable future event relating to a Competition."
+    },
+    {
+      "id": "dinhnghia_ISC_M_CompetitionStakeholderS",
+      "loai": "DinhNghia",
+      "ma": "ISC-M Def.CompetitionStakeholderS",
+      "cap": 3,
+      "tieu_de": "Competition Stakeholder(s)",
+      "text": "Competition Stakeholder(s): any natural or legal persons belonging to one of the following categories: • all persons holding a Licence, Super-Licence or a Certificate of registration for the personnel of the Competitors taking part in the FIA World Championships; • all Participants; • all personnel of an Organiser of a Competition entered on the International Sporting Calendar or a national calendar of an ASN; • all designated officials of a particular Competition."
+    },
+    {
+      "id": "dinhnghia_ISC_M_FIAEthicsAndComplianceHotline",
+      "loai": "DinhNghia",
+      "ma": "ISC-M Def.FIAEthicsAndComplianceHotline",
+      "cap": 3,
+      "tieu_de": "FIA Ethics and Compliance Hotline",
+      "text": "FIA Ethics and Compliance Hotline: an online portal that is accessible to anybody wanting to report in a confidential manner concerns of misconduct raised in good faith."
+    },
+    {
+      "id": "dinhnghia_ISC_M_InsiderInformation",
+      "loai": "DinhNghia",
+      "ma": "ISC-M Def.InsiderInformation",
+      "cap": 3,
+      "tieu_de": "Insider Information",
+      "text": "Insider Information: any information relating to a Competition possessed by a person who was able to obtain it only because of their position vis-à-vis motor sport or a Competition, unless this information has already been published or is publicly known, is easily accessible to an interested public or has been divulged in accordance with the regulations governing the relevant Competition."
+    }
+  ]
+}

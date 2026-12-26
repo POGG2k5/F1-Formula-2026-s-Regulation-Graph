@@ -1,0 +1,62 @@
+{
+  "single_hop": {
+    "count": 250,
+    "vec_r5": 204,
+    "vec_r10": 219,
+    "vec_mrr": 164.49285714285708,
+    "vec_exceptions": 0,
+    "hyb_r5": 204,
+    "hyb_r10": 215,
+    "hyb_mrr": 164.08452380952374,
+    "hyb_exceptions": 0,
+    "total_expected_exceptions": 0
+  },
+  "exception": {
+    "count": 250,
+    "vec_r5": 200,
+    "vec_r10": 214,
+    "vec_mrr": 169.7988095238095,
+    "vec_exceptions": 214,
+    "hyb_r5": 200,
+    "hyb_r10": 219,
+    "hyb_mrr": 170.33214285714286,
+    "hyb_exceptions": 219,
+    "total_expected_exceptions": 250
+  },
+  "cross_regulation": {
+    "count": 250,
+    "vec_r5": 185,
+    "vec_r10": 208,
+    "vec_mrr": 149.86468253968252,
+    "vec_exceptions": 0,
+    "hyb_r5": 185,
+    "hyb_r10": 199,
+    "hyb_mrr": 148.8313492063492,
+    "hyb_exceptions": 0,
+    "total_expected_exceptions": 0
+  },
+  "hierarchy": {
+    "count": 250,
+    "vec_r5": 216,
+    "vec_r10": 224,
+    "vec_mrr": 184.0857142857143,
+    "vec_exceptions": 0,
+    "hyb_r5": 216,
+    "hyb_r10": 225,
+    "hyb_mrr": 184.19682539682537,
+    "hyb_exceptions": 0,
+    "total_expected_exceptions": 0
+  },
+  "overall": {
+    "count": 1000,
+    "vec_r5": 805,
+    "vec_r10": 865,
+    "vec_mrr": 668.2420634920636,
+    "vec_exceptions": 214,
+    "hyb_r5": 805,
+    "hyb_r10": 858,
+    "hyb_mrr": 667.4448412698413,
+    "hyb_exceptions": 219,
+    "total_expected_exceptions": 250
+  }
+}

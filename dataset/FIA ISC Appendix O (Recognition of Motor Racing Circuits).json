@@ -1,0 +1,545 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_O",
+      "loai": "PhuLuc",
+      "ma": "ISC App.O",
+      "cap": 1,
+      "tieu_de": "Procedures for the Recognition of Motor Racing Circuits",
+      "text": "APPENDIX O TO THE INTERNATIONAL SPORTING CODE New text = thus Deleted text = Changes during the year = thus Future amendments (at the end of the Appendix) = thus or Procedures for the Recognition of Motor Racing Circuits"
+    },
+    {
+      "id": "muc_phuluc_ISC_O_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 1",
+      "cap": 2,
+      "tieu_de": "Object",
+      "text": "This Appendix, drawn up by the FIA Circuits Commission, shall be referred to by the FIA motor racing circuit inspectors when deciding whether the course concerned shall be granted an FIA Circuit Licence. Only circuits with a valid FIA Circuit Licence can host competitions entered on the FIA International Sporting Calendar. To this end it may be used for initial guidance by course designers and operators. The specific requirements made of a course by the FIA inspectors will be based on the study of the circuit drawings by the FIA and the adaptation of the recommendations to each case individually."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 2",
+      "cap": 2,
+      "tieu_de": "Definitions",
+      "text": "- Course: a road or track, and the inherent installations, used for automobile competitions. A course may be nonpermanent, semi-permanent or permanent depending on the character of its installations and its availability for competitions. - Circuit: closed course, including the inherent installations, beginning and ending at the same point, built or adapted specifically for automobile racing. A Circuit may be nonpermanent, semi-permanent or permanent, depending on the character of its installations and its availability for competitions. - Permanent Course or Circuit: a course/circuit of which the track and all installations are permanent and always available for automobile competitions. - Semi-Permanent Course or Circuit: a course/circuit of which part of the track and installations are permanent, and the remainder is temporarily set up for a specific competition. - Non-Permanent Course or Circuit: a course/circuit which is temporarily set up for a specific competition. - New Circuit: for the purposes of the application of this appendix and any FIA texts concerning circuit construction or safety, the term “New Circuit” denotes a circuit which has not been used for an international race. A circuit, permanent or non-permanent, is no longer considered new once it has been used for international racing, but any modifications made to it subsequently may be considered as “new circuit” elements in themselves. - Track: that part of a course that may have a sealed or unsealed surface, that is designated to be used by competitors for circuit competitions and its boundary may be the edge between its surface and the adjoining ground or a dotted or continuous painted line on a sealed surface, or as indicated by markers on an unsealed surface. - Venue: a permanent or temporary reserved area used for automobile competitions. - Commission: in this Appendix, the term “Commission” refers to the Circuits Commission of the FIA. - Inspection: a visit by delegates of the Commission in order to establish recommendations in accordance with this Appendix, to verify or approve work performed on the basis of such recommendations, or to verify all conditions and services required for the conduct of an international competition. - Circuit licence: a certificate testifying that a circuit has been inspected by the FIA, stipulating the conditions under which it may be used and the categories of cars and competitions which may be admitted, for entries on the International Sporting Calendar of the FIA. - Reference Plan: a dated plan showing the configuration of the circuit and its installations at the time of the FIA inspection, held by both the FIA and the circuit management, which will form an integral part of the circuit licence and which the management will make available, on request, to the race director (if appointed), the clerk of the course or stewards of any international event. The reference plan will be updated by the circuit management and communicated to the FIA by the ASN every time a change is made in agreement with or to conform to a request from the FIA."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 3",
+      "cap": 2,
+      "tieu_de": "Procedure"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 3.1",
+      "cap": 3,
+      "text": "The creators of a new circuit intended for international competitions shall submit a comprehensive dossier of plans and specifications to the ASN of the country of the circuit, who shall in turn submit it to the FIA for approval in principle by the FIA Circuits Commission (see dossier requirements in Supplement 1). The deadline for submission of a new project dossier for consideration is six weeks before each FIA Circuits Commission."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_3_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 3.2",
+      "cap": 3,
+      "text": "The FIA will charge a project study and inspection fee, for processing a new circuit dossier, as well as each time the FIA is asked to approve a proposed modification to an existing circuit. These standard rates will be fixed each year by the FIA. An additional fee will be charged for each study of a modified or alternative configuration requested on behalf of a circuit or required for FIA approval (Supplementary Simulation), within a project analysis over and above the 4 Simulations allowed for in the circuit inspection fees. A fee proportional to the additional percentage of track added to the primary configuration will be charged for a new project submission of a supplementary configuration of a circuit. If the FIA is not made aware of progress of a new or modified project for 3 years or more, it shall be considered as a lapsed application and treated as a new project study except in cases of force majeure determined as such by the FIA Circuits Commission. The first licence of a new circuit project shall be issued from the date that the final inspection has been completed to the FIA’s satisfaction and all conditions and specific requirements set out in the relevant regulations are complied with. FIA circuit licences have a maximum validity period of 3 years. In general, a circuit licence should be renewed on expiry following a satisfactory licence renewal inspection. Should more than 3 years elapse before reissue, any further application may be treated as a new project study except in cases of force majeure determined as such by the FIA Circuits Commission."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_3_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 3.3",
+      "cap": 3,
+      "text": "The FIA, after the examination of each case in relation to its particular circumstances, may recommend modifications and will be kept informed of each step of development, through the ASN."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_3_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 3.4",
+      "cap": 3,
+      "text": "On-site inspections will be performed by the inspector appointed by the FIA Circuits Commission as necessary, with at least one preliminary inspection and one final inspection. For permanent circuits, all work relating to the track surface, permanent features and safety installations shall be completed to the FIA’s satisfaction not later than 60 days prior to the proposed start date of the first international competition to be held (or 90 days for FIA Formula One World Championship competitions). The final inspection of a new permanent circuit shall normally take place not later than 30 days before the proposed start date of the first international competition (or 60 days for FIA Formula One World Championship competitions) to ensure the circuit is presented to the FIA’s satisfaction, and that all conditions and specific requirements set out in the relevant regulations are complied with before the circuit licence can be issued. Any new permanent circuit that is not presented in a satisfactory condition at the final inspection with the possible exception of: i) minor works still to be completed, ii) modifications requested by the FIA inspector or iii) for reasons of force majeure accepted as such by the FIA, shall incur an additional fee of up to 100% of a new project fee. For non-permanent circuits, not later than 120 days before the competition concerned, a dossier in conformity with Supplement 1 and the construction timetable shall be submitted to the FIA for approval. The date and time of the final inspection will be fixed for each case individually by the FIA inspector after a preliminary site inspection which shall take place not later than 60 days before the competition, unless agreed otherwise by the FIA, at which time all work relating to the track surface, with the possible exception of minor modifications or repairs, must be completed to the FIA’s satisfaction. Not later than 30 days before the proposed start date of any international competition held on a non-permanent circuit, the ASN must confirm in writing to the FIA that the circuit construction timetable is on schedule to be completed in the same configuration and with all the same installations as are indicated on the reference plan held by the FIA and inform the FIA of any causes for concern that may lead to the postponement or cancellation of said competition. Should the reference plan not be received or become subject to change without the prior approval of the FIA during the final 30 days before the proposed start date of the intended competition, an additional fee of up to 100% of a new project fee shall be incurred. All non-permanent circuits must be presented for a final inspection 48 hours prior to the first competitive track activity of the first international competition, and subsequently 24 hours prior to the first competitive track activity of any international competition unless agreed otherwise by the FIA. This final inspection must be completed to the FIA’s satisfaction and all conditions and specific requirements set out in the relevant regulations must be complied with before the circuit licence can be issued. The postponement or cancellation of any competition registered on the FIA International Sporting Calendar due to the circuit being deemed ineligible for international competition will be referred to the FIA World Motor Sport Council. In addition, the FIA is entitled to pursue any additional costs incurred as a result of a competition being postponed or cancelled due to a circuit being ineligible for international competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_3_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 3.5",
+      "cap": 3,
+      "text": "The above procedures are also mandatory for circuits undergoing major modifications. Any modifications to the layout or safety installations which are not submitted for FIA acceptance prior to execution are liable to render the circuit licence invalid and therefore the circuit ineligible for international competitions. It is highly recommended to host representative track activity on any new or modified circuit in order to test the readiness of the track, and in particular the track surface, prior to the first international competition. The FIA must be informed via the ASN of any causes for concern that may lead to the postponement or cancellation of said competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_3_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 3.6",
+      "cap": 3,
+      "text": "Preliminary consultations on future projects or modifications with the FIA Safety Department may be requested through the ASN by way of a relevant dossier submission. However, FIA inspectors will not respond to invitations to undertake consultations or site visits except when mandated to do so in the context of an FIA inspection in conformity with Articles 4.4 and 4.5 of this Appendix."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 4",
+      "cap": 2,
+      "tieu_de": "Inspections"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 4.1",
+      "cap": 3,
+      "text": "Inspections by their ASN or by the FIA at the request of the ASN will be mandatory for all FIA licenced circuits to be used for competitions entered on the FIA Calendar, or with the participation of drivers from countries other than that of the organiser. Dossiers of the circuits (established according to Supplement 1) and copies of the reports (following Appendix O procedures) must be supplied to the FIA and, if applicable, the ASN must confirm in writing to the FIA that the circuit meets the appropriate criteria in all respects. Licence renewal inspections must be requested by the ASN a minimum of three months before any competition entered on the International Sporting Calendar. The licence renewal date shall normally be the expiry date of the previous licence. Licence renewal inspections shall be requested by the ASN on behalf of the circuit concerned a maximum of six months and a minimum of three months before the expiry date of the licence. Should more than six months elapse between the licence renewal date and a completion of work report being provided to the FIA by the ASN, another inspection may be required. In certain circumstances, at the discretion of the FIA, the validity of a circuit licence may be extended briefly in order to cover particular conditions. A licence extension may be requested by the ASN at the corresponding fee category and may be subject to ASN confirmation of the state of the circuit. The licence extension document will be issued by the Secretary of the Circuits Commission. Note: From 2026 onwards, an updated reference plan in the correct format according to the FIA circuit drawing standard described in Supplement 1 and reflecting the current configuration of the circuit and its installations must be submitted by the ASN to the FIA at the same time as the licence renewal request. This reference plan should include layouts of the 3D track centreline, track edges and first line of protection for both the track and the pit lane."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 4.2",
+      "cap": 3,
+      "text": "Inspections de circuits par la FIA 4.2 Mandatory circuit inspections by the FIA obligatoires et catégories de droits | and their fee categories [Table: Type of mandatory circuit inspection | Fee Category] New circuits intended for international competitions, for first licence Grade 1 approval (including up to 2 Simulations and up to 3 inspections) — Fee Category: A New circuits intended to host a round of the FIA Formula One World Championship (including up to 2 Simulations and up to 3 inspections) — Fee Category: A1 New circuits intended for international competitions, licence Grades 1E, 1T (including up to 2 Simulations and up to 3 inspections) — Fee Category: B1 New circuits intended for international competitions, licence Grades 2, 2E, 2T (including up to 2 Simulations and up to 3 inspections) — Fee Category: B2 New circuits intended for international competitions, licence Grades 3, 3E, 3T (including up to 2 Simulations and up to 3 inspections) — Fee Category: B3 New circuits intended for international competitions, licence Grades 4, 4E, 4T (including up to 2 Simulations and up to 2 inspections) — Fee Category: B4 New circuits intended for international competitions, licence Grade 5 (including up to 2 Simulations and up to 2 inspections) — Fee Category: B5 New circuits intended for international competitions, licence Grades 6A, 6G, 6R, 6RW, 6GW (including up to 2 Simulations and up to 2 inspections) — Fee Category: B6 Circuits having undergone significant changes to the layout or safety installations and circuits requesting a higher grade of licence, Grades 1, 1E, 1T and 2, 2E, 2T (includes up to 2 Simulations) — Fee Category: C1 Circuits having undergone significant changes to the layout or safety installations and circuits requesting a higher grade of licence, Grades 3, 3E, 3T, 4, 4E, 4T (includes up to 2 Simulations) — Fee Category: C2 Yearly homologation fee or renewal of an FIA circuit licence, Grades 1, 1E, 1T — Fee Category: D1 Yearly homologation fee or renewal of an FIA circuit licence, Grades 2, 2E, 2T — Fee Category: D2 Renewal of an FIA circuit licence, Grades 3, 3E, 3T — Fee Category: D3 Renewal of an FIA circuit licence, Grades 4, 4E, 4T — Fee Category: D4 Renewal of an FIA circuit licence, Grade 5 — Fee Category: D5 Renewal of an FIA circuit licence Grade 6A for Autocross competitions — Fee Category: D6 Renewal of an FIA circuit licence Grade 6G for Ice Racing competitions — Fee Category: D7 Renewal of an FIA circuit licence Grade 6R for Rallycross competitions — Fee Category: D8 Yearly homologation fee and check inspection of any circuit to be used for a competition of the FIA World Rallycross Championship; renewal of an FIA circuit licence Grade — Fee Category: D9 6RW and 6GW, for World Rallycross circuits Check inspection Grade 1 | E1 Check inspection Grade 2 | E2 Check inspection Grade 3 | E3 Check inspection Grade 4 | E4 Check inspection Grade 5 | E5 Yearly homologation fee and check inspection before each competition of the FIA Formula One World Championship | F1 Yearly homologation fee and check inspection before each competition of the FIA World Endurance Championship; | F2 Yearly homologation fee and check inspection before each competition of the FIA Formula E World Championship; | F3 Check inspection of all non-permanent circuits before any international competition | F4 Homologation or licence renewal of each alternative track configuration | G Check inspection of alternative track configuration | H Check inspection Grade 6, Autocross, Rallycross or Ice Racing circuits | J Review of Grade 5 Provisional Circuit Licence application dossier including 1 inspection and 1 simulation (to be deducted from the Category A or B fee upon approval for the circuit licence) | K International Licence for a Track for Record Attempts | R Inspection of a Drag Strip: Major inspection, FIA Championship | Type A Inspection of a Drag Strip: Major inspection, international events | Type B Inspection of a Drag Strip: Check Inspections | Type C Simulations may also be requested and charged for under the following categories: - Feasibility Study: preliminary consultations on future projects or modifications to existing circuits including 1 inspection and 1 simulation. - Supplementary Simulations: Simulation results remain the property of the FIA, which will report to the ASN any recommendations arising from them. The fee is charged by the FIA to the applicant ASN on receipt of the dossier for new projects, or after the inspection for existing circuits. Payment of the fee for a new project must be received by the FIA in cleared funds before any simulation work is undertaken. This fee is nonrefundable. The fee covers all expenses except for the inspectors’ board and lodging in the country concerned, which must be borne directly by the circuit owners or ASN. The rate applying to each category will be fixed by the FIA each year. Yearly homologation fees are charged by the FIA to the applicant ASN in the intervening years between each licence renewal. These above fees are separate from the fees which will be incurred for inspection of the Medical Facilities of the Circuit, which will be organised and invoiced separately through the Medical Commission."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_4_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 4.3",
+      "cap": 3,
+      "tieu_de": "Inspections may also be decided for other reasons",
+      "text": "- by the World Motor Sport Council, the Commission or its President, or at the request of circuit representatives through their ASN, for which the appropriate fee category will be decided in each case."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_4_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 4.4",
+      "cap": 3,
+      "tieu_de": "Procedures for FIA inspections"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_4_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O 4.4.1",
+      "cap": 4,
+      "text": "Inspectors will be appointed by the Commission or its President, from the list of inspectors approved by the World Motor Sport Council. -"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_4_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O 4.4.2",
+      "cap": 4,
+      "text": "Inspectors must be accompanied at the circuit by a representative of the ASN concerned. No inspection will be organised without the ASN’s agreement."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_4_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O 4.4.3",
+      "cap": 4,
+      "text": "Prior to the inspection, the inspector shall have been able to study the circuit dossier and plans of any projected work (see Supplement 1). In the case of already established circuits this shall include the completed standard FIA circuit questionnaire and all related documents. If requested by the FIA prior to or after an inspection, the structural conformity of the circuit safety installations shall be the subject of a structural engineer’s declaration supplied by the ASN to the FIA (this applies to all circuits, including rallycross and autocross). Failure to meet these conditions will result in an additional fee of up to 50% of the new project fee in the case of new circuits, an additional fee of up to 50% of the relevant inspection fee for existing circuits, and/or cancellation of the inspection."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_4_4_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O 4.4.4",
+      "cap": 4,
+      "text": "Representatives of the press will not be admitted on the track during the inspection, and the ASN and circuit representatives will be responsible for ensuring that the inspectors are not in any way impeded in the execution of their task by persons whose presence is not essential to it. No vehicles will be circulating on the course during the inspection unless this is unavoidable due to the use of public roads."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_4_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 4.5",
+      "cap": 3,
+      "tieu_de": "FIA inspection reports",
+      "text": "Inspectors’ reports will be submitted to the Secretary of the Commission; only reports sent from the Secretary to the ASN concerned shall be valid."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 5",
+      "cap": 2,
+      "tieu_de": "Consequences of an inspection"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 5.1",
+      "cap": 3,
+      "text": "Whenever an inspection report is officially sent by the Secretary to the ASN of the circuit concerned, this ASN will have a maximum of six weeks to forward to the FIA any comment on the said report. In the absence of any comment, the report and any specified schedule of works will be considered accepted by all parties. If, however, after this six-week period there remains a persistent disagreement between the inspectors and the ASN concerned on any point of the report, the FIA Circuits Commission President will examine and finally settle the matter."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 5.2",
+      "cap": 3,
+      "text": "It is understood that the organisation of an international competition may not be allowed if the required work has not been fully carried out according to the schedule established by the inspector. The FIA (or its World Motor Sport Council) is entitled to allow any international competitions on a circuit or, if the directions of the FIA Circuits Commission have not been complied with, to prohibit them. Should an ASN become aware that a circuit no longer conforms to the conditions of issue of an FIA circuit licence for the purpose of a competition for which the FIA circuit licence is required, this must be documented and reported to the FIA by the ASN at the first opportunity. In the event that any competition registered on the FIA International Sporting Calendar is postponed or cancelled due to non-completion of the specified schedule of works, noncompliance with the conditions and specific requirements set out in the relevant regulations or for any other reason that renders the circuit ineligible for international competition an additional fee equivalent to the original project fee will be charged and the postponement or cancellation will be referred to the FIA World Motor Sport Council. In addition, the FIA is entitled to pursue any additional costs incurred as a result of a competition being postponed or cancelled due to a circuit being ineligible for international competition. Should a circuit combine more than one layout, the approval is only valid for the inspected configuration(s). Circuits are accepted for the running of competitions entered on the FIA International Sporting Calendar only in the same configuration and with all the same installations as are indicated on the reference plan held by the FIA and which are agreed with the FIA inspector."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 6",
+      "cap": 2,
+      "tieu_de": "Circuit licence grades"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 6.1",
+      "cap": 3,
+      "tieu_de": "Circuit licence",
+      "text": "FIA circuit licences are issued in grades from 1 to 6 according to the types and groups of cars for which it is deemed that the circuit is suitable and are issued with the sole purpose of permitting the registration of races on the FIA International Calendar, for the categories of vehicles specified. The types and groups indicated below correspond to the classification established in Article 1 of Appendix J and to the FIA regulations for historic (Appendix K), offroad and alternative energy vehicles. The organisers of any motor sport competition involving high-voltage vehicles must ensure compliance with the operational safety requirements listed in Supplement 10 of Appendix H. Each licence grade 1-4 is also valid for all categories of cars in the grades below it, 1 being the highest grade. The granting of a licence is a pre-requisite for the submission of an application to enter any circuit competition on the FIA International Sporting Calendar, in the category covered by the licence, including any circuit race included in the itinerary of a rally, but is not in itself sufficient for a competition to be entered on the calendar in the context of an FIA championship. The FIA reserves the right to issue a licence restricted to a specific vehicle type or weight/power ratio as determined by the FIA Circuits Commission. This licence will be clearly identified as restricted by the designation “R” and/or the term “RESTRICTED” and the conditions of the restriction shall be as prescribed on the licence. The FIA reserves the right to issue a licence for the testing of vehicles for international competition or for the purposes of demonstrating a vehicle’s handling capabilities. Such licences will be clearly identified as for “TESTING” only with the designation “T” and the specific term of the conditions of issue of the licence as follows: • T (competition car testing – refer Appendix H, Supplement 1) • T2 (competition car testing with maximum 2 cars on track simultaneously) • • TR (road registrable vehicles only). FIA international circuit licence grades 1-4 and 6 only concern vehicles complying with Appendices J and K unless specifically identified in the table below. [Table: GRADE | CATEGORIES OF CARS] 1. — CATEGORIES OF CARS: Automobiles of Groups D (FIA International Formula) and E (Free Formula) with a weight/power ratio of less than 1 kg/hp. Historic cars according to the table below. Historic cars – Formula One Post-1985. 1T. — CATEGORIES OF CARS: Testing of Previous F1 Cars (TPC) as defined in the current FIA Formula 1 Sporting Regulations. 2. — CATEGORIES OF CARS: Automobiles of Groups D (FIA International Formula) and E (Free formula) with a weight/power ratio of between 1 and 2 kg/hp. Historic cars according to the table below. FE — CATEGORIES OF CARS: Electrically powered automobiles as defined in the current FIA Formula E World Championship Sporting Regulations. FE 2T — CATEGORIES OF CARS: Testing of automobiles with a weight/power ratio of between 1 and 2 kg/hp. 3. — CATEGORIES OF CARS: Category II Automobiles with a weight/power ratio of between 2 and 3 kg/hp. Historic cars according to the table below. 3T. — CATEGORIES OF CARS: Testing of automobiles with a weight/power ratio of between 2 and 3 kg/hp. 4. — CATEGORIES OF CARS: Category I Automobiles. Category II Automobiles with a weight/power ratio higher than 3 kg/hp. Historic cars according to the table below and in compliance with the provisions of Appendix K if not included in Grades 1, 2 and 3. 4T. — CATEGORIES OF CARS: Testing of automobiles with a weight/power ratio higher than 3 kg/hp. *Weight = weight of vehicle in kg in running condition including driver at zero fuel as described in the relevant technical regulations. ** Power = maximum power output of vehicle in hp as measured at the crankshaft. ***FE Licence = The licence will display the generation of cars for which it is valid, and any updates to the generation of vehicle and its performance will require a new circuit safety study to ensure compliance with the minimum safety standards. **** Circuit grades 1E, 2E, and 3E are authorised to host competitions at the performance levels of the car generation in use at the date of issue of the licence. Automobiles historiques / Historic Automobiles Circuit grade | Period concerned | Category-Class Grade 1 | J | Formule 1 post-1985 / Formula One post-1985. Grade 2 | G/H/I/J | Automobiles : F1/4 – F2/4 – F2/5 – F5/2A – F5/2B – F3000/1A TSRC17 – TSRC18 – TSRC51 TSRC28 – TSRC29 – TSRC30 – TSRC52 TSRC40 – TSRC41 – TSRC42 – TSRC53 TSRC46 – TSRC47 – TSRC48 – TSRC54 Automobiles and Grand Touring Group 5: HST4 – HST5 I Automobiles in specific American categories: AN/1G – CAN/1H – CAN/3 Automobiles : GC/1A – GC/1B – GC/2A – GC/2B Grade 3 | F/G/H/I/J | Monoplaces / Single-seaters: F1/3 – F3/4 – F5/1 Grade 4 | in compliance with the provisions of Appendix K not included in Grades 1, 2 and 3 above. Grade 5. Provisional FIA Circuit Licence Entry level licence for developing circuits that may wish to apply for a higher grade of circuit licence 1 to 4 in the future. Not for international competition. Grade 6. Off-Road 6A Autocross (all classes) 6R Rallycross (all classes) 6RW Rallycross (World Championship) 6G Ice Racing (all classes) 6GW Ice Racing (World Championship) Oval tracks will only be licensed for international competitions for cars approved for use on them by the FIA. These are currently cars specifically designed for racing on paved oval tracks over 1 mile long (such as NASCAR Cup cars) and those open-wheel cars which comply with regulations and performance requirements specifically concerning: - side intrusion protection - driver head protection - frontal impact energy dissipation - wheel tethers. No oval track competition for any other category, formula or class will be accepted on the International Calendar unless its technical regulations have been submitted by the appropriate ASN and approved for oval racing by the FIA."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 6.2",
+      "cap": 3,
+      "tieu_de": "Environmental Accreditation Certificate",
+      "text": "[Table: Permanent Circuits | Level of accreditation and deadlines] Grades 1, 2 and 6R — Level of accreditation and deadlines: 3* by 2025 (only mandatory for Circuits hosting FIA World Championship Competitions). Grades 3, 4 and 6 — Level of accreditation and deadlines: 3* by 2030 (only mandatory for Circuits hosting FIA- Championships. New permanent Circuits hosting FIA World Championship Competitions for the first time from 2024 will be given a two-year period to obtain accreditation."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 7",
+      "cap": 2,
+      "tieu_de": "Circuit conception"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.1",
+      "cap": 3,
+      "tieu_de": "General",
+      "text": "The considerations in this article are intended to be of assistance in the basic conception of circuit projects for submission to the FIA in view of future licensing (see Article 3.1). Article 3.1). This article does not apply to autocross and rallycross circuits, for which the prescriptions in the regulations of the FIA World Rallycross Championship and the FIA European Championships for Autocross and Rallycross should be respected. In those countries where the law demands it, those responsible for a course must ensure that the prescriptions laid down by the public authorities are complied with and must obtain their official approval."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.2",
+      "cap": 3,
+      "tieu_de": "Plan",
+      "text": "The shape of the course in plan is not subject to restrictions, although the FIA may recommend changes in the interests of good competition and from practical necessity. The maximum permitted length for straight sections of track is 2 km. If the circuit is intended for FIA Championship, Trophy or Cup competitions, the length should be calculated to satisfy the minima stipulated in Supplement 2. It is recommended that the length of any new circuit should not exceed 7 km. The length of a circuit for the calculation of race distances, race records and classifications is considered to be that of the en centreline of the track. Unless otherwise stated, all references to straights and curves in these criteria concern the actual trajectory followed by the cars with the highest performance and not the geometrical form of the layout (the trajectory, when traced on the plan, will generally have the effect of reducing the straights and elongating the curves: when planning or modifying a course, the designer must base his calculations upon it)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.3",
+      "cap": 3,
+      "tieu_de": "Width",
+      "text": "When planning new permanent circuits, the track width foreseen should be at least 12 m. Where the track width changes, the transition should be made as gradually as possible, at a rate not greater than 1 m in 20 m total width. The width of the starting grid should be at least 15 m; this width must be maintained through to the exit of the first corner (as indicated by the racing line). Existing circuits requesting international recognition but which are narrower, may be approved if national competitions have regularly been organised on them."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.4",
+      "cap": 3,
+      "tieu_de": "Longitudinal profile",
+      "text": "Changes in gradient, either convex or concave, must be made using vertical radii adequate for the performance of the cars. In general, changes in gradient should be avoided in high speed braking or curved sectors or where acceleration is strongest. The gradient of the starting grid should not exceed 2%."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.5",
+      "cap": 3,
+      "tieu_de": "Transversal inclination, drainage",
+      "text": "Along straights, the transversal incline, for drainage purposes, between the two edges of the track or between the centreline and the edge (camber), should not exceed 3% (1.7o), or be less than 1.5% (0.9o). In curves, the banking (downwards from the outside to the inside of the track) should not exceed 10% (5.7o) (with possible exceptions in special cases, such as speedways or oval tracks). An adverse incline is not generally acceptable unless dictated by special circumstances. Any variation in transversal incline, particularly along the entry and exit sections of a planimetrical curve, should have adequate altimetrical transitions, based on the trajectory and on consideration of point 7.4. Systems for adequate drainage of water from the track, pit lane, paddock and public areas should be treated as a priority in the planning stage. In places where water is known to accumulate on the track a series of transversal grooves may be cut into the asphalt in order to direct water off the track in the direction of the verge. A designer should provide evidence to the FIA that consideration for surface water flow has been adequately given, most particularly for new circuits particularly when there are asphalt link sections."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.6",
+      "cap": 3,
+      "tieu_de": "Track edges, verges and run-off areas",
+      "text": "Unless otherwise indicated because of features such as pit exit and entry roads, a permanent track should be bordered along its entire length on both sides by continuous white lines clearly marked in anti-skid paint, minimum 10 cm wide, and compact verges, usually between 1 m and 5 m wide, having an even surface. These verges should be a continuation of the transversal profile of the track, with no step between track and verge: any transition should be very gradual. A run-off area is an area of ground between the verge and the first line of protection. A runoff area should be graded to the verge. If the area has a slope, this should not exceed 25% upwards (does not apply to gravel beds) or 3% downwards, with a smooth transition from track to run-off area, in relation to the lateral projection of the track surface."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.7",
+      "cap": 3,
+      "tieu_de": "Starting straight (see also point 7.3)",
+      "text": "For standing starts, there should be at least 6 m length of grid per car (8 m for the Formula One World Championship). There should preferably be at least 250 m between the start line and the first corner. By corner, in these cases only, is understood a change of direction of at least 45°, with a radius of less than 300 m."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.8",
+      "cap": 3,
+      "tieu_de": "Protective measures",
+      "text": "When determining measures intended for the protection of spectators, drivers, race officials and service personnel during competitions, the characteristics of the course should be taken into consideration (track layout and profile; topography; racing trajectories; adjacent areas, buildings and constructions) as well as the speed attained at any point of the track. In order to absorb a car’s energy and/or provide conditions for the driver to regain control, various deceleration systems and energy-dissipating and stopping barriers may be installed to constitute a first line of protection. The installation may include grass or sealed surface run-off areas, deceleration beds filled with appropriate aggregate, stopping barriers, energy-absorbing barriers or a combination of these measures. As a general principle, where the estimated impact angle is low a continuous, vertical barrier is required, and where it is high energy- dissipating devices and/or stopping barriers. Where provided, run-off areas will be principally situated on the exterior of the corners and may typically have depths from around 30 m to 100 m, according to the approach and cornering speeds expected on the track. In addition, supplementary measures for the protection of public areas, which should be placed at the same level as or higher than the track edge, may be required. The admission of the public to any areas and the conditions existing in those areas must be in conformity with the laws of the country of the circuit. The FIA can provide advice on the above, after examination of the proposed layout in each case on request from the ASN of the country of the projected circuit."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.9",
+      "cap": 3,
+      "tieu_de": "Circuit buildings and installations",
+      "text": "Requirements regarding Race Control, Timing Room, Marshal Posts, Pits, Paddock area, Medical Centres, etc. vary according to the types of competition planned; each project should be established by collaboration between the circuit management, the ASN and the FIA (basic requirements are specified in Appendix H). A pit lane at least 12 m wide, with pit garages and race control facilities, should be foreseen adjacent to the starting straight, separated by a pit wall and signalling platform. Adequate pit entry and pit exit lanes should leave and join the track at points avoiding interference with the racing line. Bridges and/or tunnels for personnel, trucks and emergency services to pass from the inside to the outside of the circuit must be foreseen in the planning stage as they may seriously influence the layout."
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_7_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 7.10",
+      "cap": 3,
+      "tieu_de": "Service roads",
+      "text": "The emergency service requires an adequate number of vehicle holding areas and service roads behind the first line of protection and access points to the track, to enable the emergency vehicles to reach, unimpeded, any point of the track and the medical centre and the exits from the circuit quickly. Facilities for emergency services destined for public areas should respect the national requirements in the country of the circuit."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 8",
+      "cap": 2,
+      "tieu_de": "Measurement of circuit length",
+      "text": "The length of a circuit for the calculation of race distances, race records and classifications is considered to be that of the centreline of the track. The centreline of the track is the median line between the left and right edges of the asphalt of the track as delimited by the required white lines; particular attention should be paid to this in the case of circuits on city streets. The length should preferably be measured in the field on site (average of the measurements of the left and right edges), but failing that it may be calculated. To this end, the following method is proposed: The geometrical form of the layout shall be defined in terms of plan and longitudinal profile along the track centreline, and this layout shall be used in the calculation of the official circuit length. The plan definition shall include the horizontal centreline length of all straights and curves, the radius of all circular curves and the mathematical description of all transition curves. The longitudinal profile shall be defined in terms of either vertical circular curves or a series of centreline levels at intervals of not less than 10 m, accurate to 0.01 m. The official track length will be calculated to an accuracy of 1 m by combining the horizontal track length with the longitudinal profile."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 9",
+      "cap": 2,
+      "tieu_de": "Facilities for the disabled",
+      "text": "The public areas of the circuit must meet the local legislation for disabled access. It is recommended that, as a minimum, the following facilities be provided at all race venues for the benefit of spectators with disabilities: - A designated viewing area, capable of accommodating disabled spectators in wheelchairs and their attendants; - Toilet facilities for the disabled, with wheelchair access, located close to the designated viewing area ; - Reserved parking places on asphalt or concrete, with sufficient space to permit the movement of wheelchairs, located reasonably close to the designated viewing area; - Medical facilities which, although not necessarily for the exclusive use of the disabled, have been designed with them in mind, with appropriate ease of access; - Paved pathways permitting wheelchair movement between the above facilities. Appropriate facilities must be provided for competitors with disabilities in the garage area, paddock, pit lane, race control building, briefing rooms, and to enable access to the podium."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 10",
+      "cap": 2,
+      "tieu_de": "Trackside advertising and structures",
+      "text": "Advertisement signs and hoardings, video screens and other trackside structures must be stable and secure. Location and characteristics of advertising should be such as not to interfere with drivers’ and officials’ visibility and not to produce an adverse or misleading optical effect (e.g., bewildering repetition of brightly contrasting posters, badly placed hoarding inducing misjudgement of the road layout, etc.). No form of advertising or decoration is permitted on the track surface. Any advertising on or decoration of the surface of a paved run-off area must be effected such that there is no lessening of its skid resistance value, according to FIA Standard 3503-2019. All other advertising between the track and the first protection barrier is prohibited, with the exception of advertising panels added for a competition which must be approved a) by the clerk of the course, or the race director if there is one, and b) by an ASN delegate, for each specific construction and location. All such signs must be designed to break if impacted by a car into lightweight, harmless pieces but also to withstand the wind conditions in which racing may take place. They must be positioned so as to in no way obstruct the vision of marshals or drivers in race conditions. They must not be positioned on the exterior, or on either side of the exit, of corners and must not be situated less than 3 m from the track edge. Metallic materials are prohibited; non-flammable expanded polystyrene or similar, maximum 100 mm thick, is acceptable. Tethers must not be used; articulations and ties should be in lightweight fabric. Any advertising on the walls or guardrails of the first line of protection should be either painted on or in the form of adhesive posters which, in the case of guardrails, should normally follow exactly the contours of the rail. In the case of concrete walls, such adhesive posters (vinyl) should be in lengths of no greater than 4m, with the split line concurrent with the joint between concrete blocks. The use of lightweight, flexible panels or banners fixed to the front of the first line of protection or a safety barrier (e.g., Tecpro, tyre/conveyor) but not extending above it is not recommended and may be authorised only in areas that are far from the track and where impacts will in all probability be perpendicular to these structures. Irrespective of the length of the advertising area, the individual panels and/or banners from which it is made may not be more than 150 cm in length. The use of advertising panels is prohibited on any type of barrier parallel to the track and to the trajectory of the racing vehicles. Such advertising shall not compromise the visibility and safety of marshals or their ability to perform their trackside duties. All advertising is subject to the approval of the Race Director, if appointed, or Clerk of the Course. Overhead structures extending in front of the first line of protection must be sufficiently high so as to provide a minimum clearance of 4.5 metres above the ground. They must be certified, by an engineer, as complying with the relevant standards of strength and stability for avoiding collapse or detachment, due to high winds or an impact against the first line of protection, as must structures extending above it. Should the visibility of the signal so require, and subject to the agreement of the FIA, the height of the bottom of any light signalling panels installed above the track or verge must not be less than 2.5 m and may need adjusting according to the type of competition vehicles. Any structure behind the first line of protection should be at least 1 m behind and not obstruct circulation or emergency services in any way. However, the clerk of the course, or the race director if there is one, may require a greater distance in particular cases. Should a structure be positioned so that it could, if it fell, cross a safety barrier, it should be certified by an engineer as complying with the relevant standards of strength and stability for avoiding this. Any continuous advertising structure in front of the second line of protection should have been specifically approved by the clerk of the course, or the race director if there is one, and should not obstruct access points. Any continuous advertising structure secured to the second line of protection must be made of lightweight non-metallic material capable of withstanding the expected wind conditions and, in addition, all such structures must be specifically approved by the race director or clerk of the course. Electronic over-track signage is permitted under the same conditions as the traditional signs. Such signs must not be at ground level if in front of the first line of protection. Any electronic signage must remain static whenever competition cars are on the circuit. Nevertheless and subject to the approval of the Race Director if appointed, or the Clerk of the Course, the rear of an over-track sign may be ‘moving’ provided it cannot be seen by drivers from any part of the track. In this case, care should be taken to avoid ‘flare back’ e.g. when raining, at night. Subject to the approval of the Race Director if appointed, or the Clerk of the Course, ‘moving’ signs may be permitted in locations behind the first line of protection where they are mounted parallel with race direction provided they cannot be seen by drivers from any part of the track."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_11",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 11",
+      "cap": 2,
+      "tieu_de": "Accident reporting",
+      "text": "Whenever an accident occurs, in testing or racing, which causes the hospitalisation of any person, significant distortion of the car’s cockpit or of track installations (or demonstrates the efficiency of such installations in a high-energy accident), the circuit owner will be responsible for ensuring that a detailed report on the circumstances, the injuries and any damage to cars and circuit features is submitted to the ASN and, where the laws of the country allow, to the FIA. The report should as far as possible include: video recording of the car and scene made immediately after the accident; team data recordings from the car; an engineer’s report on the condition of the car; medical reports; marshals’ and eye witness reports. This obligation is a condition of validity of the circuit licence and failure to comply with it will be reported to the World Motor Sport Council."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_12",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O 12",
+      "cap": 2,
+      "tieu_de": "Circuit maintenance",
+      "text": "It is recommended that the ASN should make regular inspections during the period of the licence. Proper maintenance of the circuit and its installations is a condition of the licence; the circuit should be checked not only before a competition, but also afterwards, so that the damage can be assessed and a repair programme established. The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.1",
+      "cap": 3,
+      "tieu_de": "Track surface",
+      "text": "The main items which need regular attention include : Cleanliness and general condition.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.2",
+      "cap": 3,
+      "tieu_de": "Edges, verges and lateral areas",
+      "text": "The main items which need regular attention include : All edges, verges and lateral areas should be level with the edge of the track and all areas behind kerbs filled in and level. In all grasscovered areas, the grass should be kept trimmed; dry grass and all vegetation should be removed. Vegetation should be removed from gravel beds. All lateral areas, up to the first protection, should be kept clear of any obstruction.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.3",
+      "cap": 3,
+      "tieu_de": "Guardrails",
+      "text": "The main items which need regular attention include : All guardrail supports should be regularly checked by the circuit management to ensure their structural integrity is sound. Correct overlaps must be maintained. The maximum spacing between the bottom rail and the ground and between the upper rails should not exceed 4 cm. For newly built circuits licensed from 2019 onwards, only metal supports shall be used. For existing circuits, a programme of works should be established to ensure any existing wooden guardrail supports are replaced with metal.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.4",
+      "cap": 3,
+      "tieu_de": "Tyre barriers",
+      "text": "The main items which need regular attention include : Tyre barriers should be checked for firm location to existing structures and tight attachment together. Tyres should be bolted tightly in piles before installation.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.5",
+      "cap": 3,
+      "tieu_de": "Spectator and debris fencing",
+      "text": "The main items which need regular attention include : These fences should be checked regularly for support and tensioning. The fences should be checked for deterioration. Significant repairs or modifications to existing debris fences must always be carried out in accordance with the specifications contained within the most recent version of the FIA Circuit Guidelines.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.6",
+      "cap": 3,
+      "tieu_de": "Kerbs",
+      "text": "The main items which need regular attention include : Kerbs should be continually checked for damage. Broken kerbs should be repaired/replaced immediately. When repainting kerbs, avoid building up an accumulation of paint thickness.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.7",
+      "cap": 3,
+      "tieu_de": "Drains and drainage",
+      "text": "The main items which need regular attention include : Drains should be cleaned and inspected by the ASN for correct operation prior to major competitions.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.8",
+      "cap": 3,
+      "tieu_de": "Service roads",
+      "text": "The main items which need regular attention include : Service roads should be kept in good condition, with smooth surfaces; they should be kept clear of all obstructions.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.9",
+      "cap": 3,
+      "tieu_de": "Circuit demarcation lines",
+      "text": "The main items which need regular attention include : All demarcation lines for Track, Pits and grid markings should should be kept clear and clean and preferably repainted prior to major competitions according to FIA Standard 3503-2019, without building up an norme FIA 3503-2019, en prenant soin accumulation of paint thickness.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.10",
+      "cap": 3,
+      "tieu_de": "Observation and vision",
+      "text": "The main items which need regular attention include : Clear vision should be maintained at all times between consecutive Marshal Posts/Signalling locations, etc. Trees and vegetation should be cleared or trimmed to maintain good vision.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_11",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.11",
+      "cap": 3,
+      "tieu_de": "Communications",
+      "text": "The main items which need regular attention include : Telephone and other communications should be checked.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_12",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.12",
+      "cap": 3,
+      "tieu_de": "Arrestor Beds",
+      "text": "The main items which need regular attention include : All gravel beds are to be designed to enable the rapid recovery of stranded vehicles from them. Any vegetation is to be removed, the infill material regularly turned over to avoid compaction and material added as necessary to ensure the surface is on the same plane as the surrounding land.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_13",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.13",
+      "cap": 3,
+      "tieu_de": "Barrier Repair",
+      "text": "The main items which need regular attention include : Any repair to a barrier or other safety element of a circuit should ensure that the repaired barrier has the same safety performance that it had before it was damaged. In cases where this is not possible, the barrier should be replaced by a barrier of an equivalent or increased level of safety performance.",
+      "cau_dan": "The main items which need regular attention include :"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_12_14",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O 12.14",
+      "cap": 3,
+      "tieu_de": "Safety Road Map",
+      "text": "The following table describes the current and upcoming implementation of circuit safety standards: FIA Description | 2025 | 2026 | 2027 STANDARD 3501-2017 | Safety Barriers1 | Mandatory new G1 circuits (2019=>) Mandatory new G2 circuits (2022=>) Mandatory new G3 circuits (2025=>) Recommended on all circuits. | Mandatory new GFE circuits |  3502-2018 | Debris Fences | Mandatory new G1 circuits (2019=>) Mandatory new G2 circuits (2022=>) Mandatory existingG1 circuits (2023=>) Mandatory new G3 circuits (2025=>) Recommended on all circuits. | Mandatory existing G2 circuits Mandatory new GFE circuits |  3503-2019 | Paints | Mandatory all (2021) |  |  3504-2019 | Light Panels | LP-G1 mandatory for ALL grade 1 circuits hosting a round of the FIA Formula 1 World Championship (2023) LP-G1 mandatory new G1 circuits (2020) LP-G2 mandatory new G2 circuits (2022) LP-G3 mandatory new G3 circuits (2022) LP-G2 mandatory for ALL circuits hosting FIA Championships requiring a minimum G2 circuit licence. LP-G1 Recommended all G1 circuits. LP-G2 Recommended all G2 circuits. LP-G3 Recommended all G3 & G4 circuits. LP-G3 mandatory for ALL circuits hosting FIA Championships requiring a minimum grade 3 or GFE circuit licence. | LP-G24 mandatory new GFE circuits |  1. 2. 3. 4. 5. 1. The term “Safety Barrier” refers to any energy absorbing barrier other than tyres or “SAFER” barriers installed in front of the first line of protection. Tyre barriers are still permitted provided they constructed according to the FIA Circuit Guidelines. When safety barriers are recommended instead of tyre barriers or “SAFER” barriers, they must be homologated according to FIA Standard 3501-2017. 2. “New\" refers to newly constructed circuits. Pre-existing circuits that have never had an FIA homologation before, or with an FIA circuits licence that has expired for more than 3 years, must submit a plan to phase in the new circuit equipment over a subsequent 3-year period. 3. Refers to all FIA licenced circuits hosting FIA Championships only. Circuits hosting FIA International Series will be included at a later date once the impact on the circuit ecosystem is better understood. 4. Refers to the Light panel grade (LP-G) of homologation which may differ from the grade of the circuit licence. 5. New debris fence installations on existing circuits must be in compliance with FIA Standard 3502-2018, and it is recommended to use approved suppliers and materials when conducting significant repairs or modifying existing debris"
+    },
+    {
+      "id": "muc_phuluc_ISC_O_Suppl1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O Suppl1",
+      "cap": 2,
+      "tieu_de": "OBLIGATORY CIRCUIT DOSSIER",
+      "text": "The circuit dossier should include information as follows: 1) Cover letter introducing the circuit project. 2) Project Dossier Checklist completed with all basic track information and confirming that all documentation requested within the new circuit project dossier has been included. The Project Dossier Checklist template is available in Excel format at: www.fia.com/circuit-safety. 3) Circuit layout to scale 1:2000 (minimum), with indication of orientation, pit entry and exit roads, turn numbers, race direction, buildings, installations, access roads, spectator areas, safety barriers, (walls/guardrails), debris fencing, attenuation devices, race control, timing room, pit buildings and garage area, paddock and Parc Fermé, ambulances, medical centre, helicopter pad, firefighting vehicles, medical intervention vehicles, marshal posts, light panels (if applicable), video surveillance cameras and circuit floodlighting and location of manholes between the race track and first line of protection (if applicable). The drawing should also indicate the distance measured in 50m increments from the start line along the track centreline in driving direction. 4) Construction specifications of kerb designs, guardrails, concrete walls, nonpermanent concrete walls, energy dissipating devices, pit wall debris fence, opening barriers including hinges and locking devices, debris fences, spectator control fences, drainage, manhole covers and methods of fixation. 5) Location of start line and control line. 6) Estimated location of pit entry and pit exit speed limit lines, Safety Car line 1 (SC1) and Safety Car line 2 (SC2), the precise location of these lines to be confirmed with the inspector on site. 7) The precise GPS latitude and longitude coordinates in decimal degrees of the intersection point between the track centreline and the control line. 8) Plan of pits and paddock area and medical centre to scale 1:500 minimum. 9) Detailed plan of all buildings (including medical centre and helipad), to scale 1:200 minimum. 10) Layouts of the 3D track centreline, track edges and first line of protection, for both the racetrack and the pit lane. 11) The 3D triangles of the ground model of the circuit and of the whole site (if available), to be exported as 3D faces and submitted in .dwg or .dxf file format, and/or LandXML file of the site and track (not compulsory). 12) Cross-sections of track and lateral space (for at least 10m, on each side from the track edge), at the start line, centre of principal corners, points of minimum and maximum width of the track, bridges and other singular points, to scale 1:200 minimum. 13) Questionnaire provided by the FIA concerning the medical centre and the referral hospital(s), duly completed. This questionnaire is available at www.fia.com/circuit-safety. 15) For a non-permanent circuit homologation application, a video record of the lap at the date of the project submission. The circuit dossier should be supplied in electronic format to circuit.safety@fia.com The electronic plans shall comply with the FIA circuit drawing standard (available from the FIA web site, www.fia.com/circuit-safety). This requirement is compulsory for 6RX circuits and optional for autocross and rallycross circuits only. These plans should be revised and sent to the FIA each time the course is modified and will be the essential reference for each FIA inspection and the issuing of the circuit licence. NB: Projects for new circuits or major alterations to existing circuits should be forwarded, through the ASN, to the secretariat of the Commission for initial technical comment."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_Suppl2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O Suppl2",
+      "cap": 2,
+      "tieu_de": "MINIMUM CIRCUIT LENGTH AND MAXIMUM NUMBER OF CARS IN PRACTICE FOR AND AT THE START OF A COMPETITION",
+      "text": "A. A. Minimum circuit length for FIA Championship competitions The following table may be taken into consideration when determining the eligibility of a new or established circuit applying for a competition counting towards an FIA Championship, Trophy or Cup which has not previously included a competition on the circuit. [Table: Cars | Minimum length in km for a duration up to:] 12h 2h45mn 6h Sports cars — Minimum length in km for a duration up to:: 4.7 3.5 3.7 GT — Minimum length in km for a duration up to:: 4.7 3.5 3.7 F1 — 4,7 3,5 3,7: 3,5 | F1 — Minimum length in km for a duration up to:: 3.5 Touring Cars — Minimum length in km for a duration up to:: 4.0 3.0 3.2 F3 — 4,7 3,5 3,7: 2,0 | F3 — Minimum length in km for a duration up to:: 2.0 NB : The minimum length for circuits applying for any international competition will normally be 2 km. For shorter circuits, the ASN must apply for a dispensation. B. Maximum number of cars allowed to start in an international race The maximum number (N) is calculated using the following formula: N= 0.36 x L x W x T x G (N to be rounded up to the next whole number). Where: L= a coefficient depending on the length of the circuit, given in table 1) hereinafter; W= a coefficient depending on the minimum width of the circuit, given in table 2) hereinafter; T= a coefficient depending on the duration of the race, given in table 3) hereinafter; G= a coefficient depending on the group(s) of cars competing in the race, given in table 4) hereinafter. The FIA inspector of the circuit concerned may recommend to the Commission a reduction in the number of cars allowed to start, compared to the figure given by the formula. NOTE: the above does not apply to Formula One World Championship races, where the numbers will be as stipulated in the championship regulations. The conditions of this supplement are not for application to oval (speedway-type) circuits. Table 1) - Coefficient «L» Length of the circuit «L» - up to 2 km Special case: see note below [Table: - from 2 km up to 2.6 km | 10] - over 2.6 km up to 3.2 km — 10: 11 - over 3.2 km up to 3.8 km — 10: 12 - over 3.8 km up to 4.4 km — 10: 13 - over 4.4 km up to 4.8 km — 10: 14 - over 4.8 km up to 5.2 km — 10: 15 - over 5.2 km up to 5.6 km — 10: 16 - over 5.6 km up to 6 km — 10: 17 - over 6 km up to 8 km — 10: 18 - over 8 km up to 10 km — 10: 20 - over 10 km up to 12 km — 10: 22 - over 12 km up to 14 km — 10: 26 - over 14 km — 10: 28 NOTE: For circuits up to 2 km, the ASN of the circuit must make a recommendation for the consideration of the Commission. Table 2) - Coefficient ‘‘W’’ Reference width*, in metres «W» (rounded up to the nearest whole number) 8 | 9 9 | 9 10 | 10 11 | 10 12 | 10 13 | 11.5 14 | 12 15 (Max. permitted) 12.5 * Indicated on the circuit licence Table 3) - Coefficient “T” Duration in hours ‘‘T’’ - up to 1 | 1 - over 1, up to 2 1.15 - over 2, up to 4 1.25 - over 4, up to 12 1.4 - over 12 | 1.5 Table 4) - Coefficient «G» Categories of cars «G» Groups N, A, B, GT and all Historic Touring and GT cars | 1.00 Sports cars and single seaters with a W/P ratio between 2 and 3kg/hp and all other historic cars | 0.80 Sports cars and single seaters with a W/P ratio between 1 and 2kg/hp | 0.70 Sports cars and single seaters with a W/P ratio less than 1kg/hp | 0.60 NB: In the case of a race with more than one category of cars, the lowest applicable coefficient must be used. C. Number of cars in practice The maximum number of cars admitted to participate in the same practice session shall not be greater than the number authorised to start in the race, increased by 20%."
+    },
+    {
+      "id": "muc_phuluc_ISC_O_Suppl3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-O Suppl3",
+      "cap": 2,
+      "tieu_de": "SPECIFIC REGULATIONS FOR RALLYCROSS/AUTOCROSS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_O_Suppl3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-O Suppl3.1",
+      "cap": 3
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.1",
+      "cap": 4,
+      "tieu_de": "Characteristics",
+      "text": "Length (measured along the centreline of the course from finish line to finish line): minimum 800 m; maximum 1400 m. Width: minimum 10 m; maximum 25 m."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.2",
+      "cap": 4,
+      "text": "Composition For permanent and non permanent Rallycross circuits: Sealed surface (preferably asphalt, or a similar impermeable material): between 30% and 60% of the circuit length. This rate may be increased subject to approval by the FIA and subject to the inspector's recommendation, depending on the characteristics of the track layout. The remainder (consolidated surface with a lower grip (e.g. earth or gravel)). A proper stabilisation method is compulsory. In addition to watering, anti-dust treatment is obligatory. For non-permanent Rallycross circuits only: Two different surface types with a significant difference of grip level can be used even if both surfaces can be defined as “sealed” on the criteria mentioned above. This will be subject to approval by the FIA and subject to the inspector's recommendation, depending on the characteristics of the track layout. For Autocross circuits: A flat or undulating circuit on natural terrain with any kind of unsealed surface (no ditches or water crossings). A sealed starting area may be constructed, it will however be a mandatory requirement to host a round of the FIA European Championship from 2024 for permanent tracks only. It is recommended that this sealed area be extended for 30 m after the start line. The course must be clearly marked. In addition to watering, anti-dust treatment is obligatory. For both types of circuits there shall be a standard test for the unsealed surfaces."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.3",
+      "cap": 4,
+      "tieu_de": "Gradients",
+      "text": "Any change in gradient should be effected using a minimum vertical radius R = 10 m in the case of a concave profile or 15 m in the case of a convex profile. The value of R must be adequately increased in bends, in braking zones, and on the approach and exit of corners. Wherever possible, changes in gradient should be avoided altogether in these sections. The gradient of the starting straight should not exceed 2%."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.4",
+      "cap": 4,
+      "tieu_de": "Start",
+      "text": "It is recommended that: - There is at least 100 m of straight from the start line to the first bend. - The starting grid, situated outside of the track, will have a uniform surface of asphalt, tarmac, or concrete, continuing for at least 30 m after the start line. - The first bend has a maximum radius of 25 m and results in a change of direction of at least 45°, these measurements being taken from the centreline of the course. - The surface of the straight after the start may be extended at the discretion of the appointed FIA Circuit Inspector. It is mandatory that: - The width of the starting grid complies with the drawings attached, and it must be possible to accommodate five cars on the starting grid in one row on the same surface. - The width of the track at the start line (minimum 14.5 m) is maintained up to and through the first bend."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.5",
+      "cap": 4,
+      "tieu_de": "Marking",
+      "text": "Should there be a deviation in the course (e.g. an artificial chicane included to reduce speeds), this must be marked in an obvious and entirely unmistakable way. The external limits of the track must be clearly defined: on asphalt sections by a painted white line with a minimum width of 100 mm, and on unsealed sections by the use of kerbs, floppies or other barriers to deter excursion."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.6",
+      "cap": 4,
+      "tieu_de": "Joker lap (Rallycross only)",
+      "text": "Obligatory. Length: must be such that the time needed to cover a lap including the Joker section is longer than the best lap time achieved in the same category. Width: minimum 10 m, maximum 12 m. The entry and the exit cannot be on the racing line. At the exit of the Joker Lap, the cars on the main track have priority. Safety protection, to separate the two roads, must be in place. At the exit it must be possible for the cars to be driving at the same speed as on the main track. A marshal post will be installed if judged necessary for safety reasons."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.7",
+      "cap": 4,
+      "tieu_de": "Circuit Guidelines for Rallycross and Autocross circuits",
+      "text": "There shall be a Safety Plan in place for the protection of Media personnel. All areas reserved for photographers and TV crews should be indicated on the drawing of the circuit and be properly protected from the dangers of the track in the same way as a marshal post. Rallycross and Autocross circuits shall have marshal posts, positioned, manned and equipped in accordance with Appendix H. Signal Lights shall be operated by personnel at the nearest appropriate marshal post."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.8",
+      "cap": 4,
+      "tieu_de": "Specific Provisions for Grade 6RW and Grade 6GW circuits",
+      "text": "The design of the safety features of the track should take into account the specificities of the World RX and RX2e cars. It is highly recommended that the minimum width of the track should be 12m along its entirety. Depending on the characteristics of the layout of the track, different surface types with significantly varying adhesion levels can be used even if the surfaces can be considered \"sealed\", subject to FIA approval and to the recommendation of the FIA Circuit Inspector. Various artificial track elements (e.g. closed jumps, partially paved surfaces, raised/banked corners) may be used depending on the parameters set out above, with the consent of the FIA and upon recommendation of the appointed FIA Circuit Inspector. The entrance or exit of the joker lap should not be at the first or last corner of the track unless otherwise approved by the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_O_Suppl3_1_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-O Suppl3.1.9",
+      "cap": 4,
+      "tieu_de": "Inspection",
+      "text": "Before every FIA World RX event, the FIA shall examine whether the track meets the requirements of the 6RW or 6GW criteria by reviewing the latest reference plan with the appointed FIA-Off-Road Circuit Inspector. A check inspection shall then be conducted on site at least 24h before the first competitive track activity."
+    }
+  ]
+}

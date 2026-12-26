@@ -1,0 +1,2981 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_D",
+      "loai": "PhuLuc",
+      "ma": "ISC App.D",
+      "cap": 1,
+      "tieu_de": "Regulations for Land Speed Record Attempts",
+      "text": "2026 APPENDIX D REGULATIONS FOR LAND SPEED RECORD ATTEMPTS"
+    },
+    {
+      "id": "muc_phuluc_ISC_D_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 1",
+      "cap": 2,
+      "tieu_de": "ELIGIBLE AUTOMOBILES"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 1.1",
+      "cap": 3,
+      "text": "| Automobiles. Only Automobiles of categories, groups and classes conforming to Articles D1, D2, and D18 may attempt to establish/break the different types of recognised Records."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.1",
+      "cap": 4,
+      "text": "Construction. In all cases, the Automobiles must be in compliance with the International Sporting Code (the Code), must have at least one seat equipped for the Driver, must not be of a dangerous construction, and must not be subject to a Suspension or Disqualification."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.2",
+      "cap": 4,
+      "text": "Safety Equipment. The use of safety equipment as detailed in Supplement A is compulsory. The ASN of the country in which the Record Attempt is made may make the use of such safety equipment obligatory."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.3",
+      "cap": 4,
+      "text": "Fuel. Where utilized in Appendix D, fuel containing carbon shall mean fuel whose chemical formula contains at least one C (carbon) atom."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.4",
+      "cap": 4,
+      "text": "Oxidant: The use of any oxidant (e.g. NOx) is allowed in Land Speed Record Attempts, notwithstanding the provisions of Appendix J, Article 252.9.4. In accordance with Appendix J, Article 251.2.3, an engine using an on-board source of oxidant will be considered as a supercharged engine and an automobile fitted with such an engine will be classified in a supercharged group. This Article does not apply to Category D vehicles whose fuel shall comply with the FIA Drag Racing: Technical Regulations and Race Procedures."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.5",
+      "cap": 4,
+      "text": "Aerodynamic Stability."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_1_1_5_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 1.1.5.a",
+      "cap": 5,
+      "text": "For Automobiles conducting Record Attempts where speeds between 550 and 800 kph are anticipated, the following information must be provided: - Relationship between the Centre of Pressure in yaw and the Centre of Gravity, - Anticipated front and rear axle loads in pitch, - Brief summary of the method used to measure the data above."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_1_1_5_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 1.1.5.b",
+      "cap": 5,
+      "text": "This information is to be submitted to the FIA as a supplement to the registration form for the Record Attempt. Automobiles that have previously participated in an officially sanctioned land speed Event and have proof of speed attainment in this speed range are exempt from the D1.1.5.a requirement, but must provide with the registration form: - official Event timing documentation indicating the automobile, speed attained and date of attainment - confirmation that the vehicle did not undergo any modifications resulting in a change of position of the Centre of Pressure and/or of the Centre of Gravity. The FIA reserves the right to require a more detailed stability analysis, after a review of the provided summary and the methods used."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_1_1_5_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 1.1.5.c",
+      "cap": 5,
+      "text": "For Automobiles conducting Record Attempts where speeds above 800 kph are anticipated, the following information must be provided: - Relationship between the Centre of Pressure in yaw and the Centre of Gravity - Anticipated front and rear axle loads, - Full supporting aerodynamic analysis including transonic and, if appropriate, supersonic behaviour. This information is to be submitted to the FIA as a supplement to the registration form for the Record Attempt."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.6",
+      "cap": 4,
+      "text": "Braking. Automobiles conducting Record Attempts where speeds are anticipated above 550 kph must show an analysis of stopping distance for any speed regime in which the car will be run. This information is to be submitted to the FIA as a supplement to the registration form for the Record Attempt. Automobiles that have previously participated in an FIA Record Attempt in this speed range are exempt from this requirement, but must provide proof of that participation with the registration form."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_1_1_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 1.1.7",
+      "cap": 4,
+      "text": "The competitor is solely responsible for the integrity of the information provided to the FIA."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 2",
+      "cap": 2,
+      "tieu_de": "CATEGORIES, GROUPS AND CLASSES"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 2.1",
+      "cap": 3,
+      "text": "National Records. For National Records, ASNs may elect categories, groups and classes according to their national sporting regulations, in compliance with Appendices D and J of the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 2.2",
+      "cap": 3,
+      "text": "World Records. World Records can only be established by Automobiles of the defined categories."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_2_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 2.3",
+      "cap": 3,
+      "text": "Categories."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_2_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 2.3.1",
+      "cap": 4,
+      "text": "Category A: Automobiles answering exclusively to the standards fixed in Article D1.1.1, using free fuel and divided into groups and classes according to Articles D1 and D18."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_2_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 2.3.2",
+      "cap": 4,
+      "text": "Category B: Series-production Automobiles in production at the time of the application for the Record Attempt and certified to be a production representative model by a senior executive of the automobile manufacturer."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.2.a",
+      "cap": 5,
+      "text": "Before the running of the Record Attempt, each Automobile used for the Record Attempt must be selected from three Automobiles which must come from the assembly line of the production site under supervision of an official nominated by the ASN of the manufacturing country and/or by the FIA."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.2.b",
+      "cap": 5,
+      "text": "These Automobiles will be run in under constant supervision of this official and once the running in is completed, the Competitor will choose from amongst the three Automobiles the one which he will retain for the Record Attempt."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_2_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.2.c",
+      "cap": 5,
+      "text": "The running in must be a simple rolling over a maximum of 2000 kilometres."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_2_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.2.d",
+      "cap": 5,
+      "text": "Any defective part may be replaced with identical parts on condition that the replacement operations are carried out under the control of the nominated official."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_2_e",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.2.e",
+      "cap": 5,
+      "text": "For the running in and the Record Attempt, the fuel used must comply with Article 252 of Appendix J or be commercial bio-fuel homologated for the Automobile by its manufacturer."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_2_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 2.3.3",
+      "cap": 4,
+      "text": "Category C: Special Automobiles."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.3.a",
+      "cap": 5,
+      "text": "These Records may be subdivided according to the type of engine used (jet, rocket, etc.)."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_3_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.3.3.b",
+      "cap": 5,
+      "text": "The use of moveable aerodynamic devices is permitted."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_2_3_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 2.3.4",
+      "cap": 4,
+      "text": "Category D: Drag race Automobiles complying with the FIA Drag Racing regulations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_2_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 2.4",
+      "cap": 3,
+      "text": "Groups. Categories are further divided into Groups, as listed in Article D18. For clarity purposes, detailed definitions of the following groups are provided below :"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_2_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 2.4.1",
+      "cap": 4,
+      "tieu_de": "Categories A and B, Group VII: Solar powered",
+      "text": "For clarity purposes, detailed definitions of the following groups are provided below : Automobiles. Automobiles powered by direct conversion of solar energy only, with no onboard storage of solar energy.",
+      "cau_dan": "For clarity purposes, detailed definitions of the following groups are provided below :"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_2_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 2.4.2",
+      "cap": 4,
+      "text": "Categories A and B, Group XI: Hybrid engines. Engines with two different power sources. The second power source must rely on self-rechargeable energy. Each power source must be independently able to propel the Automobile via its wheels without the help of the other power source and for at least:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_4_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.4.2.a",
+      "cap": 5,
+      "text": "For clarity purposes, detailed definitions of the following groups are provided below : Each power source must be independently able to propel the Automobile via its wheels without the help of the other power source and for at least: 1 km/30 kph (0.621 M/18.64 mph) for Records up to and including 10 Miles.",
+      "cau_dan": "For clarity purposes, detailed definitions of the following groups are provided below : Each power source must be independently able to propel the Automobile via its wheels without the help of the other power source and for at least:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_2_4_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 2.4.2.b",
+      "cap": 5,
+      "text": "For clarity purposes, detailed definitions of the following groups are provided below : Each power source must be independently able to propel the Automobile via its wheels without the help of the other power source and for at least: 10 km/30 kph (6.21 M/18.64 mph) for Records in excess of 10 Miles.",
+      "cau_dan": "For clarity purposes, detailed definitions of the following groups are provided below : Each power source must be independently able to propel the Automobile via its wheels without the help of the other power source and for at least:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_2_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 2.5",
+      "cap": 3,
+      "text": "Classes. Groups are further divided into classes by cylinder capacity or by unloaded weight, depending upon the Group, as detailed in Article D18."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 3",
+      "cap": 2,
+      "tieu_de": "DRIVER LICENSING",
+      "text": "Please refer to Appendix L, Article 15."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 4",
+      "cap": 2,
+      "tieu_de": "TIMES AND DISTANCES RECOGNISED"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 4.1",
+      "cap": 3,
+      "text": "National Records. For National Records, ASNs will fix the distances and times, as well as any other regulations which they deem appropriate."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 4.2",
+      "cap": 3,
+      "text": "World Records. For World or Absolute World Records, the recognised times and distances are as follows:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.1",
+      "cap": 4,
+      "tieu_de": "Acceleration Records, standing Start: 1/8 Mile",
+      "text": "For World or Absolute World Records, the recognised times and distances are as follows: (201.17 m); 1,000 feet (304.80 m); 1/4 Mile (402.34 m)",
+      "cau_dan": "For World or Absolute World Records, the recognised times and distances are as follows:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.2",
+      "cap": 4,
+      "tieu_de": "Distance Record, flying Start: 1 km; 1 Mile"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.3",
+      "cap": 4,
+      "text": "Distance Records in kilometres, standing Start: 0.5 km; 1 km; 10 km; 100 km; 500 km; 1,000 km; 5,000 km; 10,000 km; 25,000 km; 50,000 km; 100,000 km"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.4",
+      "cap": 4,
+      "text": "Distance Records in Miles, standing Start: 1 Mile; 10 Miles; 100 Miles; 500 Miles; 1,000 Miles; 5,000 Miles; 10,000 Miles; 25,000 Miles; 50,000 Miles; 100,000 Miles"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.5",
+      "cap": 4,
+      "text": "Time Records in hours, standing Start: 1 H; 6 H; 12 H; 24 H"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.6",
+      "cap": 4,
+      "tieu_de": "Absolute World Closed Course Record: Average",
+      "text": "For World or Absolute World Records, the recognised times and distances are as follows: lap speed",
+      "cau_dan": "For World or Absolute World Records, the recognised times and distances are as follows:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.7",
+      "cap": 4,
+      "tieu_de": "Absolute World Wheel-Driven Record"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.8",
+      "cap": 4,
+      "tieu_de": "Absolute World Electrical Engine Record"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_4_2_9",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 4.2.9",
+      "cap": 4,
+      "text": "For World or Absolute World Records, the recognised times and distances are as follows: The FIA reserves the right to recognise other records at its sole discretion.",
+      "cau_dan": "For World or Absolute World Records, the recognised times and distances are as follows:"
+    },
+    {
+      "id": "muc_phuluc_ISC_D_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 5",
+      "cap": 2,
+      "tieu_de": "CONDITIONS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.1",
+      "cap": 3,
+      "tieu_de": "National Record Attempts. National Record",
+      "text": "Attempts will be considered National Competitions, independently from the nationality of the Competitors or Drivers and will be governed by National Sporting Regulations, unless specified otherwise by the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.2",
+      "cap": 3,
+      "text": "World Record Attempts. World or Absolute World Record Attempts will be considered International Competitions and are governed by the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.3",
+      "cap": 3,
+      "text": "Drag Racing Attempts. Drag Racing attempts are governed by section 8 of the FIA Drag Racing: Technical Regulations and Race Procedures, and by Article D5."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.4",
+      "cap": 3,
+      "text": "Combined Record Attempts. It is explicitly allowed for multiple competitors to join together in a group Record Attempt at a course, in order to share expenses for required support, as long as all the regulations in this Appendix are observed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.5",
+      "cap": 3,
+      "text": "ASN Event. Each ASN is allowed to hold Events dedicated to World Record Attempts by Competitors in all categories / groups / classes, over the following distances: 1/8 Mile; 1/4 Mile; 0.5 km; 1 km; 1 Mile."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_5_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 5.5.1",
+      "cap": 4,
+      "text": "Notification. It is not necessary to give prior notification of the categories / groups / classes entered, or of the Records attempted. If new Records are set, the fees will be paid to the FIA, in accordance with the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.6",
+      "cap": 3,
+      "text": "Name of Competition. It is forbidden to use the appellation of \"Record\" in the name of any Competition which is not run in compliance with the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.7",
+      "cap": 3,
+      "text": "Licences. Competitors and Drivers taking part in Record Attempts must have their respective valid Licences, of the type recognised by the ASN for National Records or of the international type as required in Article D3 and Appendix L for World or Absolute World Records."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_5_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 5.8",
+      "cap": 3,
+      "text": "Organising Permit. Record Attempts will be organised by the holder of an Organising Permit (as detailed in Article D7.3) delivered by the ASN or by the ASN itself or through a Circuit holding a permanent authorisation from the ASN."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 6",
+      "cap": 2,
+      "tieu_de": "COURSE"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 6.1",
+      "cap": 3,
+      "tieu_de": "General Conditions"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.1.1",
+      "cap": 4,
+      "text": "Course. The Course used for Record Attempts may be a track of either permanent or temporary character or a Circuit."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.1.2",
+      "cap": 4,
+      "text": "Measurement. The length of the Course must be measured and duly certified to within 1/10,000 of its length except for Courses containing both straight sections and curved sections. For example, for an oval Course configuration, the straight sections must be measured to 1/10,000 precision and the curved sections must be measured to not less than 1/5,000 precision. The results shall be combined to obtain the total Course length. Courses containing no straight sections must be measured to not less than 1/5,000 precision."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_6_1_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 6.1.2.a",
+      "cap": 5,
+      "text": "Temporary Courses (dry lakebed, closed public roads, etc.) must be measured (surveyed by a licensed surveyor) within 30 days of the Record Attempt."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_6_1_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 6.1.2.b",
+      "cap": 5,
+      "text": "Permanent Courses (speedways, test courses, etc.) the original construction survey information can be used if no changes to the course have been made. If changes have been made to the course and those changes include a resurvey of the course, that survey can be used. If the Course has been changed and there is no applicable survey documentation, a resurvey will be required. That resurvey must be within six months of the Record Attempt."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.1.3",
+      "cap": 4,
+      "text": "Markings. The Start and Finish Lines must be indicated."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.1.4",
+      "cap": 4,
+      "text": "Licence. The Course must always be the subject of a valid Licence, of the national type for National Records, and of the international type for World or Absolute World Records, in compliance with the Code. D.6.1.4.a In the case of a temporary course being used for Flying Start Mile and/or Kilometre records where a course survey cannot be done until shortly before an event, a licence request must be submitted to the FIA at least two weeks prior to the event, requesting a licence subject to a formal survey of the course."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_6_1_4_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 6.1.4.b",
+      "cap": 5,
+      "text": "The temporary venue licence will then be issued subject to a formal survey pursuant to this Appendix, which must be validated by an LSRC-approved FIA steward."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_6_1_4_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 6.1.4.c",
+      "cap": 5,
+      "text": "In the case of a naturally formed venue, gradient measurements in accordance with this Appendix are not required."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.1.5",
+      "cap": 4,
+      "text": "Use of Track. During a World or Absolute World Record Attempt of 24 hours or less, no Automobile is allowed to use the track besides those taking part in the Record Attempt except the vehicles of the nominated Officials and the minimum number of officially authorised vehicles necessary, which must be nominated in advance of the attempt."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_1_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.1.6",
+      "cap": 4,
+      "text": "Type of Course. The Course may be of the open type, with a Control Line at each end of the measured distance, or of the closed type, with a single Control Line."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 6.2",
+      "cap": 3,
+      "text": "Records up to 1 Mile:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.2.1",
+      "cap": 4,
+      "text": "Records up to 1 Mile: Driver Changes. Driver changes are forbidden.",
+      "cau_dan": "Records up to 1 Mile:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.2.2",
+      "cap": 4,
+      "text": "Records up to 1 Mile: Type of Course. The Course will be of the open type and must be covered in both directions for other than acceleration records.",
+      "cau_dan": "Records up to 1 Mile:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.2.3",
+      "cap": 4,
+      "text": "Records up to 1 Mile: Duration. The duration of the Record Attempt must not exceed 1 hour including the return run, as further detailed in Article D13.2.3.",
+      "cau_dan": "Records up to 1 Mile:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.2.4",
+      "cap": 4,
+      "text": "Records up to 1 Mile: Gradient. The Course will have a maximum gradient of 1% over any 100-metre section. In the case of a flying Start, this gradient limit will apply to the whole run of the Automobile, i.e. the measured distance plus the two extensions at the beginning and end, even if they are not straight, and which form an actual part of the Course during the flying Start.",
+      "cau_dan": "Records up to 1 Mile:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_2_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.2.5",
+      "cap": 4,
+      "tieu_de": "Multiple Start and Finish Lines. For Record",
+      "text": "Records up to 1 Mile: Attempts by very high-speed vehicles where the potential speed exceeds 650 kph (400 mph) and the attempt is conducted at a naturally formed site (dry lake, salt flat, etc.), it is permitted to have one set of Start/Finish lines for the outbound run, and another set of Start/Finish lines for the return run in the opposite direction. These Start/Finish lines may be positioned according to the competitor’s preference and not necessarily in the centre of the Course total length. The outbound Course Start/Finish and the return Course Start/Finish may be located longitudinally on the same Course centreline, or separately on two exactly parallel courses, provided that the distance between outbound Course centreline and the return Course centreline is no more than 100 metres. If the competitor plans to simultaneously attempt both 1 mile and 1 kilometre records during the same outbound and return runs, the 1 kilometre Start/Finish must be centred within the timed 1 mile for both outbound and return Courses.",
+      "cau_dan": "Records up to 1 Mile:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_6_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 6.3",
+      "cap": 3,
+      "tieu_de": "Records of 10 km and 10 Miles"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.3.1",
+      "cap": 4,
+      "text": "Driver Changes. Driver changes are forbidden."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.3.2",
+      "cap": 4,
+      "text": "Type of Course. The Course may be of the open or closed type."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.3.3",
+      "cap": 4,
+      "text": "Duration. The duration of the Record Attempt must not exceed 1 hour including the return run (open Course only), as further detailed in Article D13.2.3."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_6_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 6.4",
+      "cap": 3,
+      "tieu_de": "Records over 10 Miles and time Records"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.4.1",
+      "cap": 4,
+      "text": "Type of Course. The Course must be of the closed type. The direction of the running is free."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_6_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 6.4.2",
+      "cap": 4,
+      "text": "Direction of Running. For Records over 5,000 km and Records over 24 hours taking place on a Circuit where all curves are in the same direction, the direction of the running may be reversed every 5,000 km during the Record Attempt, by crossing the Control Line at the end of a lap and then turning back and crossing it again in the opposite direction at the beginning of the following lap, without stopping."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 7",
+      "cap": 2,
+      "tieu_de": "ORGANISING PERMIT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_7_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 7.1",
+      "cap": 3,
+      "text": "Breach of the Rules. Any breach of the following rules by either the Competitor or the ASN may result in the refusal of the Record Attempt homologation and the imposition of additional penalties at the discretion of the FIA."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_7_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 7.2",
+      "cap": 3,
+      "text": "Organiser. In the case of a single competitor Record Attempt, the competitor may be the organiser."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_7_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 7.3",
+      "cap": 3,
+      "tieu_de": "Competitor Responsibilities. Any Competitor",
+      "text": "wishing to make a Record Attempt must comply with the following:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.3.1",
+      "cap": 4,
+      "text": "wishing to make a Record Attempt must comply with the following: Date. Contact the ASN for the chosen Course to fix the date and to secure the use of the Course during the validity of the Organising Permit.",
+      "cau_dan": "wishing to make a Record Attempt must comply with the following:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.3.2",
+      "cap": 4,
+      "text": "wishing to make a Record Attempt must comply with the following: Course Fees. Pay the fees for use of the Course, as required.",
+      "cau_dan": "wishing to make a Record Attempt must comply with the following:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.3.3",
+      "cap": 4,
+      "text": "wishing to make a Record Attempt must comply with the following: Licence. Hold a Competitor's Licence delivered by his home ASN and, if he is a foreigner, the authorisation of his home ASN for the Record Attempt.",
+      "cau_dan": "wishing to make a Record Attempt must comply with the following:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_3_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.3.4",
+      "cap": 4,
+      "text": "wishing to make a Record Attempt must comply with the following: Application. Send to the ASN for the chosen Course a signed application for an Organising Permit for the Record Attempt (on an approved form, if there is one).",
+      "cau_dan": "wishing to make a Record Attempt must comply with the following:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_3_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.3.5",
+      "cap": 4,
+      "text": "wishing to make a Record Attempt must comply with the following: ASN Fees. Pay the ASN to whom the application has been sent the necessary fees as fixed by said ASN.",
+      "cau_dan": "wishing to make a Record Attempt must comply with the following:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_7_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 7.4",
+      "cap": 3,
+      "text": "Organising Permit. The Competitor will sign and send to the ASN an Organising Permit bearing the following details:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.4.1",
+      "cap": 4,
+      "text": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details: Course. Name and length of the Circuit chosen.",
+      "cau_dan": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.4.2",
+      "cap": 4,
+      "text": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details: Competitor. First name, surname or company name, address, number, type, and date of the Licence, name of the ASN having delivered it (and letter of authorisation, in the case of a foreigner).",
+      "cau_dan": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.4.3",
+      "cap": 4,
+      "text": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details: Automobile. Characteristics which allow its Classification according to the Code and Appendix D (category, group, class, cylinder capacity, weight of the unloaded Automobile and, when applicable, make of the chassis and engine). Unloaded weight is defined as the Automobile without driver, which is in ready to run condition and does not contain any gases, liquids or solids that are consumed during the attempt.",
+      "cau_dan": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_4_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.4.3.a",
+      "cap": 5,
+      "text": "For turbine engines, the following must be stated and justified, in accordance with the equivalence formula explained in Article 252 of Appendix J: S (High pressure nozzle area), R (Pressure ratio), and C (Calculated equivalent cubic capacity)."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_4_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.4.3.b",
+      "cap": 5,
+      "text": "For identical categories, groups and classes, the same Competitor may make several simultaneous Record Attempts. In this case, the Competitor must submit a separate Registration for each Automobile."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_4_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.4.4",
+      "cap": 4,
+      "tieu_de": "Nature of the Record Attempts. Types, times and",
+      "text": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details: distances.",
+      "cau_dan": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_4_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.4.5",
+      "cap": 4,
+      "text": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details: Time and duration. Date and time of the beginning of the Record Attempt, duration of the validity of the Organising Permit applied for, the duration which may be extended according to the regulations established by each ASN.",
+      "cau_dan": "The Competitor will sign and send to the ASN an Organising Permit bearing the following details:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_4_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.4.6",
+      "cap": 4,
+      "text": "Drivers. For each Driver (official and reserve): first name, surname, type, number and date of the Licence, and the name of the ASN having delivered it (and letter of authorisation, in the case of a foreigner)."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_4_6_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.4.6.a",
+      "cap": 5,
+      "text": "A change of Driver during Record Attempts is allowed, with the prior authorisation of the ASN and under the conditions specified in this Appendix; no other modification of the programme as established by the Organising Permit is allowed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_7_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 7.5",
+      "cap": 3,
+      "text": "| ASN Responsibilities."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.5.1",
+      "cap": 4,
+      "text": "Deadline. Forward the Record Attempt Organising Permit to the FIA no later than the number of days prior to the Record Attempt stated below for each specified type of Record Attempt."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.1.a",
+      "cap": 5,
+      "text": "World Records – 7 days."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_1_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.1.b",
+      "cap": 5,
+      "text": "Absolute and Outright World Records – 30 days."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_1_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.1.c",
+      "cap": 5,
+      "text": "Category B World Records – 60 days."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_5_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.5.2",
+      "cap": 4,
+      "text": "Fees. Fix the fees of the officials."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_5_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.5.3",
+      "cap": 4,
+      "text": "Officials. In accordance with the Code and to avoid any conflict of interest, such officials will be remunerated for their work within the framework of a Record Attempt. They shall be paid by the ASN, which may pass along the associated costs to the Competitor(s) involved."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_5_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.5.4",
+      "cap": 4,
+      "text": "Conditions. After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_4_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.4.a",
+      "cap": 5,
+      "text": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will: Establish the conditions of the organisation (control points, safety measures, etc.).",
+      "cau_dan": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_4_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.4.b",
+      "cap": 5,
+      "text": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will: Nominate the officials in charge of the supervision.",
+      "cau_dan": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_4_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.4.c",
+      "cap": 5,
+      "text": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will: Deliver the Organising Permit which will include all this information as well as that entered on the application by the Competitor.",
+      "cau_dan": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_7_5_4_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 7.5.4.d",
+      "cap": 5,
+      "text": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will: Give a copy of the Organising Permit to the Steward, in conformity with the Code.",
+      "cau_dan": "After having ascertained that the conditions provided for the execution of the Record Attempt have been fulfilled, the ASN will:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_7_5_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 7.5.5",
+      "cap": 4,
+      "text": "Track Licence. If the Record Attempt takes place on a Course which does not have a regular Licence, after measuring the track, deliver one (in the case of a National Record track) or ask the FIA for one (in the case of a World or Absolute World Record), the validity of which will be equivalent to the duration of the Organising Permit."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 8",
+      "cap": 2,
+      "tieu_de": "OFFICIALS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_8_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 8.1",
+      "cap": 3,
+      "text": "Supervision. The supervision of a Record Attempt includes the supervision of the attempt, the scrutineering of the Automobile and the timekeeping. The officials in charge of the supervision must be in sufficient number to ensure that the Record Attempt is made in conformity with the Code. Stewards will be assigned in accordance with Articles 11.3.7 and 11.3.8 of the Code."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_8_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 8.2",
+      "cap": 3,
+      "text": "Nominated Officials. The ASN will nominate the following officials:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_8_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 8.2.1",
+      "cap": 4,
+      "text": "Steward. The Steward who, as the representative of the ASN, will be totally responsible for the running of the Event, with, among other rights, the power to stop it, suspend it or modify the programme thereof for serious safety reasons. He will supervise control operations, and after the attempt, will send to the ASN a complete, detailed, signed final report, appending to this report: the report of the Timekeepers; where applicable, the list of the parts replaced; and the report of the Scrutineer."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_8_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 8.2.2",
+      "cap": 4,
+      "text": "The ASN will nominate the following officials: Officials. Officials, chosen by the ASN from amongst qualified officials, in such number that between them and the Steward they shall ensure the continuity of control carried out in compliance with this Appendix.",
+      "cau_dan": "The ASN will nominate the following officials:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_8_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 8.2.3",
+      "cap": 4,
+      "text": "The ASN will nominate the following officials: Scrutineer. A Scrutineer who will conduct the scrutineering, in compliance with Article D11.",
+      "cau_dan": "The ASN will nominate the following officials:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_8_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 8.2.4",
+      "cap": 4,
+      "text": "The ASN will nominate the following officials: Timekeepeers. Official timekeepers in sufficient number to ensure the continuity of timekeeping, in compliance with Article D13.",
+      "cau_dan": "The ASN will nominate the following officials:"
+    },
+    {
+      "id": "muc_phuluc_ISC_D_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 9",
+      "cap": 2,
+      "tieu_de": "CONTROL"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_9_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 9.1",
+      "cap": 3,
+      "text": "Procedures. The officials in charge of the control of a Record Attempt will proceed in the following manner:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_9_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 9.1.1",
+      "cap": 4,
+      "text": "Prior to the Attempt. Before the beginning of the Record Attempt: they will ensure that the Competitor fulfils all the conditions of the Organising Permit, review his Licence, and those of the Drivers, and verify the identities of the Drivers. If, on request of the Competitor, preliminary scrutineering has been carried out, they will ensure that the report of the Scrutineer is favourable and will control the list of all material and instruments submitted by the Competitor and add it to the final report. Finally, they must ensure that the Course and all installations are ready for the beginning of the Record Attempt."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_9_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 9.1.2",
+      "cap": 4,
+      "text": "During the Attempt. During the Record Attempt: they will make sure that each Start and each operation or manoeuvre is in compliance with this Appendix and will particularly identity the Drivers at each change of Driver. They must supervise the driving of the Automobile along the Course; intervene on the spot in the case of a stop along the Course to enquire the reason thereof; supervise the successive operations and manoeuvres carried out by the Driver; and, finally, they must ensure the intervention, if necessary, of aid vehicles (fire-protection vehicle, ambulance, breakdown vehicle)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_9_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 9.1.3",
+      "cap": 4,
+      "text": "The officials in charge of the control of a Record Attempt will proceed in the following manner: Dangerous Conditions. Should dangerous conditions appear due to atmospheric conditions, state of the Course, of the Automobile or of the Drivers, etc., they shall immediately inform the Steward who will decide upon the advisability of stopping the Record Attempt, suspending it or modifying the programme.",
+      "cau_dan": "The officials in charge of the control of a Record Attempt will proceed in the following manner:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_9_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 9.1.4",
+      "cap": 4,
+      "text": "Control of Automobile. At the end of the Record Attempt (or after it has been suspended on request of the Competitor): they will hand the Automobile over to the Scrutineer for verification or, if this official is absent, they will affix the seals so that none of the parts to be verified can be modified, or they will have the Automobile parked in a sealed area until the Scrutineer may intervene."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_9_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 9.1.5",
+      "cap": 4,
+      "text": "The officials in charge of the control of a Record Attempt will proceed in the following manner: Staffing of Control Posts. All control posts will be permanently occupied by an official and a system of relief will be established. At the end of his duty, each official will pass the instructions to the person replacing him and will draw up a short report on the facts which may have occurred during his watch, and he will give this report to the Steward for the final report.",
+      "cau_dan": "The officials in charge of the control of a Record Attempt will proceed in the following manner:"
+    },
+    {
+      "id": "muc_phuluc_ISC_D_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 10",
+      "cap": 2,
+      "tieu_de": "CONTROL STATIONS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_10_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 10.1",
+      "cap": 3,
+      "text": "Applicability. This article applies as appropriate for Record Attempts of 100 kilometres or longer conducted on a closed Course and all time Record Attempts."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_10_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 10.2",
+      "cap": 3,
+      "text": "Station Location. The stations shall be located along the Course, on the side of the track and be equipped with the necessary installations to receive and protect the staff and material provided for each station."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_10_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 10.3",
+      "cap": 3,
+      "text": "Prescribed Stations. The prescribed stations are the following: one next to the Start Line, one next to the Finish Line (or a single station if these two lines coincide), and intermediate stations in sufficient number to be placed at a maximum interval of 5 km (2.5 km in the case of simultaneous attempts), in order to permit an efficient control along the whole length of the Course; in any case an Automobile shall not be out of sight for more than one minute during its travel."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_10_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 10.4",
+      "cap": 3,
+      "text": "Start Station. The station near the Start Line will be the main station where any operation allowed will be carried out."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_10_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 10.5",
+      "cap": 3,
+      "tieu_de": "Supplementary Stations. On request of the",
+      "text": "Competitor, some of these stations may be used as refuelling stations and supplementary stations may also be created. Nevertheless, the maximum number of refuelling stations may not be more than 2 for 5 km of track."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_10_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 10.6",
+      "cap": 3,
+      "tieu_de": "Main and Refuelling Stations. The main station",
+      "text": "and refuelling stations will be equipped with the necessary installations to carry out all operations allowed. The latter must be carried out on the side of the track, within a section which shall not exceed 40 metres in length."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_11",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 11",
+      "cap": 2,
+      "tieu_de": "SCRUTINEERING"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_11_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 11.1",
+      "cap": 3,
+      "text": "Scrutineer. The Scrutineer shall compulsorily intervene at the end of the Record Attempt and optionally, on request of the Competitor, before the beginning of the Record Attempt or the resuming thereof in case of suspension of the Record Attempt."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_11_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 11.2",
+      "cap": 3,
+      "text": "Classification. The scrutineering shall be carried out so as to ascertain that the Automobile conforms to the characteristics mentioned on the Organising Permit, in order to classify the Automobile according to Appendices D and J."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_11_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 11.3",
+      "cap": 3,
+      "text": "Required Checks."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_11_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 11.3.1",
+      "cap": 4,
+      "text": "Cockpit Egress. All drivers, both currently holding licences and attempting to qualify for licences, must pass the two following tests at the beginning of each Record Attempt event sanctioned by the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_11_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 11.3.2",
+      "cap": 4,
+      "tieu_de": "Blindfolded Cockpit Orientation Test. The driver",
+      "text": "must pass a blindfolded cockpit orientation test at the beginning of every Record Attempt event. Wearing all required personal safety equipment and seated in the vehicle, the blindfolded driver must be able to point out the following: main shut off and/or fuel shut off, fire extinguisher actuator (if present), door/cockpit latch or handle (if present), brake chute actuator (if present), seat belt latch, and anything else critical to the safe operation of the vehicle. This ensures that the driver is familiar with the vehicle."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_11_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 11.3.3",
+      "cap": 4,
+      "text": "Egress Test. Wearing all required personal safety equipment and seated in the vehicle with the seat belts properly fastened and the door/canopy closed, the driver must show that he can exit the vehicle without assistance in less than: [Table: Type of car | Drivers’ Clothing Standard | Egress time [seconds]] Saloon (categories A, B and C) — Drivers’ Clothing Standard: All; Egress time [seconds]: 7 All other cars (categories A and C) — Drivers’ Clothing Standard: SFI 3.2A/5; Egress time [seconds]: 10 FIA 8856-2000 or 8856-2018 (overalls + underwear) or SFI 3.2A/10 — Drivers’ Clothing Standard: 15; Egress time [seconds]: 10 SFI 3.2A/15 or SFI 3.2/A20 — Drivers’ Clothing Standard: 20; Egress time [seconds]: 10"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_11_3_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 11.3.4",
+      "cap": 4,
+      "text": "For Category B Automobiles, the verification of the weight shall be done beforehand. Verification that the Automobile complies with the homologation form appended to the permit and is complete with all its parts will be done both at the beginning and at the end of the Record Attempt."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_11_3_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 11.3.5",
+      "cap": 4,
+      "text": "Braking Mechanisms. It is strongly recommended that all braking mechanisms (brakes, chutes, flaps, skids, etc.) are operated in a normal manner even during a low speed run. The FIA official can demand that all braking mechanisms be operated (provided that it is technically possible). If the car is equipped with one or more brake chutes, at least one brake chute must be successfully deployed during the licensing run."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_11_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 11.4",
+      "cap": 3,
+      "text": "Seals. Before the compulsory scrutineering at the end of the Record Attempt, and if the Scrutineer is unable to take the Automobile over at its arrival, the integrity of the seals affixed by the officials in charge of the control shall be ascertained."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_11_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 11.5",
+      "cap": 3,
+      "tieu_de": "Competitor Responsibilities. The Competitor",
+      "text": "shall leave the Automobile at the disposal of the Scrutineer during all the time necessary for the scrutineering and, if necessary, have it transported, at his own expense, under control of the official in question, to the nearest workshop specially equipped for this verification."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_11_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 11.6",
+      "cap": 3,
+      "text": "Report. At the end of each Record Attempt, the Scrutineer will draw up a report and will forward it to the Steward."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_12",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 12",
+      "cap": 2,
+      "tieu_de": "CONDUCT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.1",
+      "cap": 3,
+      "text": "Start. At the beginning of the Record Attempt, the Start will be in compliance with the Code for a flying Start without pace car or standing Start, as appropriate, under the control of an official. No penalties are provided for in the case of a false Start."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.1.1",
+      "cap": 4,
+      "text": "For Category A Open Course Flying Start Records, a push start is allowed solely for the purpose of starting the car. This push start cannot be for more than 300 metres from stationary."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.2",
+      "cap": 3,
+      "text": "Driver. During the attempt, there shall only be the Driver aboard the Automobile and he must comply with any security rule prescribed as compulsory by the National Sporting Regulations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.3",
+      "cap": 3,
+      "text": "Applicability. The following sections of this article apply as appropriate for Record Attempts of 100 kilometres or longer conducted on a closed Course and all time Record Attempts."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.4",
+      "cap": 3,
+      "text": "Starting the Automobile."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.4.1",
+      "cap": 4,
+      "text": "Assistance. At the main station and refuelling stations, the Automobile may be pushed with the help of the staff, within the limits of the station. The Automobile must be stationary with or without engine running before restarting, except as provided in Article D12.1.1, and it must start by its own means of propulsion under the control of an official."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.4.2",
+      "cap": 4,
+      "text": "Restarting. If the Automobile stops during the Record Attempt, it may be restarted by its own means and continue."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.4.3",
+      "cap": 4,
+      "text": "Outside Assistance. Should the Automobile stop along the Course, the Driver may push the Automobile without any outside assistance to the nearest station for authorised replenishment or repairs to enable the Automobile to resume the Record Attempt."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.5",
+      "cap": 3,
+      "text": "Manifest. Before the Record Attempt, except for replenishment materials, all spare parts, auxiliary materials and tools to be held at the main station shall be entered on a manifest list together with the total weight which must be submitted to the Steward. Only listed items are permitted to be used during the attempt with the exception of body panels, window glass and exhaust systems which are deemed to be replenishment materials and therefore are not required to be listed."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.6",
+      "cap": 3,
+      "tieu_de": "Authorised Operations at Main and Refuelling",
+      "text": "Stations. Operations at main and refuelling stations may be carried out with the assistance of the staff using authorised spare parts, auxiliary materials and tools of the station. The Automobile must be stationary during such operations."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_7",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.7",
+      "cap": 3,
+      "tieu_de": "Authorised Operations at the Main Station. All",
+      "text": "operations concerning refuelling, cleaning, tuning, fitting, replacement of wheels, tyres, sparking plugs, injectors, repairs and welding are authorised. Welding of the fuel tank, its lines and attachments, however, is not allowed in any station and can only be carried out in a designated area, under the supervision of the Steward or appointed official."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_7_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.7.1",
+      "cap": 4,
+      "text": "Equipment. The station may have tools, materials and equipment similar to that of a normal road service station to lift, clean, lubricate, inflate tyres, balance and align wheels, replenish all fluids and effect small mechanical and electrical repairs to the Automobile(s)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_7_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.7.2",
+      "cap": 4,
+      "text": "Replenishment Materials. Replenishment materials shall be deemed to be wheels, tyres, sparking plugs, injectors, water, oil, fuel, hydraulic fluids, hoses, fastening devices and items normally found at a normal road service station. Coachwork, body panels, window glass and exhaust systems shall also be considered as replenishment materials."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_7_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.7.3",
+      "cap": 4,
+      "text": "Driver Changes. Changes of authorised Drivers."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_8",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.8",
+      "cap": 3,
+      "text": "Authorised Operations at Refuelling Stations. Replenishment is permitted at the designated stations. Any other operation not provided for at these stations may only be made by the Driver alone using the parts, tools and materials authorised for this Record Attempt."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_9",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.9",
+      "cap": 3,
+      "tieu_de": "Operations Outside of a Station. The only",
+      "text": "operations permitted shall be those made by the Driver alone using the parts, materials and tools authorised for the Record Attempt and without any outside assistance."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_10",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.10",
+      "cap": 3,
+      "tieu_de": "Materials Allowed to be Carried in the",
+      "text": "Automobile. All tools and ballast to be carried on the Automobile shall be properly positioned and firmly secured in accordance with Article 253 of Appendix J."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_12_10_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 12.10.1",
+      "cap": 4,
+      "text": "Spare Parts. For Records over 10 Miles and time Records, except for replenishment materials, all spare parts and auxiliary materials (cleaning, repair materials) shall be at the main station. Spare parts shall not contain major powertrain assemblies, including engine and transmission / transaxle."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_11",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.11",
+      "cap": 3,
+      "text": "Weight. The total weight of spare parts and ballast shall not exceed 5% of the homologated or declared weight of the Automobile, plus 20 kg. The weight of the replenishment material is free."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_12_12",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 12.12",
+      "cap": 3,
+      "tieu_de": "Multiple Automobiles on Course. In the case of",
+      "text": "there being simultaneously several Automobiles on the Course, they must not interfere with each other."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_13",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 13",
+      "cap": 2,
+      "tieu_de": "TIMEKEEPING"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_13_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 13.1",
+      "cap": 3,
+      "text": "Devices. The devices used for recording times will be of the type and accuracy specified in this Article, with an official certificate of verification issued less than 2 years before, the validity of which has not expired on the date of the Record Attempt."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.1.1",
+      "cap": 4,
+      "text": "All Record Attempts. For all Record Attempts, timing devices must be of the automatic type with an accuracy of 1/1,000th of a second, the recording being produced directly by the passage of the Automobile without any human intervention."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.1.2",
+      "cap": 4,
+      "tieu_de": "Redundant Timing Systems. For all Record",
+      "text": "Attempts, it is recommended to use parallel, redundant, and entirely independent timing systems to time the event. Provisions must be made for manual triggering should the automatic triggering system become disabled in any timing system. Competitors may request redundant timing systems for any attempt, potentially at additional competitor cost."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.1.3",
+      "cap": 4,
+      "text": "Timing Event Logging. For all Record Attempts, the timing system(s) must log, using a non-volatile method (computer memory that can retrieve stored information even after having been power cycled), all Record Attempt timing events. This log will be available to timing officials and the Steward at the conclusion of the attempt."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_13_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 13.2",
+      "cap": 3,
+      "tieu_de": "Procedure"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.2.1",
+      "cap": 4,
+      "text": "Registering Times. Times must be registered at the actual passage of the Automobile over the Start and Finish Lines in the case of an open Course, or over the single Start-Finish Line in the case of a closed Course. In the latter case, times will be recorded lap after lap."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.2.2",
+      "cap": 4,
+      "text": "Timing Line. Should several devices be used, times will be registered on the same line by all devices."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.2.3",
+      "cap": 4,
+      "text": "Turnaround Time. For Records including travel in both directions, with a break at the end of the first Course, times will be recorded at the passage over the Start Line and Finish Line in both directions."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_2_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.2.3.a",
+      "cap": 5,
+      "text": "For Records up to 10 Miles on an open Course, a maximum time of 60 minutes will be allowed to complete a run in the opposite direction used to calculate the average of the times for the Record distance."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_2_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.2.3.b",
+      "cap": 5,
+      "text": "The 60-minute duration is measured from the Start of the measured distance on the first run to the end of the measured distance on the return run."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_13_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 13.3",
+      "cap": 3,
+      "tieu_de": "Speed Calculation"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.1",
+      "cap": 4,
+      "text": "Average Speed. For Records up to 10 Miles on an open Course, other than acceleration Records, the average speed used for the establishment of the Record will be calculated on the average of the times registered on consecutive runs in opposite directions."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.2",
+      "cap": 4,
+      "text": "Time Accuracy. Record time with an accuracy of 1/1,000th of a second and calculate the mean time with an accuracy of 1/1,000th of a second with no rounding off."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.3",
+      "cap": 4,
+      "text": "Speed Accuracy. Calculate and record speed with an accuracy of 1/1,000th of mph or kph."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.4",
+      "cap": 4,
+      "text": "Conversion. Convert speed thus calculated to kph or mph, with no rounding off, using the defined conversion factor."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.5",
+      "cap": 4,
+      "text": "Precision. If the timekeeping equipment has accuracy greater than 1/1,000th of a second, its precision shall be set to record times to the 1/1,000th of a second, with no rounding off, to allow direct use of all readings."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.6",
+      "cap": 4,
+      "text": "Speed Calculation. The speed must be calculated and recorded from the time thus recorded, and only the result up to 1/1,000th of mph or kph shall be retained with no rounding off."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.7",
+      "cap": 4,
+      "text": "Distance Records. For distance Records on a closed Course (100 km and over), the Automobile must cross the Finish Line at the end of the lap during which the Record distance has been covered."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_3_7_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.3.7.a",
+      "cap": 5,
+      "text": "Once the average speed \"V\" of this last lap has been calculated, the time required to cover, at this speed \"V\", the section of track necessary to reach the distance of the Record will be added to the times recorded to cover the previous laps."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_3_7_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.3.7.b",
+      "cap": 5,
+      "text": "If circumstances allow it, this section may be measured and the actual time taken to cover it will then be recorded at the end of the section in question. It will then be added to the times recorded for the previous laps in order to allow the computation of the average speed of the Record."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_13_3_8",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 13.3.8",
+      "cap": 4,
+      "text": "Time Records. For time Records (on a closed Course), the Automobile must cross the Finish Line at the end of the lap during which the time of the Record to be recognised has elapsed."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_3_8_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.3.8.a",
+      "cap": 5,
+      "text": "The average speed \"V\" of this last lap will then be calculated and the extra distance necessary to reach, at a speed \"V\", the duration of the Record will then be added to the distance covered during the previous laps."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_3_8_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.3.8.b",
+      "cap": 5,
+      "text": "Whenever it can be proved that the Automobile has stopped on the Course at the time limit for the Record, and at the Competitor’s express request, the distance between the point of stopping and the Finish Line (extra distance) may be measured and added to the distance covered during the previous laps."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_13_3_8_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 13.3.8.c",
+      "cap": 5,
+      "text": "In any case, the performance will only be valid for homologation if the Automobile has actually been running during a period of time at least equal to 90% of the Record duration, the average speed of the Record then being calculated on the basis of this duration."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_13_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 13.4",
+      "cap": 3,
+      "text": "Recorded Times. Whatever the reason may be, it is not authorised to correct, round up or modify the times actually recorded, or to use other time-recording apparatus or other means of computing speeds than those prescribed above."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_13_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 13.5",
+      "cap": 3,
+      "text": "Report. At the end of the Record Attempt, the Timekeepers will prepare and sign a report and submit it to the Stewards together with the original timesheets."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_14",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 14",
+      "cap": 2,
+      "tieu_de": "HOMOLOGATION"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_14_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 14.1",
+      "cap": 3,
+      "tieu_de": "Conditions of Homologation"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.1.1",
+      "cap": 4,
+      "text": "ASN Authority. Each ASN will adjudicate applications for homologation of Records established on its territory."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_1_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.1.2",
+      "cap": 4,
+      "text": "FIA Authority. The FIA will adjudicate applications for homologation of World or Absolute World Records submitted by the ASNs concerned."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_1_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.1.3",
+      "cap": 4,
+      "text": "Multiple Records. The same Record may be homologated in all types of Records addressed in this Appendix."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_1_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.1.4",
+      "cap": 4,
+      "tieu_de": "Record Homologation. A Record cannot be",
+      "text": "homologated in categories, groups and classes of Automobiles different from those to which the Automobile used for the Record Attempt belongs. A National class Record may nevertheless be homologated as an absolute National Record, and a World Record may be homologated as an Absolute World Record."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_1_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.1.5",
+      "cap": 4,
+      "tieu_de": "Homologation Conditions. In any case, the",
+      "text": "homologation of a Record is subject to the following conditions, in accordance with the Code."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_1_5_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.1.5.a",
+      "cap": 5,
+      "text": "The Record Attempt must have been made in compliance with this Appendix."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_1_5_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.1.5.b",
+      "cap": 5,
+      "text": "The holder of the Record, whose name will be mentioned on the certificate of homologation, will be the Competitor listed on the Organising Permit."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_14_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 14.2",
+      "cap": 3,
+      "tieu_de": "Homologation Process"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.2.1",
+      "cap": 4,
+      "text": "ASN Review. At the end of a Record Attempt or an annual Event, the ASN will review the final report and, if need be, after further inquiries, certify that the Record Attempt was run in compliance with the Code."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_1_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.1.a",
+      "cap": 5,
+      "text": "For National Records, the ASN shall homologate the Records established in accordance with its own regulations."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.2.2",
+      "cap": 4,
+      "text": "Preliminary Report. For World or Absolute World Records, the ASN shall, within 3 business days, send to the FIA a preliminary report stating whether a Record has been broken or not. The final report shall be sent to the FIA within 30 days."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.2.3",
+      "cap": 4,
+      "text": "Final Report. The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.a",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The FIA World Land Speed Record Attempt Checklist (Supplement C).",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.b",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The official FIA final report duly filled in, signed and stamped for each Record.",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.c",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The final reports of the Steward, Timekeeper, and Scrutineer.",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.d",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The report on the selection and running in of Automobiles (Category B only).",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_e",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.e",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The Licence of the Course.",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_f",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.f",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The Course measurement certificate.",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_g",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.g",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The certificate for the calibration of the time-keeping devices.",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_2_3_h",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.h",
+      "cap": 5,
+      "text": "The final report must include at least the following documents: The original time-keeping sheets for each Record.",
+      "cau_dan": "The final report must include at least the following documents:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_14_2_3_h_i",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D 14.2.3.h.i",
+      "cap": 6,
+      "text": "A high-definition (300 dpi) photo of the Automobile used during the Record Attempt(s) to be printed on the certificate of homologation."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.2.4",
+      "cap": 4,
+      "text": "FIA Requirements. The FIA may, at its discretion, vary these requirements."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_2_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.2.5",
+      "cap": 4,
+      "tieu_de": "Land Speed Records Commission Review. As",
+      "text": "soon as complete documentation of the Record Attempt is received by the FIA, the report will be reviewed by its Land Speed Records Commission for determination that a new Record has been established. Only then will such a new Record be confirmed by its publication in the Bulletin of the FIA."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_14_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 14.3",
+      "cap": 3,
+      "tieu_de": "Certificate of Homologation"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.3.1",
+      "cap": 4,
+      "text": "Delivery. After approval by the Land Speed Records Commission, the FIA will then deliver to the Competitor, through the applying ASN, and with a copy to the ASN for registration purposes, a certificate of homologation."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_14_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 14.3.2",
+      "cap": 4,
+      "text": "Certificate. The certificate for National, World, and Absolute World Records shall include the following information:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_3_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.3.2.a",
+      "cap": 5,
+      "text": "The certificate for National, World, and Absolute World Records shall include the following information: Type of Record and, except for Absolute National and Absolute World Records, its Classification according to the category, group, and class of the Automobile.",
+      "cau_dan": "The certificate for National, World, and Absolute World Records shall include the following information:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_3_2_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.3.2.b",
+      "cap": 5,
+      "text": "The certificate for National, World, and Absolute World Records shall include the following information: Date and venue of the Record Attempt.",
+      "cau_dan": "The certificate for National, World, and Absolute World Records shall include the following information:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_3_2_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.3.2.c",
+      "cap": 5,
+      "text": "The certificate for National, World, and Absolute World Records shall include the following information: Name and surname of the Competitor and of the Driver(s).",
+      "cau_dan": "The certificate for National, World, and Absolute World Records shall include the following information:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_3_2_d",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.3.2.d",
+      "cap": 5,
+      "text": "The certificate for National, World, and Absolute World Records shall include the following information: Make and type of the declared Automobile and engine.",
+      "cau_dan": "The certificate for National, World, and Absolute World Records shall include the following information:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_14_3_2_e",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 14.3.2.e",
+      "cap": 5,
+      "text": "The certificate for National, World, and Absolute World Records shall include the following information: List of the Records established or broken, with indication of the distance or duration, time and average speed.",
+      "cau_dan": "The certificate for National, World, and Absolute World Records shall include the following information:"
+    },
+    {
+      "id": "muc_phuluc_ISC_D_15",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 15",
+      "cap": 2,
+      "tieu_de": "FIA OFFICIAL RECORD LISTING"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_15_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 15.1",
+      "cap": 3,
+      "text": "Register. National, World, or Absolute World Records will be registered by types of recognised Records."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_15_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 15.2",
+      "cap": 3,
+      "text": "Division. Excepting Absolute National and Absolute World Records, each type shall be divided into categories and groups of Automobiles, each group being subdivided into classes."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_15_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 15.3",
+      "cap": 3,
+      "text": "Order of Listing. Finally, each Record will be entered on the list in increasing order of distance and duration."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_16",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 16",
+      "cap": 2,
+      "tieu_de": "PUBLICATION OF RECORDS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_16_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 16.1",
+      "cap": 3,
+      "text": "Publication Restriction. Whilst awaiting homologation, the Competitor may not publish, or have published, distribute or have distributed the results of an attempt at a National, World or Absolute World Record except with the authorisation of the ASN of the country where the attempt was run, and subject to the following conditions:"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_16_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 16.2",
+      "cap": 3,
+      "text": "Publication Caveat. The results may not be published or circulated without the statement \"Subject to FIA (or ASN) homologation\" in clearly visible letters."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_16_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 16.2.1",
+      "cap": 4,
+      "text": "Penalty. Non-compliance with this requirement will entail the refusal of the homologation, in addition to any penalties which the ASN may inflict for National Records and which the FIA may inflict for World and Absolute World Records."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_16_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 16.3",
+      "cap": 3,
+      "text": "Publication. Once a Record is homologated, all publication and circulation must clearly include the statement \"FIA approved\" and/or the appropriate FIA World Record Logo."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_16_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 16.4",
+      "cap": 3,
+      "text": "Copyright. The official List of FIA Land Speed Records and the FIA World Record Logo are the copyright of the FIA."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_17",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 17",
+      "cap": 2,
+      "tieu_de": "SPECIFIC REGULATIONS FOR DRAG RACING RECORD ATTEMPTS"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_17_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 17.1",
+      "cap": 3,
+      "text": "General Conditions. Drag Racing Records are determined based on the average speed over a recognised distance. The average speed is calculated from the time measured between the moment the car crosses the start line and when it reaches the end of the recognised distance (elapsed time). Drag Racing Records set in accordance with the provisions of ARTICLE 17 will be listed in the Category D Record Listing."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_17_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 17.2",
+      "cap": 3,
+      "tieu_de": "Categories of Automobiles"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.2.1",
+      "cap": 4,
+      "text": "Categories: Top Methanol Dragster, Pro Modified, Pro Stock, Funny Car, Top Methanol Funny Car, Top Fuel Dragster."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_17_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 17.3",
+      "cap": 3,
+      "tieu_de": "Times and Distances Recognised"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.3.1",
+      "cap": 4,
+      "text": "National Records. For National Records, the ASNs concerned will fix the distances, as well as any other regulations which they shall deem appropriate."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.3.2",
+      "cap": 4,
+      "text": "World Records. For Drag Racing World or Absolute World Records, the recognised distances are as follows: Acceleration Records, standing Start: 1/8 Mile (600 feet, 201.17 m), 1000 feet (304.78 m) (Top Fuel and Funny Car only), 1/4 Mile (1320 feet, 402.33 m)."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.3.3",
+      "cap": 4,
+      "text": "Speeds. The speeds measured for Record Attempts will be specified to the thousandth of a Mile per hour and thousandth of a Kilometre per hour."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_17_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 17.4",
+      "cap": 3,
+      "tieu_de": "Record Attempts"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.1",
+      "cap": 4,
+      "text": "General. In addition to Article 2.7.4 of the Code, the conduct, homologation, recording and publication of all record attempts will be done in accordance with Articles D6 through D9, D11 and D13, with the following explicit exceptions."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.2",
+      "cap": 4,
+      "text": "Required Runs. According to the FIA European Drag Race Championship’s and the National Hot Rod Association’s Sporting and Technical Regulations, a single run exceeding the existing record will be used to set the new record."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_17_4_2_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 17.4.2.a",
+      "cap": 5,
+      "tieu_de": "Opposite Direction Runs. Opposite",
+      "text": "direction runs are not required in drag racing."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.3",
+      "cap": 4,
+      "text": "Ties."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_17_4_3_a",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 17.4.3.a",
+      "cap": 5,
+      "text": "In the Event of a tie, the Competitor accomplishing the Record run earlier in the Event will be awarded the Record."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_17_4_3_b",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 17.4.3.b",
+      "cap": 5,
+      "text": "If the Record is tied at a later race, the Record will stay with the Competitor who established it first."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_17_4_3_c",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D 17.4.3.c",
+      "cap": 5,
+      "text": "Records may be set until the Competitor is eliminated from further Competitions in the Event."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.4",
+      "cap": 4,
+      "text": "Automobile Change. A Competitor cannot set Records with one Automobile, then compete in eliminations with another one."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.5",
+      "cap": 4,
+      "text": "Record Holder. Only the Competitor holding the Record at the conclusion of the Event will be credited with the Record. A Competitor setting and then losing a Record during the same Event will not receive credit for establishing a Record."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.6",
+      "cap": 4,
+      "text": "Class Entry. Competitors may not enter one class and claim a Record in another."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_17_4_7",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D 17.4.7",
+      "cap": 4,
+      "text": "Timekeeping. Timekeeping will be in accordance with Article D13. However, the conditions specified for Drag Racing must be satisfied (see \"Timing Equipment\" in the FIA Drag Racing: Technical Regulations and Race Procedures)."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_18",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D 18",
+      "cap": 2,
+      "tieu_de": "CLASSIFICATION"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_18_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 18.1",
+      "cap": 3,
+      "text": "CATEGORY A: AUTOMOBILES."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_18_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 18.2",
+      "cap": 3,
+      "text": "CATEGORY B: SERIES PRODUCTION AUTOMOBILES."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_18_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 18.3",
+      "cap": 3,
+      "text": "CATEGORY C: SPECIAL AUTOMOBILES. Special Automobiles. These Automobiles may be subdivided according to the type of engine used (jet, rocket, etc.)."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_18_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D 18.4",
+      "cap": 3,
+      "text": "CATEGORY D: DRAG RACING AUTOMOBILES. Drag Racing Automobiles. Automobiles which comply with the FIA regulations for Drag Racing Automobiles."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_SupplA",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D SupplA",
+      "cap": 2,
+      "tieu_de": "DRIVER AND COCKPIT SAFETY EQUIPMENT"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplA_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplA.1",
+      "cap": 3,
+      "tieu_de": "DRIVER SAFETY EQUIPMENT"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplA_1_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1",
+      "cap": 4,
+      "tieu_de": "Driver safety equipment, minimum requirements for categories A, B, and C"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_1_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.1",
+      "cap": 5,
+      "text": "The use of safety equipment mentioned below is compulsory. The use of equipment of higher protection levels is encouraged. Required equipment is summarized in Table 1."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_1_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.2",
+      "cap": 5,
+      "tieu_de": "Driver’s clothing"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_1_1_2_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.2.a",
+      "cap": 6,
+      "text": "The driver shall wear a racing suit, boots, gloves, balaclava, and fire-proof underwear (top, pants, and socks) approved in accordance with the following standards: [Table: <250 kph | ≥250 kph] Suit | FIA standard 8856-2000 or 8856- 2018 or SFI 3.2A/5 | FIA standard 8856-2000 or 8856- 2018 or SFI 3.2A/15 Boots | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3/5 | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3/5 (SFI 3.3/15 recommended) Gloves | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3/5 | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3/5 (SFI 3.3/15 recommended) Balaclava | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3 | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3 Underwear (top, pants, and socks) | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3 | FIA standard 8856-2000 or 8856- 2018 or SFI 3.3 Note: When using FIA-approved clothing, Chapter III – Drivers’ Equipment, Article 2 of Appendix L of the FIA International Sporting Code shall be respected."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_1_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.3",
+      "cap": 5,
+      "tieu_de": "Frontal head restraint (FHR)"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_1_1_3_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.3.a",
+      "cap": 6,
+      "text": "An FHR device in compliance with FIA Standard 8858-2002 or 8858-2010 or SFI 38.1 is required for all vehicles at all velocities, with the exception of Category B at velocities <250 kph. For FIA Standard 8858-2002 or 8858-2010 approved devices, the FHR device must comply with Chapter III – Drivers’ Equipment, Article 3 of Appendix L of the FIA International Sporting Code. For SFI 38.1 approved devices, the device must be used in accordance with manufacturers user manual. Note: The use of the FHR makes a rollcage, minimum 5-point harness and racing seat a requirement (see cockpit safety rules)."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_1_1_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.4",
+      "cap": 5,
+      "text": "Helmet"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_1_1_4_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.4.a",
+      "cap": 6,
+      "text": "The driver shall wear a full-face helmet with face shield. Eyeglasses worn under the helmet shall be shatterproof."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_1_1_4_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.4.b",
+      "cap": 6,
+      "text": "The helmet must be homologated to FIA standard 8859-2015, 8859-2024, 8860-2010, 8860-2018, or Snell standard SA2015, SA2020 or SA2025."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_1_1_4_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.4.c",
+      "cap": 6,
+      "text": "Helmets approved in accordance with FIA standards 8860-2010 or 8860-2018 are recommended for velocities ≥250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_1_1_4_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.1.1.4.d",
+      "cap": 6,
+      "text": "Helmets approved in accordance with FIA standards 8860-2010 or 8860-2018 are strongly recommended for velocities ≥800 kph. Note: When using FIA-approved helmet Chapter III – Drivers’ Equipment, Article 1 of Appendix L of the FIA International Sporting Code shall be respected. DRIVER SAFETY EQUIPMENT (Table 1) Category B (series production automobiles) Suit | Boots | Gloves | FHR | Helmet Maximum | Balaclava velocity and underwear Required Required Required Required Required Required ≥ 250 kph < 250 kph | Required Required Required Required | Required Recommended Use of FHR makes rollcage, min. 5-point seat belt, and racing seat required. See cockpit safety rules. Category A & C Any | Required Required Required Required Required Required velocity Symbols: Attempted | Required Recommended Note: This flow chart is for general guidance only; see the or achieved | item | complete regulations for all the details. velocity | item"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplA_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplA.2",
+      "cap": 3,
+      "tieu_de": "COCKPIT SAFETY"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplA_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1",
+      "cap": 4,
+      "tieu_de": "Cockpit safety equipment, minimum requirements for category B (series production automobiles)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.1",
+      "cap": 5,
+      "text": "The use of safety equipment mentioned below is compulsory. The use of equipment of higher protection levels is encouraged. Required equipment is summarized in Table 2."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.2",
+      "cap": 5,
+      "text": "“SCTA” refers to the current rulebook for the Southern California Timing Association. Note: The use of the FHR device makes a rollcage, minimum 5-point harness and racing seat a requirement at any velocity."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.3",
+      "cap": 5,
+      "tieu_de": "Rollcage and rollcage padding (mandatory ≥250 kph)"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_3_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.3.a",
+      "cap": 6,
+      "text": "A rollcage and rollcage padding is mandatory for ≥250 kph and optional for <250kph. It shall comply with FIA Article 253.8 of Appendix J or SCTA 3.B."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.4",
+      "cap": 5,
+      "text": "Harness"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_4_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.4.a",
+      "cap": 6,
+      "text": "All vehicles running at velocities ≥250 kph shall have a minimum 5-point harness (seat belt). All belts shall be in good condition."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_4_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.4.b",
+      "cap": 6,
+      "text": "The harness shall comply with FIA standard 8853-2016 or SFI 16.1 or 16.5 or 16.6."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_4_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.4.c",
+      "cap": 6,
+      "text": "FIA- and SFI-certified harnesses must not have expired. SFI-certified harnesses with the old labelling system shall have a manufacturer’s tag with a legible date not more than 2 years old on the label."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_4_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.4.d",
+      "cap": 6,
+      "text": "The installation shall comply with FIA Article 253.6 of Appendix J, independently if the harness is FIA or SFI approved."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_4_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.4.e",
+      "cap": 6,
+      "text": "All vehicles running at velocities <250 kph can use the original 3-point harness or FIA or SFI approved harnesses. NOTE: The use of FIA or SFI approved harnesses makes the installation of a racing seat compulsory."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.5",
+      "cap": 5,
+      "tieu_de": "Racing seat (mandatory ≥250 kph or if FIA or SFI certified seat belt is used)"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_5_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.5.a",
+      "cap": 6,
+      "text": "A racing seat is mandatory for velocities ≥250 kph and recommended at velocities <250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_5_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.5.b",
+      "cap": 6,
+      "text": "A racing seat is mandatory at all velocities if FIA or SFI certified harness is used."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_5_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.5.c",
+      "cap": 6,
+      "text": "The seat shall comply with FIA Article 253.16 of Appendix J. The racing seat must have head and shoulder support. FIA standard 8862-2009 seat is recommended for ≥250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_5_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.5.d",
+      "cap": 6,
+      "text": "A racing seat certified according to SFI 39.1 or 39.2 is accepted provided that it has adequate head and shoulder support, and that the pelvis, shoulder and head supports are symmetrical."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_6",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.6",
+      "cap": 5,
+      "text": "Fuel tank"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_6_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.6.a",
+      "cap": 6,
+      "text": "The vehicle shall have the original fuel tank, a FIA-approved safety fuel tank complying with FIA Article 253.14 of Appendix J, or a SFI-approved safety fuel tank. Fuel tank complying with FIA Article 253.14 of Appendix J or an SFIapproved safety fuel tank is recommended for ≥250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_6_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.6.b",
+      "cap": 6,
+      "text": "When an OEM fuel tank is replaced by an FIA- or SFI-approved safety fuel tank, its capacity must be ≤ the OEM fuel tank capacity; the complete weight of the safety fuel tank must be ≥ the OEM fuel tank; the safety fuel tank installation must be similar to the OEM installation and must not be lower in the chassis; the refuelling neck must be ≤ the refuelling neck in the OEM fuel tank; and the safety fuel tank cannot be used to gain a performance advantage."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_7",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7",
+      "cap": 5,
+      "tieu_de": "Fire extinguisher system"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.a",
+      "cap": 6,
+      "text": "A plumbed-in fire extinguisher system is mandatory for velocities ≥250 kph. The system shall meet the articles DA2.1.7.c to DA2.1.7.g."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.b",
+      "cap": 6,
+      "text": "A plumbed-in fire extinguisher system is mandatory for velocities <250 kph if the total track length including the shut-down area is ≥5 km. The system shall meet the articles DA2.1.7.c to DA2.1.7.g."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.c",
+      "cap": 6,
+      "text": "The system shall be designed to protect the driver and the engine area."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.d",
+      "cap": 6,
+      "text": "The system can be automatic and driver activated, or driver activated only."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.e",
+      "cap": 6,
+      "text": "The system shall have a minimum of 2.25 kg (5 lb.) of fire extinguishing agent. It is strongly recommended that the system and the installation complies with FIA Article 253.7.2 of Appendix J or SFI 17.1."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_f",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.f",
+      "cap": 6,
+      "text": "Each agent cylinder shall have a current inspection/filling certification tag no more than 24 months old."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_g",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.g",
+      "cap": 6,
+      "text": "The tags shall be visible to the scrutineer without removing the cylinder."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_7_h",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.7.h",
+      "cap": 6,
+      "text": "Vehicles running at velocities <250 kph on tracks <5 km are required to have a hand-held extinguisher system. It is recommended to be in accordance with FIA Article 253.7.3 of Appendix J. A plumbed-in fire extinguisher system is strongly recommended; however, if installed, the hand-held system will no longer be required."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_8",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.8",
+      "cap": 5,
+      "tieu_de": "Window net, racing nets and arm restraints (mandatory ≥250 kph)"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_8_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.8.a",
+      "cap": 6,
+      "text": "Window nets and racing nets are mandatory at velocities ≥250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_8_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.8.b",
+      "cap": 6,
+      "text": "Window nets shall comply with FIA Article 253.11 of Appendix J or SFI 27.1."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_8_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.8.c",
+      "cap": 6,
+      "text": "Racing nets (also known as rollcage nets) shall comply with FIA standard 8863-2013 or SFI 37.1, and that the installation shall be in accordance with the FIA Racing Nets Installation specifications."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_8_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.8.d",
+      "cap": 6,
+      "text": "SFI 3.3 arm restraints are recommended at all velocities."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_8_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.8.e",
+      "cap": 6,
+      "text": "SFI 3.3 arm restraints may replace window nets. NOTE: Window nets and racing nets can only be used if the car is fitted with a rollcage."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_1_9",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.9",
+      "cap": 5,
+      "tieu_de": "Braking parachute"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_1_9_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.1.9.a",
+      "cap": 6,
+      "text": "Except for attempts being conducted on circuits (e.g. closed courses, speedways or test courses), braking parachute(s) is recommended at all velocities and required per DA 2.2.9. Braking parachute(s) and systems cannot be used to gain a performance advantage. If installed, the braking parachute and actuation system shall comply with DA2.2.9.d-i and its actuation in accordance with article DA2.2.9.j-k."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplA_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2",
+      "cap": 4,
+      "tieu_de": "Cockpit safety equipment, minimum requirements for categories A and C"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.1",
+      "cap": 5,
+      "text": "The use of safety equipment mentioned below is compulsory. Use of equipment of higher protection levels is encouraged. Required equipment is summarized in Table 2."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.2",
+      "cap": 5,
+      "text": "“SCTA” refers to the current rulebook for the Southern California Timing Association."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.3",
+      "cap": 5,
+      "tieu_de": "Rollcage and rollcage padding"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_3_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.3.a",
+      "cap": 6,
+      "text": "Saloon cars shall have a rollcage and rollcage padding. The rollcage and rollcage padding shall comply with FIA Article 253.8 of Appendix J or SCTA 3.B."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_3_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.3.b",
+      "cap": 6,
+      "text": "All other vehicles where FIA Article 253.8 of Appendix J is not applicable shall comply with SCTA 3.B-3.C. Vehicles of monocoque design must provide equivalent safety."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.4",
+      "cap": 5,
+      "text": "Harness"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_4_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.4.a",
+      "cap": 6,
+      "text": "All vehicles shall have a minimum 5-point harness (seat belt). All belts shall be in good condition."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_4_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.4.b",
+      "cap": 6,
+      "text": "The harness shall be approved in accordance with FIA standard 8853-2016 or SFI 16.1 or 16.5 or 16.6."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_4_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.4.c",
+      "cap": 6,
+      "text": "FIA- and SFI-certified belts must not have expired. SFI-certified harnesses with the old labelling system shall have a manufacturer’s tag with a legible date not more than 2 years old."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_4_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.4.d",
+      "cap": 6,
+      "text": "The installation shall follow FIA Article 253.6 of Appendix J, independently if the harness is FIA- or SFIapproved."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_4_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.4.e",
+      "cap": 6,
+      "text": "Extremely reclined drivers shall use 7-point harnesses. The installation shall follow SCTA 3.D.2."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.5",
+      "cap": 5,
+      "text": "Racing seat"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_5_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.5.a",
+      "cap": 6,
+      "text": "The seat shall comply with FIA Article 253.16 of Appendix J. The seat must have head and shoulder support. FIA standard 8862-2009 is recommended for velocities ≥250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_5_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.5.b",
+      "cap": 6,
+      "text": "If the seat is an integral part of the rollcage structure and a racing seat as described above cannot be used, the seat and rollcage padding shall comply with SCTA 3.D.1 and 3.B.2-3.C. It is recommended that the headrest should be manufactured in line with the following criteria: DA2.2.5.b.a Use three areas of padding for the headrest (one on the back of the helmet and two lateral areas). The foam to be used should be ‘Confor’ CF45 (Blue) or ‘Confor’ CF45M (Blue) – see FIA Technical List n°17; DA2.2.5.b.b It is recommended to build these areas complying with Article 17.6 of the 2015 Technical Regulations for LMP1 Prototype."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_5_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.5.c",
+      "cap": 6,
+      "text": "A racing seat certified according to SFI 39.1 or 39.2 is accepted provided that it has adequate head and shoulder support, and that the pelvis, shoulder and head supports are symmetrical."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_6",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.6",
+      "cap": 5,
+      "text": "Fuel tank"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_6_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.6.a",
+      "cap": 6,
+      "text": "Saloon cars shall have the original fuel tank, or an FIA-approved safety fuel tank complying with FIA Article 253.14 of Appendix J, or a SFI-approved fuel tank. It is strongly recommended that vehicles manufactured as from 2016 and running ≥250 kph use an FIA-approved safety fuel tank complying with FIA Article 253.14 of Appendix J or an SFIapproved safety fuel tank."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_6_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.6.b",
+      "cap": 6,
+      "text": "For all other vehicles manufactured as from 2016, it is strongly recommended to use an FIA-approved safety fuel tank or an SFI-approved safety fuel tank. For thrust-powered vehicles, other installations may be used subject to FIA approval."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_7",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7",
+      "cap": 5,
+      "tieu_de": "Fire extinguisher system"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_7_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7.a",
+      "cap": 6,
+      "text": "A plumbed-in fire extinguisher system is mandatory. The system shall meet the articles DA2.2.7.b to DA2.1.7.f."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_7_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7.b",
+      "cap": 6,
+      "text": "The system shall be designed to protect the driver and enclosed engine areas. For non-enclosed engine areas, such as jet engine bays, the safety plan must address how to respond to a fire from the outside."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_7_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7.c",
+      "cap": 6,
+      "text": "The system can be automatic and driver activated, or driver activated only."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_7_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7.d",
+      "cap": 6,
+      "text": "The system shall have a minimum of 4.5 kg (10 lbs) of fire extinguishing agent. It is strongly recommended that the system and the installation complying with FIA Article 253.7.2 of Appendix J or SFI 17.1."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_7_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7.e",
+      "cap": 6,
+      "text": "Each agent cylinder shall have a current inspection/filling certification tag no more than 24 months old."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_7_f",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.7.f",
+      "cap": 6,
+      "text": "The tags shall be visible to the scrutineer without removing the cylinder."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_8",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.8",
+      "cap": 5,
+      "tieu_de": "Window net, racing nets and arm restraints"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_8_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.8.a",
+      "cap": 6,
+      "text": "Saloon Cars DA2.2.8.a.a Window nets and racing nets are mandatory. DA2.2.8.a.b The window nets shall complying with FIA Article 253.11 of Appendix J or SFI 27.1. DA2.2.8.a.c The racing nets (also known as roll cage nets) shall comply with FIA standard 8863-2013 or SFI 37.1, and the installation shall be in accordance with the FIA racing nets Installation specifications. DA2.2.8.a.d SFI 3.3 arm restraints are recommended. DA2.2.8.a.e SFI 3,3 arm restraints may replace window nets."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_8_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.8.b",
+      "cap": 6,
+      "text": "Other types DA2.2.8.b.a Window nets and racing nets may not be a suitable solution for special construction vehicles, in that case arm restraints are mandatory, as well as a built-in head support. Leg restraints are recommended. DA2.2.8.b.b The arm restraints shall be SFI 3.3 certified. It is recommended that the arm restraints are sewn onto the suit by the suit manufacturer. Both arm and leg restraints may be necessary to prevent the driver’s arms and legs from extending outside the rollcage structure. It is recommended that arm and leg restraints complying with SCTA 3.D.3."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplA_2_2_9",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9",
+      "cap": 5,
+      "tieu_de": "Braking parachute"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.a",
+      "cap": 6,
+      "text": "Minimum of one (1) braking parachute is mandatory except for attempts being conducted on circuits (e.g. closed courses, speedways or test courses) for velocities ≥250 kph. The braking parachute and actuation system shall comply with DA2.1.9.d-f."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.b",
+      "cap": 6,
+      "text": "A minimum of two (2) braking parachutes is mandatory except for attempts being conducted on circuits (e.g. closed courses, speedways or test courses) for velocities ≥400 kph. The braking parachutes shall be independently actuated. The braking parachutes and actuation systems shall comply with DA2.2.9.d-f."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.c",
+      "cap": 6,
+      "text": "The use of braking parachute(s) is strongly recommended at all other velocities and all other track lengths."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.d",
+      "cap": 6,
+      "text": "All braking parachute actuation systems shall be designed in a fail-safe manner."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.e",
+      "cap": 6,
+      "text": "The braking parachute system can be automatic and driver actuated, or driver actuated only."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_f",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.f",
+      "cap": 6,
+      "text": "The braking parachute attachment location should be aligned with the car’s centre of mass on the pitch and yaw axes, to whatever extent is practical."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_g",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.g",
+      "cap": 6,
+      "text": "The braking parachute activation switch/lever should be positioned in a way that minimises the influence on the steering and control of the car. It is strongly recommended that the activation switch/lever is mounted so that it can be activated without removing a hand from the steering wheel."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_h",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.h",
+      "cap": 6,
+      "text": "The braking parachute size, type and tether type/length should be carefully selected based on the velocity and mass of the car, and the available shutdown distance."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_i",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.i",
+      "cap": 6,
+      "text": "When a car is fitted with a braking parachute, it must be in working condition during all runs, regardless of attempted velocity."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_j",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.j",
+      "cap": 6,
+      "text": "When a car is fitted with a braking parachute, it must be actuated at any run ≥250 kph."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplA_2_2_9_k",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplA.2.2.9.k",
+      "cap": 6,
+      "text": "When a car is fitted with a braking parachute, it must be actuated during any run counting towards driver’s licensing, regardless of attempted velocity.” COCKPIT SAFETY EQUIPMENT (Table 2) Category B (series production automobiles) Maximum FHR Rollcage Min. 5- Racing velocity | and point seat rollcage harness padding Required Required Required Required ≥ 250 kph Use of FHR makes | Use of 5- or rollcage, min. 5- | more point seat point seat belt, and | belt makes racing seat required. | racing seat < 250 kph Recommended Recommended Recommended Recommended Category A & C – saloon ≥ 250 kph Required Required Required Required Required Required Required Required < 250 kph Category A & C – all other types Type of Rollcage Min. 5- Maximum | Racing velocity construction and | point seat rollcage harness padding Tube Required frame | Required (7-point ≥ 250 kph | required for Required extremely reclined Equivalent Mono- | driving coque safety positions) required Tube Required frame | Required (7-point < 250 kph required for Required extremely reclined Equivalent Mono- | driving coque | positions) safety required Symbols: Property | Required Recommended Optional item | item of vehicle or venue | item Fuel tank Maximum Fire Window net Braking parachute(s) track extinguishing and racing length system net Optional Required All track Required Required lengths ≥ 5 km Required Required | Optional Recommended < 5 km Handheld required ≥ 5 km Required Required Required Required < 5 km Required Required Recommended Required All track Required Required Recommended lengths Fuel tank Maximum Fire Window net, track extinguishing racing net Braking length | parachute(s) system and arm restraints Required ≥ 5 km Required | Required (If applicable) Required Required < 5 km Required | Recommended (If applicable) Required Required All track Required | Recommended lengths (If applicable) Note: This flow chart is for general guidance only; see the complete regulations for all the details."
+    },
+    {
+      "id": "muc_phuluc_ISC_D_SupplB",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-D SupplB",
+      "cap": 2,
+      "tieu_de": "SAFETY PLAN"
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplB_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplB.1",
+      "cap": 3,
+      "tieu_de": "SAFETY OFFICER",
+      "text": "The Organiser must appoint a Safety Officer for each event. This person reports to the Organiser and is responsible for ensuring that a suitable Safety Plan is prepared and implemented for each event. A copy of the plan must be provided to the Chief Steward, and for Absolute and Outright Land Speed Record attempts to the FIA, one month prior to the commencement of the competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplB_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplB.2",
+      "cap": 3,
+      "tieu_de": "TRACK LAYOUT"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_2_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.1",
+      "cap": 4,
+      "text": "The track is defined as the length from the starting line, through the timed distance, and through the shutdown area. Its beginning, end, and sides should be clearly marked with lines, flags or other means."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_2_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.2",
+      "cap": 4,
+      "text": "Except for events at homologated or licensed circuits or drag racing strips, the Safety Plan should specify the location(s) of spectators. No spectator may be located within:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_2_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.2.1",
+      "cap": 5,
+      "text": "No spectator may be located within: 152 metres (500 feet) of the track for attempts up to 402 kph (250 mph);",
+      "cau_dan": "No spectator may be located within:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_2_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.2.2",
+      "cap": 5,
+      "text": "No spectator may be located within: 305 metres (1000 feet) of the track for attempts with speeds above 402 kph (250 mph) and up to 805 kph (500 mph);",
+      "cau_dan": "No spectator may be located within:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_2_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.2.3",
+      "cap": 5,
+      "text": "No spectator may be located within: 610 metres (2000 feet) of the track for attempts over 805 kph (500 mph).",
+      "cau_dan": "No spectator may be located within:"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_2_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.3",
+      "cap": 4,
+      "text": "Preferably, spectators should be located parallel to the general mid-point area of the track. In the case of record attempts by Category C cars, the minimum distance may need to be increased. For such attempts, the Safety Plan must be submitted to the FIA no later than one month prior to the event."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_2_4",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.4",
+      "cap": 4,
+      "text": "Track observers, control tower, return roads, portable toilets, shade tents, and staff will maintain 305 metres (1000 feet) clearance from the closest edge of the track."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_2_5",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.5",
+      "cap": 4,
+      "text": "Parallel race tracks will have minimum lateral separation of the closest track edges of 610 metres (2000 feet) one from the other."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_2_6",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.2.6",
+      "cap": 4,
+      "text": "At venues such as Bonneville Salt Flats, the axial clearance from obstacles such as a dike will be a minimum of 457 metres (1500 feet) from the end of the measured track, first and last mile boards, at each end of the track. Soft, rough, and / or unprepared surface conditions do not constitute an obstacle."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplB_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplB.3",
+      "cap": 3,
+      "tieu_de": "MARSHALS AND PERSONNEL IN THE SAFETY ZONE"
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_3_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.3.1",
+      "cap": 4,
+      "text": "The Safety Officer must ensure that there are sufficient marshals located in appropriate positions to ensure that spectators are directed to and contained within the Spectator Areas as detailed in the Safety Plan."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_3_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.3.2",
+      "cap": 4,
+      "text": "The Safety Plan must show the location of all course officials' posts. Except for events at homologated or licensed circuits or drag racing strips, no official post should be located within 305 metres (1000 feet) of the competition course."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_3_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.3.3",
+      "cap": 4,
+      "text": "The following personnel may enter the race track and safety zone:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_3_3_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.3.3.1",
+      "cap": 5,
+      "text": "Hot track (attempt in progress): only racing car drivers in their cars may enter a hot track and only on command of an authorized starter who has been given clear track permission from Course Control."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_3_3_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.3.3.2",
+      "cap": 5,
+      "text": "Cold track (no attempt in progress): maintenance and other personnel may enter a controlled cold track during the event hours with the permission of the course control ONLY. These personnel must have radio communications with Course Control."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplB_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplB.4",
+      "cap": 3,
+      "tieu_de": "LOCATION OF PIT AREA",
+      "text": "Unless there is a suitable restraining or protection device, or natural barrier, to prevent the car from going through the pit area, the location of the pit area should be shown in the Safety Plan and should be located no less than 305 metres (1000 feet) laterally from the course."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_4_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1",
+      "cap": 4,
+      "tieu_de": "Medical and First Intervention"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.1",
+      "cap": 5,
+      "text": "There will be at least one, ALS (Advanced Life Support) staffed and equipped ambulance on site during event racing operations. A second ambulance, staffed and equipped to the same standard, is highly recommended."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.2",
+      "cap": 5,
+      "text": "The Safety Officer will determine suitable standby locations for each of the Medical and Rescue Resources to ensure a timely response to an incident, preserving the safety of the track, vehicles and personnel."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.3",
+      "cap": 5,
+      "text": "Ambulances will have adequately qualified crew to meet state laws and rules for public first responders with a minimum of two paramedics per ambulance plus the driver."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.4",
+      "cap": 5,
+      "text": "The detailed list of equipment carried by the Medical resources will be advised from time to time by the FIA. (refer to appendix H for the equipment carried by both track ambulances and “Intensive Care” level ambulances used for transfer)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5",
+      "cap": 5,
+      "text": "For all Land Speed Record attempts a designated “Rapid Response Vehicle” (RRV) is required. A minimum of one RRV must be suitably dedicated to the course by the Saftey Officer as it’s purpose is to minimise the time between an incident and the most appropriate first rescue intervention. To this effect, an RRV may be a Medical Car (M- RRV), an Ambulance (A-RRV) or Rescue (and Fire) truck (R-RRV) as determined by the Safety Officer as the most suitable for the type of Record attempt. Additional RRV’s may be required by the Safety Officer (and documented in the Safety plan) depending upon the type of record attempt, terrain and location."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_1_5_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5.a",
+      "cap": 6,
+      "text": "The order in which the RRV’s attend an incident will normally be pre-determined by the Safety Officer and indicated in the Safety plan. It is recommended that a Rescue (and Fire) R-RRV is the first resource on scene, with the most appropriate Medical resources (either A-RRV or M-RRV) following immediately thereafter."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_1_5_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5.b",
+      "cap": 6,
+      "text": "All RRV’s must be fitted with suitable seats and seat belts / harnesses to ensure crew safety."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_1_5_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5.c",
+      "cap": 6,
+      "text": "For the M-RRV and A-RRV, it is highly recommended that the medical crew consists of a minimum of 1 Doctor and 1 Paramedic who are both proficient in resuscitation and experienced in the management of trauma victims. The vehicle driver may also be a Paramedic, however they will be considered additional to the medical crew. The Doctor may be replaced by a Paramedic who is also proficient in resuscitation and experienced in the management of trauma victims. The reasons for the replacement must be documented in the Safety plan by the Safety Officer, with a full explanation and risk analysis, as to the decision for the substitution. All medical crew members will be licenced to practice within the location of the attempt or permitted under local agreement (as documented in the Safety Plan) to provide life saving and life preserving interventions, including the administration of life saving medications where necessary."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_1_5_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5.d",
+      "cap": 6,
+      "text": "It is essential that at least one member of each RRV crew (Medical, Rescue and Ambulance) have a good command of spoken English. The Safety Officer must ensure that where the local language is not English and RRV crews interact with local personnel, services and Medical facilities, verbal communication is assured by the presence of a bi-lingual crew member (i.e. English & local / national language) or the immediate presence of an experienced interpreter."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_1_5_e",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5.e",
+      "cap": 6,
+      "text": "For all types of RRV, the driver must be experienced and competent to drive at high speeds on the terrain where the attempt is taking place."
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_1_5_f",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.5.f",
+      "cap": 6,
+      "text": "| All crew must wear appropriate personal protective equipment, including helmets and fire resistant clothing. A vehicle intercom system connecting each member of the crew is highly recommended"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_6",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.6",
+      "cap": 5,
+      "text": "All Medical resources will have, and monitor, radio communication on track radio safety and medical networks."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_7",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.7",
+      "cap": 5,
+      "text": "All Medical resources are dispatched from their location only by the course control and they must remain in communication with course control during an incident."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_1_8",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.1.8",
+      "cap": 5,
+      "text": "All Medical resources must be at their standby positions before racing operations can begin."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_4_2",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2",
+      "cap": 4,
+      "tieu_de": "Fire and Rescue"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.1",
+      "cap": 5,
+      "text": "The Fire and Rescue resources will consist of a minimum of one 4 wheel-drive vehicle with an experienced Rescue crew. The Safety Officer will determine the number and composition of the crew, which must be documented in the Safety Plan. If this vehicle is designated as “R-RRV” then the standards in paragraph"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.2",
+      "cap": 5,
+      "text": "Fire and Rescue vehicles will have adequate fire suppression capability to suppress fire during the rescue of the driver from the most flammable vehicle at the event. Carbon fibre bodied stream liner for example. (Capability of supressing all types of fuel used at a particular event, i.e. jet fuel, exotic mixes, solid rocket fuel)"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.3",
+      "cap": 5,
+      "text": "Hand-held fire extinguishers and a fire fighting water tank of 190 litres (50 gallons) are the minimum required."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.4",
+      "cap": 5,
+      "text": "“Jaws of Life” type extrication equipment is required on-board the rescue truck."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.5",
+      "cap": 5,
+      "text": "Portable chop saw equipment is required if carbon fibre or fibreglass bodied enclosed streamliner type vehicles are at the event."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_6",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.6",
+      "cap": 5,
+      "text": "Personnel must be trained in firefighting and equipped to protect themselves during incidents. They must be trained and competent in driver extrication from the relevant type of vehicles."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_7",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.7",
+      "cap": 5,
+      "text": "Fire and Rescue response vehicles will only be dispatched by course control during racing operations."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_8",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.8",
+      "cap": 5,
+      "text": "Fire and Rescue response vehicles must be at their stations before racing can begin."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_9",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.9",
+      "cap": 5,
+      "text": "Fire and Rescue crews will monitor the relevant course control radio channel at all times."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_2_10",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.2.10",
+      "cap": 5,
+      "text": "The detailed list of equipment will be advised from time to time by the FIA."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_4_3",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3",
+      "cap": 4,
+      "tieu_de": "Casualty Transfer and Hospitals"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_3_1",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.1",
+      "cap": 5,
+      "text": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_3_1_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.1.a",
+      "cap": 6,
+      "text": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including: Where possible, that all specialties will be present at a single hospital site, i.e a Level 1 Trauma Facility.",
+      "cau_dan": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_3_1_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.1.b",
+      "cap": 6,
+      "text": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including: For each hospital, written confirmation must be obtained from them indicating that, for the duration of the attempt, unrestricted access to that facility has been granted by the Hospital Administration.",
+      "cau_dan": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_3_1_c",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.1.c",
+      "cap": 6,
+      "text": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including: For each hospital, the Chief of the Medical Staff (or equivalent) must be informed in writing directly of the record attempt. He is required to confirm, in writing (including electronic means), that the necessary resuscitation, surgical and support services are available, and sufficient, to deal with life threatening / life changing injuries. Support services include, but are not limited to, Radiology (CT and plain Xray) and blood transfusion services.",
+      "cau_dan": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_3_1_d",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.1.d",
+      "cap": 6,
+      "text": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including: Documentation as to the presence of an Intensive Care Service capable of providing cardiorespiratory support.",
+      "cau_dan": "The Safety plan will specify the hospital(s) which will deal with burns, orthopaedic, cardiothoracic and general surgery, neurosurgical and general trauma, including:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_3_2",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.2",
+      "cap": 5,
+      "text": "The Safety plan will specify the method of transportation and transit time to the most appropriate Medical facility."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_3_3",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.3",
+      "cap": 5,
+      "text": "For remote locations, locations where road conditions are difficult, or transportation times are actually or potentially prolonged, a Medical evacuation aircraft (rotary or fixed wing) is highly recommended. The airframe and crew must be in place, and ready to fly, before the attempts begin. They should be stood down only by the Safety Officer once the attempts have concluded. All aircraft should be equipped to “Intensive Care” standards, to allow for the safe transfer of an unconscious / sedated and ventilated patient. The Safety plan should indicate the rationale for the use or absence of a Medical evacuation aircraft."
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_3_4",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.4",
+      "cap": 5,
+      "text": "The evacuation of a casualty with life threatening / life changing injuries should be by the most rapid method and route possible. The method of transfer and total time for transfer (from departure / takeoff to the arrival of the patient to the medical facility) must be:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_3_4_a",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.4.a",
+      "cap": 6,
+      "text": "The method of transfer and total time for transfer (from departure / takeoff to the arrival of the patient to the medical facility) must be: Approved by the Safety Officer.",
+      "cau_dan": "The method of transfer and total time for transfer (from departure / takeoff to the arrival of the patient to the medical facility) must be:"
+    },
+    {
+      "id": "khoannho_phuluc_ISC_D_SupplB_4_3_4_b",
+      "loai": "KhoanNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.4.b",
+      "cap": 6,
+      "text": "The method of transfer and total time for transfer (from departure / takeoff to the arrival of the patient to the medical facility) must be: Documented in the Safety Plan, including any alternative / secondary routes",
+      "cau_dan": "The method of transfer and total time for transfer (from departure / takeoff to the arrival of the patient to the medical facility) must be:"
+    },
+    {
+      "id": "mucnho_phuluc_ISC_D_SupplB_4_3_5",
+      "loai": "MucNho_PhuLuc",
+      "ma": "ISC-D SupplB.4.3.5",
+      "cap": 5,
+      "text": "If transportation requires road transport by the track ambulance, then competition must cease until a replacement is in place."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplB_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplB.5",
+      "cap": 3,
+      "tieu_de": "MEDICAL, FIRE, AND RESCUE",
+      "text": "The Safety Plan must specify the Intervention (Medical, Fire and Rescue) resources that will be provided at the event. These must at a minimum comply with the following: DB5.1 FIA anti-doping regulations and procedures will apply to FIA Land Speed Record attempts ARTICLE DB5.2 In view of the special nature of Land Speed Record attempts, i.e. the location and environment, it is recognised that establishing facilities for anti-doping will be highly challenging. Fixed premises will be extremely rare, and so the Safety Officer must ensure that the most appropriate and practical facilities, e.g a tent or a room within a temporary building, will be made available to conform as closely as possible to established regulations. The Safety plan will include details for the practical conduct of anti-doping procedures at, or close to, the Record attempt location."
+    },
+    {
+      "id": "dieunho_phuluc_ISC_D_SupplB_5_1",
+      "loai": "DieuNho_PhuLuc",
+      "ma": "ISC-D SupplB.5.1",
+      "cap": 4,
+      "text": "apply. A second water tanker truck is advised."
+    },
+    {
+      "id": "khoan_phuluc_ISC_D_SupplB_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-D SupplB.6",
+      "cap": 3,
+      "tieu_de": "UNCONVENTIONAL FUELS (E.G. ROCKET FUEL)",
+      "text": "When vehicles are using unconventional fuels such as solid rocket fuel or liquid oxidiser (for example high test peroxide (HTP)), fire and rescue should be trained and equipped to deal with the components in use. Training and equipment needs depend on the fuel(s) used and the hazards present, and should be specified in the Safety Plan. It is the racing team’s responsibility to arrange for training sessions for the fire and rescue teams."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "nodes": [
+    {
+      "id": "phuluc_ISC_Z",
+      "loai": "PhuLuc",
+      "ma": "ISC App.Z",
+      "cap": 1,
+      "tieu_de": "General Prescriptions Applicable to Zones",
+      "text": "FIA GENERAL PRESCRIPTIONS APPLICABLE TO ZONES All Zone Competitions shall comply with the International Sporting Code (hereinafter the “Code”) and the applicable Appendices, the present General Prescriptions and the sporting and technical regulations approved by the relevant ASNs. In the event of differences between these texts, the Code and its Appendices will take precedence. Only the FIA may grant waivers to the present General Prescriptions."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_1",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 1",
+      "cap": 2,
+      "tieu_de": "Definitions"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_1_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 1.1",
+      "cap": 3,
+      "text": "A Zone is an ad hoc group of two or more countries which, with the approval of the FIA World Motor Sport Council, run one or more Zone Competitions and/or Championships open to Competitors and Drivers from all countries within that Zone."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_1_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 1.2",
+      "cap": 3,
+      "text": "The host ASN is the ASN of the country in which the Zone Competition takes place."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_2",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 2",
+      "cap": 2,
+      "tieu_de": "General principles"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_2_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 2.1",
+      "cap": 3,
+      "text": "Zones exist solely for the purpose of developing and facil itating inexpensive motor sport between their member countries. All other forms of international co-operation must be conducted through the FIA in the usual way."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_2_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 2.2",
+      "cap": 3,
+      "text": "In general, approval will only be given in respect of countries which are unable individually to sustain a viable champion ship and whose geographic relationship is suitable."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_3",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 3",
+      "cap": 2,
+      "tieu_de": "FIA Zones"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_3_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 3.1",
+      "cap": 3,
+      "text": "There is one Zone recognised by the FIA. The composition is decided by the World Motor Sport Council and is the subject of Supplement attached."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_3_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 3.2",
+      "cap": 3,
+      "text": "The ASN undertaking a secretarial function for a Zone is eligible for an FIA subsidy, the maximum amount of which is decided each year by the FIA World Motor Sport Council. Any charges which the Zone or one of its members may wish to levy on member ASNs, event organisers or Competitors from the countries within the Zone must first be approved by the FIA World Motor Sport Council."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_3_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 3.3",
+      "cap": 3,
+      "text": "A Zone Coordinator will be appointed each year by the FIA World Motor Sport Council on proposal of the President of the FIA. He/she will ensure the liaison between the FIA and all ASNs within the Zone. The Zone Coordinator may also be an FIA Vice-President for Sport."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_3_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 3.4",
+      "cap": 3,
+      "text": "A Zone may not be a legal entity."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_4",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 4",
+      "cap": 2,
+      "tieu_de": "Zone Competitions - General conditions"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_4_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 4.1",
+      "cap": 3,
+      "text": "All Zone Competitions must be run in accordance with the Code and the applicable Appendices. However, specific regulations for a Zone may be submitted for the approval of the FIA in order to adapt motor sport to specific regional conditions."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_4_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 4.2",
+      "cap": 3,
+      "text": "Only the host ASN may authorise a Zone Competition on its territory."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_4_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 4.3",
+      "cap": 3,
+      "text": "For all Zone Competitions, the ASNs are responsible for the application in their country of the international regulations established by the Code together with the ASN's regulations and the regulations applicable to the Competition."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_4_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 4.4",
+      "cap": 3,
+      "text": "Any Zone Competition must be registered on the FIA Zone Calendar."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_4_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 4.5",
+      "cap": 3,
+      "text": "Zone Competitions are under the full responsibility of the ASNs which register them."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_4_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 4.6",
+      "cap": 3,
+      "text": "The ASN that is authorising the Zone Competition must observe the obligation to provide the Competitors and Drivers with at least the following, to appear on all official documents (in particular the Entry form): – unequivocal information on whether the Circuit or Course is the subject of a currently valid national homologation (or acceptance) issued by the relevant ASN, matching the categories of competition Automobiles eligible to take part in the Competition; – information on the categories of Automobiles authorised to take part in that Competition according to the homologa tion or acceptance of the Circuit or Course; – information on the grade of Driver’s Licence required for taking part in the Zone Competition."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_5",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 5",
+      "cap": 2,
+      "tieu_de": "Zone Championships - General conditions"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_5_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 5.1",
+      "cap": 3,
+      "text": "Each Zone Championship is subject to approval by the FIA. Zone Championship Competitions shall be registered on the FIA Zone Calendar, with the appropriate fee."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_5_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 5.2",
+      "cap": 3,
+      "text": "Zone Championships may only be organised with the consent of all the host ASNs."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_6",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 6",
+      "cap": 2,
+      "tieu_de": "Circuits"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_6_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 6.1",
+      "cap": 3,
+      "text": "Circuits will hold the appropriate licence decided by the Zone with their ASN's agreement."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_6_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 6.2",
+      "cap": 3,
+      "text": "Circuits hosting Zone Competitions must have the appropriate homologation / acceptance for the categories of vehicles admitted and respect all relevant regulations on safety and medical assistance, except where specific exemption is provided by the host ASN."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_7",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 7",
+      "cap": 2,
+      "tieu_de": "Competitors and Drivers"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_7_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 7.1",
+      "cap": 3,
+      "text": "Competitors and Drivers will hold the appropriate licence , as decided by the Zone, with their ASN's agreement."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_7_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 7.2",
+      "cap": 3,
+      "text": "A Zone Competition is open only to Competitors and Drivers 7.2 holding a national or international Licence issued by an ASN of the Zone. The participation of other foreign licence-holders is not permitted."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_7_3",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 7.3",
+      "cap": 3,
+      "text": "EU Professional Competitors or Drivers shall be entitled to take part and score points in Zone Competitions taking place in European Union or comparable countries on the same basis as national licence-holders of those countries."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_7_4",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 7.4",
+      "cap": 3,
+      "text": "No Driver, Competitor or other licence-holder may take part in a Zone Competition that is not registered on the FIA Zone Calendar."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_7_5",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 7.5",
+      "cap": 3,
+      "text": "Competitors and Drivers who wish to take part in a Zone Competition that is not organised by their Parent ASN can only do so with the prior approval of their Parent ASN. This authorisation shall be given by the ASN concerned in such form as they might deem convenient. It should be noted that authorisations may only be given by ASNs to their licence-holders for Competitions registered on the FIA Zone Calendar."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_7_6",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 7.6",
+      "cap": 3,
+      "text": "Should an Organiser accept the Entry of a Competitor and/ or Driver: – who has no prior authorisation from his Parent ASN, or – whose licence was issued by an ASN that is not part of the Zone concerned (without prejudice to Article 3.2 above), that Organiser would be committing an infringement which, when brought to the attention of the host ASN concerned, shall be punished by a fine or by any other penalty left to the discretion of the ASN that hosts the Zone Competition concerned."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_8",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 8",
+      "cap": 2,
+      "tieu_de": "Sporting and technical regulations",
+      "text": "The sporting and technical regulations applicable to a Zone Championship must be approved by all the host ASNs."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_9",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 9",
+      "cap": 2,
+      "tieu_de": "Insurance",
+      "text": "ASNs must ensure that their licence-holders are sufficiently covered to take part in Zone Competitions."
+    },
+    {
+      "id": "muc_phuluc_ISC_Z_10",
+      "loai": "Muc_PhuLuc",
+      "ma": "ISC-Z 10",
+      "cap": 2,
+      "tieu_de": "Appeals"
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_10_1",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 10.1",
+      "cap": 3,
+      "text": "In accordance with Article 15.1 of the Code, the competent sporting tribunal for an appeal formulated within the framework of a Zone Competition is the national court of appeal of the ASN of the country in which that decision was given."
+    },
+    {
+      "id": "khoan_phuluc_ISC_Z_10_2",
+      "loai": "Khoan_PhuLuc",
+      "ma": "ISC-Z 10.2",
+      "cap": 3,
+      "text": "The International Court of Appeal has jurisdiction over an appeal against a decision of a national court of appeal taken in accordance with Article 15.1.3 of the Code (in accordance with the FIA Judicial and Disciplinary Rules). SUPPLEMENT | SUPPLEMENT RÉPARTITION DES PAYS PAR ZONE | DISTRIBUTION OF COUNTRIES PER ZONE (décision du Conseil Mondial du Sport Automobile | (decision of the World Motor Sport Council du 7 Décembre 2022) | of 7 December 2022) EUROPE CENTRALE | CENTRAL EUROPE Albanie | Albania Autriche | Austria Bosnie-Herzégovine | Bosnia & Herzegovina Croatie | Croatia République tchèque | Czech Republic A.R.Y. de Macédoine | F.Y.R. of Macedonia Hongrie | Hungary Kosovo | Kosovo Malte | Malta Monténégro | Montenegro Pologne | Poland République de Saint Marin | Republic of San Marino Serbie | Serbia Slovaquie | Slovakia Slovénie | Slovenia"
+    }
+  ]
+}
