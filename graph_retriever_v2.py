@@ -288,7 +288,7 @@ class GraphRetrieverV2:
                             if G.has_edge(v, u):
                                 for k, d in G.get_edge_data(v, u).items():
                                     edge_data_list.append((v, u, d))
-
+                        # Hop3
                             for s_node, t_node, d in edge_data_list:
                                 rel_type = d.get("type")
                                 if rel_type in logic_edge_types:

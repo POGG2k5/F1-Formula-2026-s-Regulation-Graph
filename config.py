@@ -27,10 +27,10 @@ METADATA_JSON      = os.path.join(PROJECT_DIR, "metadata_bgem3.json")
 # ─────────────────────────────────────────────────────────────────────────────
 # Neo4j Connection (Neo4j Aura Cloud)
 # ─────────────────────────────────────────────────────────────────────────────
-NEO4J_URI      = os.environ.get("NEO4J_URI",      "neo4j+s://024e6b3d.databases.neo4j.io")
-NEO4J_USER     = os.environ.get("NEO4J_USER") or os.environ.get("NEO4J_USERNAME", "024e6b3d")
-NEO4J_PASSWORD = os.environ.get("NEO4J_PASSWORD", "kW9ZPxZe63Qg6b2pl-SWEckMFyUwrJ0Nb0JeWrPT5so")
-NEO4J_DATABASE = os.environ.get("NEO4J_DATABASE", "024e6b3d")
+NEO4J_URI      = os.environ.get("NEO4J_URI","")
+NEO4J_USER     = os.environ.get("NEO4J_USER") or os.environ.get("NEO4J_USERNAME", "")
+NEO4J_PASSWORD = os.environ.get("NEO4J_PASSWORD", "")
+NEO4J_DATABASE = os.environ.get("NEO4J_DATABASE", "")
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Embedding Model (BAAI/bge-m3 1024-dim đa ngữ chuyên sâu)

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "T0001",
+    "category": "multi_branch_exception",
+    "question": "Do all individual Bodywork Components have to satisfy the general geometric rules in Article C3.2.4, or which specific bodywork component clauses are explicitly exempt from Article C3.2.4?",
+    "expected_nodes": [
+      "khoan_C3_2_4",
+      "khoan_C3_4_4",
+      "khoan_C3_5_8",
+      "khoan_C3_5_10",
+      "khoan_C3_5_14",
+      "khoan_C3_7_4"
+    ],
+    "expected_exceptions": [
+      "khoan_C3_4_4",
+      "khoan_C3_5_8",
+      "khoan_C3_5_10",
+      "khoan_C3_5_14",
+      "khoan_C3_7_4"
+    ],
+    "description": "Câu hỏi bẫy nhiều nhánh con (1 node gốc ← 5 cạnh NGOAI_LE rải rác ở các mục khác nhau): Vector RAG thường chỉ trả về C3.2.4 và bỏ sót phần lớn các nhánh miễn trừ (Hanger, Floor Winglet, Floor Corner, Floor Auxiliary, Roll Hoop)."
+  },
+  {
+    "id": "T0002",
+    "category": "cross_article_exception",
+    "question": "When a driver receives a 5-second or 10-second time penalty, can they follow the normal penalty procedure if the Race Director instructs F1 Cars and the Safety Car to use the Pit Lane?",
+    "expected_nodes": [
+      "mucnho_B1_9_6_b_i",
+      "khoan_B5_13_3"
+    ],
+    "expected_exceptions": [
+      "mucnho_B1_9_6_b_i"
+    ],
+    "description": "Ngoại lệ liên điều (B1.9.6.b.i --NGOAI_LE--> B5.13.3): nối quy trình thi hành án phạt 5s/10s (Article B1) với tình huống Safety Car dẫn đoàn đi qua Pit Lane (Article B5)."
+  },
+  {
+    "id": "T0003",
+    "category": "cross_article_exception",
+    "question": "At a Standard Format Competition, must a Competitor strictly cover and seal its F1 Cars within 3 hours of the end of FP2, or is there a Permitted Exception linked to Restricted Period 3?",
+    "expected_nodes": [
+      "dieunho_B3_4_1_a",
+      "khoan_B9_5_3"
+    ],
+    "expected_exceptions": [
+      "dieunho_B3_4_1_a"
+    ],
+    "description": "Suy luận lắt léo liên chương (B3.4.1.a --NGOAI_LE--> B9.5.3): điều khoản niêm phong xe sau FP2 phụ thuộc trực tiếp vào quyền ngoại lệ Restricted Period 3 ở Article B9."
+  },
+  {
+    "id": "T0004",
+    "category": "cross_article_exception",
+    "question": "After receiving the end-of-session signal, F1 Cars must proceed directly to parc fermé without assistance. How does this rule interact with the marshals' duty to remove a stopped car on the track?",
+    "expected_nodes": [
+      "khoan_B5_16_3",
+      "khoan_B1_5_2"
+    ],
+    "expected_exceptions": [
+      "khoan_B5_16_3"
+    ],
+    "description": "Ngoại lệ liên điều (B5.16.3 --NGOAI_LE--> B1.5.2): Vector dễ trả lời cứng 'không được nhận trợ giúp' nhưng bỏ sót ngoại lệ liên quan đến nghĩa vụ di dời xe an toàn của marshal."
+  },
+  {
+    "id": "T0005",
+    "category": "cross_article_exception",
+    "question": "If a driver is required to start the TTCS from the Pit Lane, are they completely forbidden from leaving their Competitors Designated Garage Area before the Pit Lane opens, or is there an exception?",
+    "expected_nodes": [
+      "khoan_B5_3_1",
+      "muc_B5_2"
+    ],
+    "expected_exceptions": [
+      "khoan_B5_3_1"
+    ],
+    "description": "Ngoại lệ lắt léo (B5.3.1 --NGOAI_LE--> B5.2): cấm rời garage trước khi mở Pit Lane nhưng ngoại lệ cho các vòng reconnaissance laps."
+  },
+  {
+    "id": "T0006",
+    "category": "multi_hop_chain",
+    "question": "Once fully defined, must the entire Floor Winglet lie strictly within RV-FLOOR-WINGLET-ENVELOPE and also comply with the general rules in Article C3.2.4?",
+    "expected_nodes": [
+      "dieunho_C3_5_8_i",
+      "dieunho_C3_5_8_c",
+      "khoan_C3_5_8",
+      "khoan_C3_2_4"
+    ],
+    "expected_exceptions": [
+      "dieunho_C3_5_8_i",
+      "khoan_C3_5_8"
+    ],
+    "description": "Chuỗi suy luận ngoại lệ kép 2 hop: dieunho_C3_5_8_i có ngoại lệ C3.5.8(c), đồng thời bản thân Floor Winglet (C3.5.8) lại được miễn trừ khỏi C3.2.4."
+  },
+  {
+    "id": "T0007",
+    "category": "verified_graph_win",
+    "question": "Can apertures on the car overlap with each other?",
+    "expected_nodes": [
+      "dieunho_C3_16_g",
+      "khoan_C3_16_15"
+    ],
+    "expected_exceptions": [
+      "dieunho_C3_16_g"
+    ],
+    "description": "Case đã kiểm chứng thực tế (Q0770 trong comparison_report_1000.json): Vector RAG bỏ sót hoàn toàn (R@10=False, ~9390 tokens), trong khi Graph V2 bắt trúng ở hạng 2 (MRR=0.5, ~778 tokens)."
+  },
+  {
+    "id": "T0008",
+    "category": "cross_article_exception",
+    "question": "When stakeholder obligations under Article A5.7.2.d interact with access to electronic devices, which Appendix defines the governing exceptions?",
+    "expected_nodes": [
+      "dieunho_A5_7_2_d",
+      "phuluc_AppA3"
+    ],
+    "expected_exceptions": [
+      "dieunho_A5_7_2_d"
+    ],
+    "description": "Liên kết chéo từ điều khoản chính (A5.7.2.d) sang Phụ lục (AppA3) qua cạnh NGOAI_LE."
+  },
+  {
+    "id": "T0009",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article C3.14.1.b (Unless otherwise specified, all Bodywork in Article C3.14 must be present and fi)? List all applicable exception provisions.",
+    "expected_nodes": [
+      "dieunho_C3_14_1_b",
+      "dieunho_C3_14_3_d",
+      "dieunho_C3_14_5_d",
+      "dieunho_C3_14_6_e",
+      "dieunho_C3_14_8_f",
+      "khoan_C3_14_9"
+    ],
+    "expected_exceptions": [
+      "dieunho_C3_14_3_d",
+      "dieunho_C3_14_5_d",
+      "dieunho_C3_14_6_e",
+      "dieunho_C3_14_8_f",
+      "khoan_C3_14_9"
+    ],
+    "description": "Multi-branch exception (5 nhánh NGOAI_LE/BAT_CHAP trỏ về C3.14.1.b). Vector thường chỉ trả về node gốc C3.14.1.b và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0010",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article C3.2.4.b (Unless otherwise stated, all individual Bodywork Components described in Article)? List all applicable exception provisions.",
+    "expected_nodes": [
+      "dieunho_C3_2_4_b",
+      "khoan_C3_10_1",
+      "mucnho_C3_10_10_s_iv",
+      "khoan_C3_14_2",
+      "dieunho_C3_14_4_b"
+    ],
+    "expected_exceptions": [
+      "khoan_C3_10_1",
+      "mucnho_C3_10_10_s_iv",
+      "khoan_C3_14_2",
+      "dieunho_C3_14_4_b"
+    ],
+    "description": "Multi-branch exception (4 nhánh NGOAI_LE/BAT_CHAP trỏ về C3.2.4.b). Vector thường chỉ trả về node gốc C3.2.4.b và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0011",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article C3.17.3.b (The surface bounded by the external cross-section of each Suspension Fairing, wh)? List all applicable exception provisions.",
+    "expected_nodes": [
+      "dieunho_C3_17_3_b",
+      "khoan_C3_17_4",
+      "khoan_C3_17_8"
+    ],
+    "expected_exceptions": [
+      "khoan_C3_17_4",
+      "khoan_C3_17_8"
+    ],
+    "description": "Multi-branch exception (2 nhánh NGOAI_LE/BAT_CHAP trỏ về C3.17.3.b). Vector thường chỉ trả về node gốc C3.17.3.b và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0012",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article C15.2 (Permitted Materials (Components Outside the PU Perimeter))? List all applicable exception provisions.",
+    "expected_nodes": [
+      "muc_C15_2",
+      "khoan_C15_3_1",
+      "khoan_C15_3_2"
+    ],
+    "expected_exceptions": [
+      "khoan_C15_3_1",
+      "khoan_C15_3_2"
+    ],
+    "description": "Multi-branch exception (2 nhánh NGOAI_LE/BAT_CHAP trỏ về C15.2). Vector thường chỉ trả về node gốc C15.2 và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0013",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article C10.6 (Suspension Uprights)? List all applicable exception provisions.",
+    "expected_nodes": [
+      "muc_C10_6",
+      "khoan_phuluc_AppC6_4C",
+      "khoan_phuluc_AppC6_4H"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_AppC6_4C",
+      "khoan_phuluc_AppC6_4H"
+    ],
+    "description": "Multi-branch exception (2 nhánh NGOAI_LE/BAT_CHAP trỏ về C10.6). Vector thường chỉ trả về node gốc C10.6 và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0014",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article D5.1.1.a (In calculating Relevant Costs, the following costs and amounts within Total Cost)? List all applicable exception provisions.",
+    "expected_nodes": [
+      "dieunho_D5_1_1_a",
+      "dinhnghia_AppD1_RelevantEmployeeConsideration",
+      "dinhnghia_AppD1_TotalFixedEmployeeRemuneration"
+    ],
+    "expected_exceptions": [
+      "dinhnghia_AppD1_RelevantEmployeeConsideration",
+      "dinhnghia_AppD1_TotalFixedEmployeeRemuneration"
+    ],
+    "description": "Multi-branch exception (2 nhánh NGOAI_LE/BAT_CHAP trỏ về D5.1.1.a). Vector thường chỉ trả về node gốc D5.1.1.a và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0015",
+    "category": "multi_branch_exception",
+    "question": "Are there any specific clauses in the FIA regulations that are explicitly exempt from or override the general requirement in Article ISC-A 2.1 (Presence of a Prohibited Substance or its Metabolites or Markers in a Driver’s S)? List all applicable exception provisions.",
+    "expected_nodes": [
+      "khoan_phuluc_ISC_A_2_1",
+      "dieunho_phuluc_ISC_A_2_1_4",
+      "dieunho_phuluc_ISC_A_10_7_2"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_2_1_4",
+      "dieunho_phuluc_ISC_A_10_7_2"
+    ],
+    "description": "Multi-branch exception (2 nhánh NGOAI_LE/BAT_CHAP trỏ về ISC-A 2.1). Vector thường chỉ trả về node gốc ISC-A 2.1 và bỏ sót các nhánh ngoại lệ."
+  },
+  {
+    "id": "T0016",
+    "category": "cross_article_exception",
+    "question": "Does the general rule stated in Article C12.5.4.c always apply without exception, or is there a cross-article exception or override provision elsewhere in the regulations that alters how C12.5.4.c is enforced?",
+    "expected_nodes": [
+      "khoan_C14_6_5",
+      "dieunho_C12_5_4_c"
+    ],
+    "expected_exceptions": [
+      "khoan_C14_6_5"
+    ],
+    "description": "Cross-article exception (C14.6.5 --NGOAI_LE--> C12.5.4.c): câu hỏi gián tiếp không nhắc tên điều khoản ngoại lệ C14.6.5."
+  },
+  {
+    "id": "T0017",
+    "category": "cross_article_exception",
+    "question": "Does the general rule stated in Article C10.6 always apply without exception, or is there a cross-article exception or override provision elsewhere in the regulations that alters how C10.6 is enforced?",
+    "expected_nodes": [
+      "khoan_phuluc_AppC6_4C",
+      "muc_C10_6"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_AppC6_4C"
+    ],
+    "description": "Cross-article exception (AppC6.4C --NGOAI_LE--> C10.6): câu hỏi gián tiếp không nhắc tên điều khoản ngoại lệ AppC6.4C."
+  },
+  {
+    "id": "T0018",
+    "category": "cross_article_exception",
+    "question": "Does the general rule stated in Article C10.6 always apply without exception, or is there a cross-article exception or override provision elsewhere in the regulations that alters how C10.6 is enforced?",
+    "expected_nodes": [
+      "khoan_phuluc_AppC6_4H",
+      "muc_C10_6"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_AppC6_4H"
+    ],
+    "description": "Cross-article exception (AppC6.4H --NGOAI_LE--> C10.6): câu hỏi gián tiếp không nhắc tên điều khoản ngoại lệ AppC6.4H."
+  },
+  {
+    "id": "T0019",
+    "category": "cross_article_exception",
+    "question": "Does the general rule stated in Article D5.1.1.a always apply without exception, or is there a cross-article exception or override provision elsewhere in the regulations that alters how D5.1.1.a is enforced?",
+    "expected_nodes": [
+      "dinhnghia_AppD1_RelevantEmployeeConsideration",
+      "dieunho_D5_1_1_a"
+    ],
+    "expected_exceptions": [
+      "dinhnghia_AppD1_RelevantEmployeeConsideration"
+    ],
+    "description": "Cross-article exception (AppD1.RelevantEmployeeConsideration --NGOAI_LE--> D5.1.1.a): câu hỏi gián tiếp không nhắc tên điều khoản ngoại lệ AppD1.RelevantEmployeeConsideration."
+  },
+  {
+    "id": "T0020",
+    "category": "cross_article_exception",
+    "question": "Does the general rule stated in Article D5.1.1.a always apply without exception, or is there a cross-article exception or override provision elsewhere in the regulations that alters how D5.1.1.a is enforced?",
+    "expected_nodes": [
+      "dinhnghia_AppD1_TotalFixedEmployeeRemuneration",
+      "dieunho_D5_1_1_a"
+    ],
+    "expected_exceptions": [
+      "dinhnghia_AppD1_TotalFixedEmployeeRemuneration"
+    ],
+    "description": "Cross-article exception (AppD1.TotalFixedEmployeeRemuneration --NGOAI_LE--> D5.1.1.a): câu hỏi gián tiếp không nhắc tên điều khoản ngoại lệ AppD1.TotalFixedEmployeeRemuneration."
+  },
+  {
+    "id": "T0021",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article B3.4.1.a propagate through intermediate provisions to affect obligations under Article B9.5, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "dieunho_B3_4_1_a",
+      "khoan_B9_5_3",
+      "muc_B9_5"
+    ],
+    "expected_exceptions": [
+      "dieunho_B3_4_1_a"
+    ],
+    "description": "Multi-hop chain 2 bước (B3.4.1.a --NGOAI_LE--> B9.5.3 --QUY_DINH_TAI--> B9.5)."
+  },
+  {
+    "id": "T0022",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-A 7.4.3 propagate through intermediate provisions to affect obligations under Article ISC-A 7.2, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_7_4_3",
+      "dieunho_phuluc_ISC_A_7_4_1",
+      "khoan_phuluc_ISC_A_7_2"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_7_4_3"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-A 7.4.3 --BAT_CHAP--> ISC-A 7.4.1 --YEU_CAU_BOI--> ISC-A 7.2)."
+  },
+  {
+    "id": "T0023",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-A 7.4.3 propagate through intermediate provisions to affect obligations under Article ISC-A 8, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_7_4_3",
+      "dieunho_phuluc_ISC_A_7_4_2",
+      "muc_phuluc_ISC_A_8"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_7_4_3"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-A 7.4.3 --BAT_CHAP--> ISC-A 7.4.2 --THEO_QUY_DINH--> ISC-A 8)."
+  },
+  {
+    "id": "T0024",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-A 10.2.4 propagate through intermediate provisions to affect obligations under Article ISC-A 2.1, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_10_2_4",
+      "khoan_phuluc_ISC_A_10_2",
+      "khoan_phuluc_ISC_A_2_1"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_10_2_4"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-A 10.2.4 --BAT_CHAP--> ISC-A 10.2 --THAM_CHIEU--> ISC-A 2.1)."
+  },
+  {
+    "id": "T0025",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-A 10.7.1.2 propagate through intermediate provisions to affect obligations under Article ISC-A 14, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "mucnho_phuluc_ISC_A_10_7_1_2",
+      "muc_phuluc_ISC_A_13",
+      "muc_phuluc_ISC_A_14"
+    ],
+    "expected_exceptions": [
+      "mucnho_phuluc_ISC_A_10_7_1_2"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-A 10.7.1.2 --BAT_CHAP--> ISC-A 13 --THAM_CHIEU--> ISC-A 14)."
+  },
+  {
+    "id": "T0026",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-A 10.14.2 propagate through intermediate provisions to affect obligations under Article ISC-A 2.10, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_10_14_2",
+      "dieunho_phuluc_ISC_A_10_14_1",
+      "khoan_phuluc_ISC_A_2_10"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_10_14_2"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-A 10.14.2 --NGOAI_LE--> ISC-A 10.14.1 --THAM_CHIEU--> ISC-A 2.10)."
+  },
+  {
+    "id": "T0027",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-H Suppl7.3 propagate through intermediate provisions to affect obligations under Article ISC-H Suppl7, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "khoan_phuluc_ISC_H_Suppl7_3",
+      "dieunho_phuluc_ISC_H_Suppl7_5_2",
+      "muc_phuluc_ISC_H_Suppl7"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_ISC_H_Suppl7_3"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-H Suppl7.3 --NGOAI_LE--> ISC-H Suppl7.5.2 --QUY_DINH_TAI--> ISC-H Suppl7)."
+  },
+  {
+    "id": "T0028",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article ISC-P 17.2 propagate through intermediate provisions to affect obligations under Article ISC 20, and what exception condition governs the transition?",
+    "expected_nodes": [
+      "khoan_phuluc_ISC_P_17_2",
+      "muc_phuluc_ISC_P_3",
+      "dieu_ISC_20"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_ISC_P_17_2"
+    ],
+    "description": "Multi-hop chain 2 bước (ISC-P 17.2 --NGOAI_LE--> ISC-P 3 --THEO_QUY_DINH--> ISC 20)."
+  },
+  {
+    "id": "T0029",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with Definitions (Article ISC-P 3), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "khoan_phuluc_ISC_P_17_2",
+      "muc_phuluc_ISC_P_3"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_ISC_P_17_2"
+    ],
+    "description": "Graph-win cross-article (ISC-P 17.2 --NGOAI_LE--> ISC-P 3): ẩn hoàn toàn mã điều ngoại lệ ISC-P 17.2 trong câu hỏi."
+  },
+  {
+    "id": "T0030",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with EQUIPMENT (Article ISC-H Suppl7.3), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_H_Suppl7_5_2",
+      "khoan_phuluc_ISC_H_Suppl7_3"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_H_Suppl7_5_2"
+    ],
+    "description": "Graph-win cross-article (ISC-H Suppl7.5.2 --NGOAI_LE--> ISC-H Suppl7.3): ẩn hoàn toàn mã điều ngoại lệ ISC-H Suppl7.5.2 trong câu hỏi."
+  },
+  {
+    "id": "T0031",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with Except where otherwise provided for, the stewards are on duty for the duration of the Comp (Article ISC 11.3.5), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "khoan_phuluc_ISC_C_1_3",
+      "khoan_ISC_11_3_5"
+    ],
+    "expected_exceptions": [
+      "khoan_phuluc_ISC_C_1_3"
+    ],
+    "description": "Graph-win cross-article (ISC-C 1.3 --BAT_CHAP--> ISC 11.3.5): ẩn hoàn toàn mã điều ngoại lệ ISC-C 1.3 trong câu hỏi."
+  },
+  {
+    "id": "T0032",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with Presence of a Prohibited Substance or its Metabolites or Markers in a Driver’s Sample (Article ISC-A 2.1), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_10_7_2",
+      "khoan_phuluc_ISC_A_2_1"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_10_7_2"
+    ],
+    "description": "Graph-win cross-article (ISC-A 10.7.2 --NGOAI_LE--> ISC-A 2.1): ẩn hoàn toàn mã điều ngoại lệ ISC-A 10.7.2 trong câu hỏi."
+  },
+  {
+    "id": "T0033",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with RESULTS MANAGEMENT: APPEALS (Article ISC-A 13), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "mucnho_phuluc_ISC_A_10_7_1_2",
+      "muc_phuluc_ISC_A_13"
+    ],
+    "expected_exceptions": [
+      "mucnho_phuluc_ISC_A_10_7_1_2"
+    ],
+    "description": "Graph-win cross-article (ISC-A 10.7.1.2 --BAT_CHAP--> ISC-A 13): ẩn hoàn toàn mã điều ngoại lệ ISC-A 10.7.1.2 trong câu hỏi."
+  },
+  {
+    "id": "T0034",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with Ineligibility for Presence, Use or Attempted Use, or Possession of a Prohibited Substance  (Article ISC-A 10.2), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_10_2_4",
+      "khoan_phuluc_ISC_A_10_2"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_10_2_4"
+    ],
+    "description": "Graph-win cross-article (ISC-A 10.2.4 --BAT_CHAP--> ISC-A 10.2): ẩn hoàn toàn mã điều ngoại lệ ISC-A 10.2.4 trong câu hỏi."
+  },
+  {
+    "id": "T0035",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with Presence of a Prohibited Substance or its Metabolites or Markers in a Driver’s Sample (Article ISC-A 2.1), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "dieunho_phuluc_ISC_A_2_1_4",
+      "khoan_phuluc_ISC_A_2_1"
+    ],
+    "expected_exceptions": [
+      "dieunho_phuluc_ISC_A_2_1_4"
+    ],
+    "description": "Graph-win cross-article (ISC-A 2.1.4 --NGOAI_LE--> ISC-A 2.1): ẩn hoàn toàn mã điều ngoại lệ ISC-A 2.1.4 trong câu hỏi."
+  },
+  {
+    "id": "T0036",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with Wheel Bodywork Assembly (Article C3.15), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "dieunho_F4_1_3_b",
+      "muc_C3_15"
+    ],
+    "expected_exceptions": [
+      "dieunho_F4_1_3_b"
+    ],
+    "description": "Graph-win cross-article (F4.1.3.b --NGOAI_LE--> C3.15): ẩn hoàn toàn mã điều ngoại lệ F4.1.3.b trong câu hỏi."
+  },
+  {
+    "id": "T0037",
+    "category": "verified_graph_win",
+    "question": "Under the FIA regulations, when evaluating compliance with In calculating Relevant Costs, the following costs and amounts within Total Costs of the R (Article E3.1.1.a), what separate provision in another article takes precedence or provides a permitted exception?",
+    "expected_nodes": [
+      "dinhnghia_AppE1_TotalFixedEmployeeRemuneration",
+      "dieunho_E3_1_1_a"
+    ],
+    "expected_exceptions": [
+      "dinhnghia_AppE1_TotalFixedEmployeeRemuneration"
+    ],
+    "description": "Graph-win cross-article (AppE1.TotalFixedEmployeeRemuneration --NGOAI_LE--> E3.1.1.a): ẩn hoàn toàn mã điều ngoại lệ AppE1.TotalFixedEmployeeRemuneration trong câu hỏi."
+  },
+  {
+    "id": "T0038",
+    "category": "multi_branch_exception",
+    "question": "Which separate FIA regulation clauses either depend on, modify, or establish exceptions to the general rule in Article C3.10.1 (Front Wing Profiles)?",
+    "expected_nodes": [
+      "khoan_C3_10_1",
+      "dieunho_C3_10_10_h",
+      "dieunho_C3_10_10_i",
+      "dieunho_C3_10_10_j",
+      "mucnho_C3_10_10_s_iv"
+    ],
+    "expected_exceptions": [
+      "mucnho_C3_10_10_s_iv"
+    ],
+    "description": "Multi-branch exception/dependency hub (4 nhánh trỏ về C3.10.1)."
+  },
+  {
+    "id": "T0039",
+    "category": "multi_branch_exception",
+    "question": "Which separate FIA regulation clauses either depend on, modify, or establish exceptions to the general rule in Article C15.2 (Permitted Materials (Components Outside the PU Perimeter))?",
+    "expected_nodes": [
+      "muc_C15_2",
+      "khoan_C15_3_1",
+      "khoan_C15_3_2",
+      "muc_C15_4"
+    ],
+    "expected_exceptions": [
+      "khoan_C15_3_1",
+      "khoan_C15_3_2"
+    ],
+    "description": "Multi-branch exception/dependency hub (3 nhánh trỏ về C15.2)."
+  },
+  {
+    "id": "T0040",
+    "category": "multi_hop_chain",
+    "question": "How do the regulatory constraints starting from Article AppA3.1.3 propagate through intermediate provisions to trigger an exception or override affecting Article AppA3?",
+    "expected_nodes": [
+      "khoan_phuluc_AppA3_1_3",
+      "dieunho_A5_7_2_d",
+      "phuluc_AppA3"
+    ],
+    "expected_exceptions": [
+      "dieunho_A5_7_2_d"
+    ],
+    "description": "Multi-hop chain 2 bước (AppA3.1.3 --THAM_CHIEU--> A5.7.2.d --NGOAI_LE--> AppA3)."
+  }
+]

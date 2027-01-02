@@ -139,7 +139,7 @@ def process_dataset(folder_path):
 
     # Thứ tự ban đầu của nodes để sắp xếp bullet points
     node_order = {nid: idx for idx, nid in enumerate(all_nodes.keys())}
-
+    # Ancestor_lead
     def get_ancestor_lead_ins(nid):
         """Lấy câu dẫn mở đầu từ các node cha/ông nếu kết thúc bằng dấu hai chấm ':'"""
         lead_ins = []
@@ -154,7 +154,7 @@ def process_dataset(folder_path):
             curr = child_to_parent.get(curr)
         lead_ins.reverse()
         return " > ".join(lead_ins) if lead_ins else ""
-
+    # Childten Summary
     def get_children_summary(nid):
         """Lấy danh sách các điều/mục con trực tiếp cho node cha mang tính câu dẫn mở đầu"""
         children_ids = parent_to_children.get(nid, [])

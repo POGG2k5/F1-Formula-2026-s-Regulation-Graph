@@ -1,0 +1,185 @@
+{
+  "total_questions": 40,
+  "models": [
+    "traditional_rag",
+    "graph_enriched_rag",
+    "regulation_graph_v2"
+  ],
+  "results": {
+    "multi_branch_exception": {
+      "count": 10,
+      "models": {
+        "traditional_rag": {
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.6,
+          "mrr": 0.3708,
+          "exception_coverage": 0.1111,
+          "avg_latency_ms": 162.57,
+          "p95_latency_ms": 205.8,
+          "avg_context_chars": 1400.2,
+          "est_context_tokens": 350.1
+        },
+        "graph_enriched_rag": {
+          "recall_at_5": 0.9,
+          "recall_at_10": 0.9,
+          "mrr": 0.6583,
+          "exception_coverage": 0.3704,
+          "avg_latency_ms": 162.56,
+          "p95_latency_ms": 205.94,
+          "avg_context_chars": 5886.4,
+          "est_context_tokens": 1471.6
+        },
+        "regulation_graph_v2": {
+          "recall_at_5": 0.9,
+          "recall_at_10": 0.9,
+          "mrr": 0.6833,
+          "exception_coverage": 0.9259,
+          "avg_latency_ms": 2464.67,
+          "p95_latency_ms": 2939.58,
+          "avg_context_chars": 3456.2,
+          "est_context_tokens": 864.0
+        }
+      }
+    },
+    "cross_article_exception": {
+      "count": 10,
+      "models": {
+        "traditional_rag": {
+          "recall_at_5": 0.4,
+          "recall_at_10": 0.4,
+          "mrr": 0.35,
+          "exception_coverage": 0.4,
+          "avg_latency_ms": 146.16,
+          "p95_latency_ms": 169.98,
+          "avg_context_chars": 1878.1,
+          "est_context_tokens": 469.5
+        },
+        "graph_enriched_rag": {
+          "recall_at_5": 0.4,
+          "recall_at_10": 0.7,
+          "mrr": 0.4361,
+          "exception_coverage": 0.5,
+          "avg_latency_ms": 146.16,
+          "p95_latency_ms": 169.89,
+          "avg_context_chars": 5131.6,
+          "est_context_tokens": 1282.9
+        },
+        "regulation_graph_v2": {
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.5,
+          "mrr": 0.5,
+          "exception_coverage": 0.6,
+          "avg_latency_ms": 3451.13,
+          "p95_latency_ms": 4792.81,
+          "avg_context_chars": 4177.9,
+          "est_context_tokens": 1044.5
+        }
+      }
+    },
+    "multi_hop_chain": {
+      "count": 10,
+      "models": {
+        "traditional_rag": {
+          "recall_at_5": 0.2,
+          "recall_at_10": 0.2,
+          "mrr": 0.12,
+          "exception_coverage": 0.1818,
+          "avg_latency_ms": 150.22,
+          "p95_latency_ms": 182.02,
+          "avg_context_chars": 1125.2,
+          "est_context_tokens": 281.3
+        },
+        "graph_enriched_rag": {
+          "recall_at_5": 0.7,
+          "recall_at_10": 0.8,
+          "mrr": 0.5444,
+          "exception_coverage": 0.5455,
+          "avg_latency_ms": 150.13,
+          "p95_latency_ms": 181.77,
+          "avg_context_chars": 7138.4,
+          "est_context_tokens": 1784.6
+        },
+        "regulation_graph_v2": {
+          "recall_at_5": 0.6,
+          "recall_at_10": 0.9,
+          "mrr": 0.5417,
+          "exception_coverage": 0.9091,
+          "avg_latency_ms": 3317.05,
+          "p95_latency_ms": 4603.07,
+          "avg_context_chars": 6891.8,
+          "est_context_tokens": 1723.0
+        }
+      }
+    },
+    "verified_graph_win": {
+      "count": 10,
+      "models": {
+        "traditional_rag": {
+          "recall_at_5": 0.3,
+          "recall_at_10": 0.6,
+          "mrr": 0.2935,
+          "exception_coverage": 0.1,
+          "avg_latency_ms": 167.7,
+          "p95_latency_ms": 211.99,
+          "avg_context_chars": 2978.6,
+          "est_context_tokens": 744.6
+        },
+        "graph_enriched_rag": {
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.6,
+          "mrr": 0.5111,
+          "exception_coverage": 0.6,
+          "avg_latency_ms": 167.76,
+          "p95_latency_ms": 212.07,
+          "avg_context_chars": 11333.1,
+          "est_context_tokens": 2833.3
+        },
+        "regulation_graph_v2": {
+          "recall_at_5": 0.8,
+          "recall_at_10": 0.8,
+          "mrr": 0.5583,
+          "exception_coverage": 0.8,
+          "avg_latency_ms": 2909.41,
+          "p95_latency_ms": 3801.55,
+          "avg_context_chars": 5832.1,
+          "est_context_tokens": 1458.0
+        }
+      }
+    },
+    "overall": {
+      "count": 40,
+      "models": {
+        "traditional_rag": {
+          "recall_at_5": 0.35,
+          "recall_at_10": 0.45,
+          "mrr": 0.2836,
+          "exception_coverage": 0.1724,
+          "avg_latency_ms": 156.66,
+          "p95_latency_ms": 210.29,
+          "avg_context_chars": 1845.5,
+          "est_context_tokens": 461.4
+        },
+        "graph_enriched_rag": {
+          "recall_at_5": 0.625,
+          "recall_at_10": 0.75,
+          "mrr": 0.5375,
+          "exception_coverage": 0.4655,
+          "avg_latency_ms": 156.65,
+          "p95_latency_ms": 210.29,
+          "avg_context_chars": 7372.4,
+          "est_context_tokens": 1843.1
+        },
+        "regulation_graph_v2": {
+          "recall_at_5": 0.7,
+          "recall_at_10": 0.775,
+          "mrr": 0.5708,
+          "exception_coverage": 0.8448,
+          "avg_latency_ms": 3035.57,
+          "p95_latency_ms": 4331.26,
+          "avg_context_chars": 5089.5,
+          "est_context_tokens": 1272.4
+        }
+      }
+    }
+  }
+}

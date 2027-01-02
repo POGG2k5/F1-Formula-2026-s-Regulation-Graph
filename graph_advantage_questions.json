@@ -1,0 +1,224 @@
+[
+  {
+    "id": "Q0770",
+    "category": "exception",
+    "question": "Can apertures on the car overlap with each other?",
+    "expected_nodes": [
+      "dieunho_C3_16_g",
+      "khoan_C3_16_15"
+    ],
+    "expected_exceptions": [
+      "dieunho_C3_16_g"
+    ],
+    "description": "Exception (2 node): dieunho_C3_16_g chứa mệnh đề ngoại lệ (“except”) áp vào quy tắc chung ở khoan_C3_16_15 (quan hệ NGOAI_LE); expected_exceptions = node chứa ngoại lệ.",
+    "benchmark_evidence": {
+      "vec_r10": false,
+      "vec_mrr": 0.0,
+      "vec_ctx_chars": 37559,
+      "vec_est_tokens": 9389.8,
+      "graph_r10": true,
+      "graph_mrr": 0.5,
+      "graph_ctx_chars": 3113,
+      "graph_est_tokens": 778.2
+    }
+  },
+  {
+    "id": "Q0252",
+    "category": "hierarchy",
+    "question": "Which fuel system provision on increasing the pressure inside the collector covers hydraulic oil or air pressure acting on a piston?",
+    "expected_nodes": [
+      "mucnho_C6_6_6_ii",
+      "khoan_C6_6_6"
+    ],
+    "expected_exceptions": [],
+    "description": "Hierarchy/parent: mucnho_C6_6_6_ii thuộc trực tiếp khoan_C6_6_6 theo quan hệ CAU_TRUC; expected = node hỏi + node cha.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 7679,
+      "vec_est_tokens": 1919.8,
+      "graph_r10": true,
+      "graph_mrr": 1.0,
+      "graph_ctx_chars": 205,
+      "graph_est_tokens": 51.2
+    }
+  },
+  {
+    "id": "Q0756",
+    "category": "exception",
+    "question": "Which materials are forbidden even though they might appear in the list of permitted materials for components outside the PU perimeter?",
+    "expected_nodes": [
+      "khoan_C15_3_1",
+      "muc_C15_2"
+    ],
+    "expected_exceptions": [
+      "khoan_C15_3_1"
+    ],
+    "description": "Exception (2 node): khoan_C15_3_1 chứa mệnh đề ngoại lệ (“notwithstanding”) áp vào quy tắc chung ở muc_C15_2 (quan hệ BAT_CHAP); expected_exceptions = node chứa ngoại lệ.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 13094,
+      "vec_est_tokens": 3273.5,
+      "graph_r10": true,
+      "graph_mrr": 1.0,
+      "graph_ctx_chars": 1740,
+      "graph_est_tokens": 435.0
+    }
+  },
+  {
+    "id": "Q0763",
+    "category": "exception",
+    "question": "Which front wing auxiliary components are exempt from the component bodywork rule?",
+    "expected_nodes": [
+      "khoan_C3_10_11",
+      "khoan_C3_2_4"
+    ],
+    "expected_exceptions": [
+      "khoan_C3_10_11"
+    ],
+    "description": "Exception (2 node): khoan_C3_10_11 chứa mệnh đề ngoại lệ (“unless”) áp vào quy tắc chung ở khoan_C3_2_4 (quan hệ NGOAI_LE); expected_exceptions = node chứa ngoại lệ.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 17197,
+      "vec_est_tokens": 4299.2,
+      "graph_r10": true,
+      "graph_mrr": 0.5,
+      "graph_ctx_chars": 2153,
+      "graph_est_tokens": 538.2
+    }
+  },
+  {
+    "id": "Q0255",
+    "category": "hierarchy",
+    "question": "What conditions must be met for a Parade to be held?",
+    "expected_nodes": [
+      "muc_ISC_5_1",
+      "khoan_ISC_5_1_1",
+      "khoan_ISC_5_1_2",
+      "khoan_ISC_5_1_3",
+      "khoan_ISC_5_1_4",
+      "khoan_ISC_5_1_5"
+    ],
+    "expected_exceptions": [],
+    "description": "Hierarchy/children: 5 node con trực tiếp của muc_ISC_5_1 theo CAU_TRUC; expected = node cha + toàn bộ con trực tiếp.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 6827,
+      "vec_est_tokens": 1706.8,
+      "graph_r10": true,
+      "graph_mrr": 1.0,
+      "graph_ctx_chars": 1281,
+      "graph_est_tokens": 320.2
+    }
+  },
+  {
+    "id": "Q0761",
+    "category": "exception",
+    "question": "Are minimal exceptions allowed where suspension and driveshaft fairings transition from virtually discrete to physically discrete?",
+    "expected_nodes": [
+      "khoan_C3_17_8"
+    ],
+    "expected_exceptions": [
+      "khoan_C3_17_8"
+    ],
+    "description": "Exception: mệnh đề ngoại lệ (“exceptions”) nằm trong text riêng của node khoan_C3_17_8; đây là node duy nhất chứa mệnh đề này trong toàn bộ dataset; quy tắc chung và ngoại lệ cùng nằm trong một node.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 7641,
+      "vec_est_tokens": 1910.2,
+      "graph_r10": true,
+      "graph_mrr": 1.0,
+      "graph_ctx_chars": 3137,
+      "graph_est_tokens": 784.2
+    }
+  },
+  {
+    "id": "Q0501",
+    "category": "cross_regulation",
+    "question": "Do the aggravating and mitigating factors used for F1 Team sanctions also apply when sanctioning Individual F1 Team Members?",
+    "expected_nodes": [
+      "khoan_D13_1_3",
+      "khoan_A7_12_7"
+    ],
+    "expected_exceptions": [],
+    "description": "Cross-regulation/THAM_CHIEU: khoan_D13_1_3 → khoan_A7_12_7 (khác Section); expected = đúng 2 đầu của quan hệ, không kèm node cha/Section.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 10588,
+      "vec_est_tokens": 2647.0,
+      "graph_r10": true,
+      "graph_mrr": 0.3333,
+      "graph_ctx_chars": 2756,
+      "graph_est_tokens": 689.0
+    }
+  },
+  {
+    "id": "Q0758",
+    "category": "exception",
+    "question": "Can the exceptions to the Restricted Period be used on consecutive occasions during a single Competition?",
+    "expected_nodes": [
+      "khoan_B9_5_3"
+    ],
+    "expected_exceptions": [
+      "khoan_B9_5_3"
+    ],
+    "description": "Exception: mệnh đề ngoại lệ (“exceptions”) nằm trong text riêng của node khoan_B9_5_3; đây là node duy nhất chứa mệnh đề này trong toàn bộ dataset; quy tắc chung và ngoại lệ cùng nằm trong một node.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 11841,
+      "vec_est_tokens": 2960.2,
+      "graph_r10": true,
+      "graph_mrr": 0.5,
+      "graph_ctx_chars": 5325,
+      "graph_est_tokens": 1331.2
+    }
+  },
+  {
+    "id": "Q0015",
+    "category": "single_hop",
+    "question": "What sanctions can be imposed on an Individual F1 Team Member who breaches their cost cap obligations?",
+    "expected_nodes": [
+      "dieunho_D13_1_1_c"
+    ],
+    "expected_exceptions": [],
+    "description": "Single-hop: đáp án nằm hoàn toàn trong text của node dieunho_D13_1_1_c (D13.1.1.c); node là lá (không có node con) nên không cần node nào khác.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 0.25,
+      "vec_ctx_chars": 11460,
+      "vec_est_tokens": 2865.0,
+      "graph_r10": true,
+      "graph_mrr": 0.125,
+      "graph_ctx_chars": 3378,
+      "graph_est_tokens": 844.5
+    }
+  },
+  {
+    "id": "Q0754",
+    "category": "exception",
+    "question": "When do the minimum circuit grade requirements apply to national championship circuit competitions for single-seaters, and when do they not apply?",
+    "expected_nodes": [
+      "mucnho_ISC_2_4_4_c_iii"
+    ],
+    "expected_exceptions": [
+      "mucnho_ISC_2_4_4_c_iii"
+    ],
+    "description": "Exception: mệnh đề ngoại lệ (“shall not apply”) nằm trong text riêng của node mucnho_ISC_2_4_4_c_iii; đây là node duy nhất chứa mệnh đề này trong toàn bộ dataset; quy tắc chung và ngoại lệ cùng nằm trong một node.",
+    "benchmark_evidence": {
+      "vec_r10": true,
+      "vec_mrr": 1.0,
+      "vec_ctx_chars": 10705,
+      "vec_est_tokens": 2676.2,
+      "graph_r10": true,
+      "graph_mrr": 1.0,
+      "graph_ctx_chars": 7180,
+      "graph_est_tokens": 1795.0
+    }
+  }
+]

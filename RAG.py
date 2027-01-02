@@ -38,7 +38,7 @@ def search_vector(query: str, top_k: int = 5):
 
     results = []
     print("\n" + "=" * 75)
-    print("  [VECTOR SEARCH THUAN TUY - BASELINE]")
+    print("  [Graph_Enrich VECTOR SEARCH - BASELINE]")
     print(f"  Query: \"{query}\"")
     print(f"  Top {top_k} ket qua co do tuong dong ngu nghia cao nhat:")
     print("=" * 75)
@@ -91,7 +91,7 @@ def search_hybrid(query: str, top_k_seed: int = 5, context_budget: int = 8):
 
 
 def search_compare(query: str, top_k: int = 5):
-    """So sanh truc tiep ket qua giua Vector-only va Hybrid Graph Reasoning."""
+    """So sanh truc tiep ket qua giua Vector va Hybrid Graph Reasoning."""
     print("\n" + "=" * 75)
     print("  SO SANH DOI CHUNG: VECTOR SEARCH THUAN vs. HYBRID GRAPH REASONING")
     print("=" * 75)
